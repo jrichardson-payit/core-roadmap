@@ -1,6 +1,6 @@
 window.ROADMAP_DATA = {
-  "updated": "2026-11-19",
-  "source": "Jira Features + Bugs/Support children + Not Scheduled backlog, merged with overlay.json",
+  "updated": "2026-12-02",
+  "source": "Live Jira Features + Not Scheduled backlog 2026-12-02, overlay title/why/rank preserved; bugs overlay reapplied",
   "epics": [
     {
       "key": "CALM-3213",
@@ -98,8 +98,7 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q3-S5",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
-        "Arkansas",
-        "Ohio"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -116,11 +115,7 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q3-S6",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Ohio",
-        "Michigan",
-        "Minnesota",
-        "Arkansas",
-        "Mississippi"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -686,59 +681,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-1093",
-      "q": "2026 Q3",
-      "project": "RESRV",
-      "title": "Support ADA Accommodation Process",
-      "ticketTitle": "Support ADA Accommodation Process (MO)",
-      "epicTitle": "Support ADA Accommodation Process (MO)",
-      "sprint": "Core RESRV 2026-Q3-S4",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1810",
-          "name": "VEMS: ADA Accommodation Tracking Function"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1517",
-      "q": "2026 Q3",
-      "project": "RESRV",
-      "title": "Supporting Physical and On-Line Classes",
-      "ticketTitle": "Supporting Physical and On-Line Classes (MO)",
-      "epicTitle": "Supporting Physical and On-Line Classes (MO)",
-      "sprint": "Core RESRV 2026-Q3-S5",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Oregon",
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "OV-4930",
-          "name": "Online Event Occurrence - Create/Edit Online Occurrence (1589)(CC)"
-        },
-        {
-          "key": "OV-4929",
-          "name": "Online Event Occurrence - Occurrences Tab Button and Search Results (1587)(CC)"
-        },
-        {
-          "key": "OV-4931",
-          "name": "Online Event Occurrence - Int Display and Logic (INT)"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "RESRV-449",
       "q": "2026 Q3",
       "project": "RESRV",
@@ -1168,7 +1110,7 @@ window.ROADMAP_DATA = {
       "title": "Move mobile builds from Azure DevOps to GitHub and Fastlane",
       "ticketTitle": "Switch from Azure DevOps to GitHub and FastLane",
       "epicTitle": "Switch from Azure DevOps to GitHub and FastLane",
-      "sprint": "CALM 2026-Q4-S4",
+      "sprint": "CALM 2026-Q4-S5",
       "shirt": "M - 2 sprints",
       "clients": [
         "Michigan"
@@ -1176,23 +1118,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "Mobile builds still depend on a pipeline we are leaving. If we do not move to GitHub and Fastlane, every client release gets slower and riskier. Hunters never see this; product managers will if a season build cannot ship.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3516",
-      "q": "2026 Q4",
-      "project": "CALM",
-      "title": "Sort and paginate available vs submitted surveys on mobile",
-      "ticketTitle": "Survey Tab updates (MI)",
-      "epicTitle": "Survey Tab updates (MI)",
-      "sprint": "CALM 2026-Q4-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Michigan"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Michigan officers and biologists cannot tell submitted surveys from ones still on the device when the list is one long scroll. Sort and page so field staff find the right survey without calling support. This is a field-time saver, not a new survey type.",
       "rank": null
     },
     {
@@ -1222,16 +1147,33 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q4-S6",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Ohio",
+        "Arkansas",
         "Michigan",
         "Minnesota",
-        "Arkansas",
         "Mississippi",
+        "Ohio",
         "Cherokee"
       ],
       "tickets": [],
       "ticketCount": 0,
       "why": "Routine mobile release work for Q4: submit, fix, ship. If this slips, hunters stay on a stale build through fall. Not a product announcement.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3516",
+      "q": "2026 Q4",
+      "project": "CALM",
+      "title": "Sort and paginate available vs submitted surveys on mobile",
+      "ticketTitle": "Survey Tab updates (MI)",
+      "epicTitle": "Survey Tab updates (MI)",
+      "sprint": "CALM 2026-Q4-S6",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Michigan"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Michigan officers and biologists cannot tell submitted surveys from ones still on the device when the list is one long scroll. Sort and page so field staff find the right survey without calling support. This is a field-time saver, not a new survey type.",
       "rank": null
     },
     {
@@ -1301,38 +1243,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-1586",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicle Ownership Transfer Pending State (LA, MS, MN)",
-      "ticketTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
-      "epicTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
-      "sprint": "CVEH 2026-Q4-S4",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi",
-        "Louisiana",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1593",
-          "name": "Pending Owner status when a boat application is in pending or more information needed. "
-        },
-        {
-          "key": "MDWFP-1480",
-          "name": "Online Boat application that has titles and liens is making it disappear when the customer uploads their transfer request."
-        },
-        {
-          "key": "MELS-2361",
-          "name": "Vehicle - Transfer to Same Owner (Add/Remove Owner) - Retain Owner Information"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "CVEH-1815",
       "q": "2026 Q4",
       "project": "CVEH",
@@ -1397,13 +1307,45 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-1586",
+      "q": "2026 Q4",
+      "project": "CVEH",
+      "title": "Vehicle Ownership Transfer Pending State (LA, MS, MN)",
+      "ticketTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
+      "epicTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Louisiana",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1593",
+          "name": "Pending Owner status when a boat application is in pending or more information needed. "
+        },
+        {
+          "key": "MDWFP-1480",
+          "name": "Online Boat application that has titles and liens is making it disappear when the customer uploads their transfer request."
+        },
+        {
+          "key": "MELS-2361",
+          "name": "Vehicle - Transfer to Same Owner (Add/Remove Owner) - Retain Owner Information"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1577",
       "q": "2026 Q4",
       "project": "CVEH",
       "title": "Configurable Dealer Product Quantities and Cross-Sells (LA, MN, MS)",
       "ticketTitle": "Minnesota dealer and manufacturer plates \u2014 included quantity, added plates, and renewal fulfillment",
       "epicTitle": "Minnesota dealer and manufacturer plates \u2014 included quantity, added plates, and renewal fulfillment",
-      "sprint": "CVEH 2026-Q4-S5",
+      "sprint": "CVEH 2026-Q4-S6",
       "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
@@ -1425,32 +1367,6 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-1545",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Support 1099-NEC for IRS IRIS Format",
-      "ticketTitle": "Support 1099-NEC for IRS IRIS Format (FF) (MN)",
-      "epicTitle": "Support 1099-NEC for IRS IRIS Format (FF) (MN)",
-      "sprint": "FNCL 2026-Q4-S2",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-150",
-          "name": "10.4.1 - Tax Reports"
-        },
-        {
-          "key": "MELS-1137",
-          "name": "1099 Federal Forms"
-        }
-      ],
-      "ticketCount": 2,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
@@ -1518,7 +1434,7 @@ window.ROADMAP_DATA = {
       "title": "MN Reconciliation Updates",
       "ticketTitle": "MN Reconciliation Updates (FF) (MN) ",
       "epicTitle": "MN Reconciliation Updates (FF) (MN) ",
-      "sprint": "FNCL 2026-Q4-S5",
+      "sprint": "FNCL 2026-Q4-S4",
       "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
@@ -1527,6 +1443,76 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2701",
+      "q": "2026 Q4",
+      "project": "FNCL",
+      "title": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "sprint": "FNCL 2026-Q4-S6",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-2514",
+          "name": "UAT-VEH-POS-No option for POS user to navigate to customer's full vehicle list from vehicle search results"
+        },
+        {
+          "key": "MELS-3927",
+          "name": "UAT-VEH-POS & CC:Additional Sales Tax transaction not linked to vehicle or customer; receipt and purchase history missing vehicle details"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3064",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Residency, contiguous acres, and landowner attestations",
+      "ticketTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
+      "epicTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1581",
+          "name": "Land Profile: Contiguous"
+        },
+        {
+          "key": "COMO-1624",
+          "name": "Land Profile: How does residency limitations play a role in land profile collection?"
+        },
+        {
+          "key": "COMO-1402",
+          "name": "Product 101: 75+ Acre Policy"
+        },
+        {
+          "key": "COMO-1590",
+          "name": "Land Profile: Land Profile Validation Level - We need more info on this"
+        },
+        {
+          "key": "COMO-1594",
+          "name": "Land Profile>Attestation: Attestation is only required by the customer, not by admin staff"
+        },
+        {
+          "key": "COMO-1481",
+          "name": "Landowner Design Issues"
+        }
+      ],
+      "ticketCount": 16,
+      "why": "Missouri landowner permits depend on residency, contiguous acres, and attestations that CORE does not enforce cleanly. Get those wrong and a permit is issued on land that does not qualify. This is eligibility, not a form tweak.",
       "rank": null
     },
     {
@@ -1652,6 +1638,25 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4286",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-2740",
       "q": "2026 Q4",
       "project": "LICS",
@@ -1694,48 +1699,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-3064",
-      "q": "2026 Q4",
-      "project": "LICS",
-      "title": "Residency, contiguous acres, and landowner attestations",
-      "ticketTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
-      "epicTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
-      "sprint": "LICS 2026-Q4-S6",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1581",
-          "name": "Land Profile: Contiguous"
-        },
-        {
-          "key": "COMO-1624",
-          "name": "Land Profile: How does residency limitations play a role in land profile collection?"
-        },
-        {
-          "key": "COMO-1402",
-          "name": "Product 101: 75+ Acre Policy"
-        },
-        {
-          "key": "COMO-1590",
-          "name": "Land Profile: Land Profile Validation Level - We need more info on this"
-        },
-        {
-          "key": "COMO-1594",
-          "name": "Land Profile>Attestation: Attestation is only required by the customer, not by admin staff"
-        },
-        {
-          "key": "COMO-1481",
-          "name": "Landowner Design Issues"
-        }
-      ],
-      "ticketCount": 16,
-      "why": "Missouri landowner permits depend on residency, contiguous acres, and attestations that CORE does not enforce cleanly. Get those wrong and a permit is issued on land that does not qualify. This is eligibility, not a form tweak.",
-      "rank": null
-    },
-    {
       "key": "RESRV-1381",
       "q": "2026 Q4",
       "project": "RESRV",
@@ -1750,33 +1713,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "Missouri needs to tag which division owns an event so Education and Protection are not sharing a pile. Filters and reports only work if ownership is on the event. This is org structure, not a new calendar.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1519",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Support County / District / Regions Model",
-      "ticketTitle": "Support County / District / Regions Model (MO)",
-      "epicTitle": "Support County / District / Regions Model (MO)",
-      "sprint": "Core RESRV 2026-Q4-S1",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri",
-        "Oregon"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-213",
-          "name": "2.7.10\u00a0\u00a0- Volunteer Reporting"
-        },
-        {
-          "key": "COMO-201",
-          "name": "2.6.31\u00a0- Event Reporting"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -1832,7 +1768,7 @@ window.ROADMAP_DATA = {
       "title": "Stop signup when an event is full; keep waitlists accurate",
       "ticketTitle": "Event Capacity & Waitlist Management (AR, MN, MO, OR)",
       "epicTitle": "Event Capacity & Waitlist Management (AR, MN, MO, OR)",
-      "sprint": "Core RESRV 2026-Q4-S5",
+      "sprint": "Core RESRV 2026-Q4-S4",
       "shirt": "S - 1 sprint",
       "clients": [
         "Mississippi",
@@ -1870,23 +1806,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 7,
       "why": "Events still take signups after they are full, and waitlists lie. Stop the extra seat and keep the waitlist honest. Shared across the states that sell seats in CORE.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-433",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Phase 2 - Grant Revisions",
-      "ticketTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
-      "epicTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Oregon"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -1997,180 +1916,25 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-3711",
+      "key": "SYST-3087",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "Hard Card image selection needs refactored",
-      "ticketTitle": "Hard Card image selection needs refactored",
-      "epicTitle": "Hard Card image selection needs refactored",
-      "sprint": "SYST 2026-Q4-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-235",
-          "name": "2.10.2\u00a0- Conservation Permit Cards 6 Images"
-        },
-        {
-          "key": "COMO-722",
-          "name": "Hard Cards: Unable to manage background images within CC"
-        },
-        {
-          "key": "COMO-236",
-          "name": "2.10.3\u00a0- Conservation Permit Cards Image Mgmt"
-        },
-        {
-          "key": "CROH-905",
-          "name": "Hard Card selection process"
-        },
-        {
-          "key": "CROH-61",
-          "name": "1.6.1 Hard Card Fulfillment"
-        }
-      ],
-      "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4500",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Readable notification history with actual email content",
-      "ticketTitle": "Update Notifications History for usability/readability",
-      "epicTitle": "Update Notifications History for usability/readability",
-      "sprint": "SYST 2026-Q4-S5",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri",
-        "Arkansas",
-        "Louisiana",
-        "Minnesota",
-        "Mississippi",
-        "Oregon"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1904",
-          "name": "Questions around Notification History"
-        },
-        {
-          "key": "COMO-134",
-          "name": "2.5.33\u00a0- Manual Journals"
-        },
-        {
-          "key": "COMO-145",
-          "name": "2.5.44\u00a0\u00a0- Auto Renewal"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Notification history is a list of labels with no body, so staff cannot see what the customer was actually emailed. Show the content. Missouri and platform support both need this to answer 'I never got it.'",
-      "rank": null
-    },
-    {
-      "key": "SYST-882",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Buy licenses for other people in one checkout",
-      "ticketTitle": "Multi-Customer Flow Update (MO, MN, MS)",
-      "epicTitle": "Multi-Customer Flow Update (MO, MN, MS)",
-      "sprint": "SYST 2026-Q4-S5",
+      "title": "Group mailed credentials from the same sale consistently",
+      "ticketTitle": "Delivery Refactor (PayIt) (MN, All Clients)",
+      "epicTitle": "Delivery Refactor (PayIt) (MN, All Clients)",
+      "sprint": "SYST 2026-Q4-S6",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri",
-        "Mississippi",
-        "Minnesota",
-        "Arkansas",
-        "Oregon",
-        "Louisiana",
-        "Ohio",
-        "Cherokee"
+        "Minnesota"
       ],
       "tickets": [
         {
-          "key": "COMO-120",
-          "name": "2.5.19\u00a0- Multi-Customer, Multi-Item"
-        },
-        {
-          "key": "COMO-118",
-          "name": "2.5.17\u00a0- Multi-Customer"
-        },
-        {
-          "key": "COMO-502",
-          "name": "Legacy Multi-Customer Sales"
-        },
-        {
-          "key": "COMO-147",
-          "name": "2.5.46\u00a0- Multi-Customer Reporting"
-        },
-        {
-          "key": "COMO-819",
-          "name": "Auto-Renewal: Multi-Customer/Managed Relationship Sale - AR NOT allowed"
-        },
-        {
-          "key": "COMO-992",
-          "name": "Multi-Customer Flow"
+          "key": "MELS-2825",
+          "name": "Fulfilment: Mail In Renewals"
         }
       ],
-      "ticketCount": 20,
-      "why": "Buying licenses for a spouse or child still means extra checkouts. One cart for other people is how families actually buy. Minnesota, Mississippi, Missouri, and anyone using household sales will feel this.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3383",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "Mobile release maintenance",
-      "ticketTitle": "2027 Q1 Release Maintenance",
-      "epicTitle": "2027 Q1 Release Maintenance",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Q1 mobile release maintenance so winter builds still ship. Not a feature. App clients stay current.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3554",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "LED iOS builds and Apple Business Manager distribution to client devices",
-      "ticketTitle": "LED iOS Builds and Client Apple Business Manager Distribution, Android for Arkansas",
-      "epicTitle": "LED iOS Builds and Client Apple Business Manager Distribution, Android for Arkansas",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Ohio",
-        "Minnesota",
-        "Mississippi",
-        "Arkansas"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Law-enforcement iOS builds still have to reach agency devices through Apple Business Manager. If that pipeline is not owned, officers stay on a stale build and a client cannot roll a fix. This is distribution, not a new LED feature.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3384",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "Mobile app upgrades and maintenance",
-      "ticketTitle": "2027 Q1 Tech Debt/Upgrades",
-      "epicTitle": "2027 Q1 Tech Debt/Upgrades",
-      "sprint": "CALM Tech Debt",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Q1 mobile upgrades and OS maintenance. PayIt-owned. Required to keep the store listing alive.",
+      "ticketCount": 1,
+      "why": "Credentials from the same sale mail as separate packets and confuse the household. Group them. Platform-wide fulfillment quality.",
       "rank": null
     },
     {
@@ -2180,7 +1944,7 @@ window.ROADMAP_DATA = {
       "title": "API - Vehicle Ownership Transfer Pending State (LA, MS, MN)",
       "ticketTitle": "API - Vehicle Ownership Transfer Pending State (NN) (LA, MS, MN)",
       "epicTitle": "API - Vehicle Ownership Transfer Pending State (NN) (LA, MS, MN)",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Mississippi",
@@ -2208,18 +1972,68 @@ window.ROADMAP_DATA = {
       "title": "Clearer mobile home screen and navigation (part 2)",
       "ticketTitle": "Drive Mobile Adoption through UX Modernization (All) Pt. 2",
       "epicTitle": "Drive Mobile Adoption through UX Modernization (All) Pt. 2",
-      "sprint": "CALM 2025-Q4-S3",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Michigan",
-        "Arkansas",
-        "Mississippi",
-        "Minnesota",
-        "Ohio"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
       "why": "Second slice of the clearer mobile home: navigation that gets a hunter to buy, check, and find without hunting through menus. Same research as part 1\u2014make the job obvious, do not restyle for its own sake.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3383",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "Mobile release maintenance",
+      "ticketTitle": "2027 Q1 Release Maintenance",
+      "epicTitle": "2027 Q1 Release Maintenance",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Q1 mobile release maintenance so winter builds still ship. Not a feature. App clients stay current.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3384",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "Mobile app upgrades and maintenance",
+      "ticketTitle": "2027 Q1 Tech Debt/Upgrades",
+      "epicTitle": "2027 Q1 Tech Debt/Upgrades",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Q1 mobile upgrades and OS maintenance. PayIt-owned. Required to keep the store listing alive.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3554",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "LED iOS builds and Apple Business Manager distribution to client devices",
+      "ticketTitle": "LED iOS ABM and Arkansas Android Managed Google Play distribution",
+      "epicTitle": "LED iOS ABM and Arkansas Android Managed Google Play distribution",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
+        "Arkansas"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Law-enforcement iOS builds still have to reach agency devices through Apple Business Manager. If that pipeline is not owned, officers stay on a stale build and a client cannot roll a fix. This is distribution, not a new LED feature.",
       "rank": null
     },
     {
@@ -2234,7 +2048,72 @@ window.ROADMAP_DATA = {
       "clients": [
         "Louisiana",
         "Minnesota",
-        "Mississippi"
+        "Mississippi",
+        "Ohio"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1648",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Merge duplicate vehicle records",
+      "ticketTitle": "Control Center \u2014 merge two vehicles of the same classification",
+      "epicTitle": "Control Center \u2014 merge two vehicles of the same classification",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Minnesota",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1562",
+          "name": "Boat merge button request for when a boat has two boat profiles?"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Mississippi has duplicate vehicle records for the same hull or VIN, so history and fees split. Merge them. Title staff cannot certify a file that exists twice.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2879",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "ticketTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "epicTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Missouri",
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2895",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Ownership letter \u2014 one letter for every vehicles client",
+      "ticketTitle": "Ownership letter \u2014 one letter for every vehicles client",
+      "epicTitle": "Ownership letter \u2014 one letter for every vehicles client",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -2261,14 +2140,51 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2948",
+      "key": "CVEH-3008",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
-      "ticketTitle": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
-      "epicTitle": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
+      "title": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "ticketTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "epicTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-3019",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "ticketTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "epicTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "New Hampshire"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2956",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "ticketTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "epicTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
         "Mississippi",
@@ -2284,111 +2200,10 @@ window.ROADMAP_DATA = {
       "q": "2027 Q1",
       "project": "CVEH",
       "title": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "ticketTitle": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "epicTitle": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "sprint": "",
+      "ticketTitle": "Vehicle sale \u2014 sell more than one registration in the same sale",
+      "epicTitle": "Vehicle sale \u2014 sell more than one registration in the same sale",
+      "sprint": "CVEH 2026-Q4-S6",
       "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2956",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "ticketTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "epicTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1888",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Change vehicle type based on vehicle",
-      "ticketTitle": "Change vehicle type based on vehicle",
-      "epicTitle": "Change vehicle type based on vehicle",
-      "sprint": "MN Future Work (non-go live)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1471",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Navigate to Customer Profile from Vehicle View (All)",
-      "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
-      "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-2514",
-          "name": "UAT-VEH-POS-No option for POS user to navigate to customer's full vehicle list from vehicle search results"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1648",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Merge duplicate vehicle records",
-      "ticketTitle": "Control Center \u2014 merge two vehicles of the same classification",
-      "epicTitle": "Control Center \u2014 merge two vehicles of the same classification",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1562",
-          "name": "Boat merge button request for when a boat has two boat profiles?"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Mississippi has duplicate vehicle records for the same hull or VIN, so history and fees split. Merge them. Title staff cannot certify a file that exists twice.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2899",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Minnesota",
         "Mississippi",
@@ -2406,7 +2221,7 @@ window.ROADMAP_DATA = {
       "title": "EFT Fund Distribution Reporting Enhancements and NGO Fund Separation",
       "ticketTitle": "Partner Organization Funds and Merchant Fees on State Reports (NN) (AR)",
       "epicTitle": "Partner Organization Funds and Merchant Fees on State Reports (NN) (AR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Mississippi",
@@ -2426,7 +2241,7 @@ window.ROADMAP_DATA = {
       "title": "Calculate sales tax on merchandise and fees (licenses can stay untaxed)",
       "ticketTitle": "Sales Tax Configuration and Enforcement for Merchandise and Fees (NN) (MS, MN, OH)",
       "epicTitle": "Sales Tax Configuration and Enforcement for Merchandise and Fees (NN) (MS, MN, OH)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Mississippi",
@@ -2460,7 +2275,7 @@ window.ROADMAP_DATA = {
       "title": "Clearer history of voids, refunds, and invalidations",
       "ticketTitle": "Post-sweep voids and agent statements (MO, MS)",
       "epicTitle": "Post-sweep voids and agent statements (MO, MS)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Missouri",
@@ -2498,164 +2313,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-3018",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Better land search results for staff",
-      "ticketTitle": "Land Related Control Center Search Results Grid Updates (MO)",
-      "epicTitle": "Land Related Control Center Search Results Grid Updates (MO)",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1629",
-          "name": "Land Profile>Search Return Columns: Required Columns on Search Display"
-        },
-        {
-          "key": "COMO-1484",
-          "name": "Land>County Display: Need columns displayed"
-        },
-        {
-          "key": "COMO-1627",
-          "name": "Land Profile>Search: Include Conservation ID as a Search Field"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Missouri staff search land and get results they cannot use. Better results mean they find the tract before the hunter leaves the counter. Search quality is a landowner-sale problem.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3062",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Simpler land fields for landowners (part 2)",
-      "ticketTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
-      "epicTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1559",
-          "name": "CC>Landowner/Property Information Gaps/Questions"
-        },
-        {
-          "key": "COMO-1626",
-          "name": "Land Profile>Customers: As an Admin User/Customer, I need to see USEFUL information with minimal scrolling or swapping between screens, tabs, or tiles, to view the entire picture of my landprofile. "
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Second slice of simpler land fields for Missouri landowners: collect what the rule needs, hide the rest. Landowners abandon the form when it looks like a GIS survey. This is still configuration, not a new module.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4273",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "ticketTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "epicTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3020",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Customer-facing property card on the web",
-      "ticketTitle": "Display Customer Property Card on Web/POS (MO)",
-      "epicTitle": "Display Customer Property Card on Web/POS (MO)",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2000",
-          "name": "Land Profile Tile - The information presented will NOT work"
-        },
-        {
-          "key": "COMO-1623",
-          "name": "Land Profile>Licensing Display: Information displayed needs to be updated"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Missouri landowners should see their property card on the web the way staff see it. Today they call in because they cannot verify acres or type. Self-serve here cuts counter volume.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3031",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Hide land editing from the sales counter",
-      "ticketTitle": "Licensing POS \u2014 stop agents from changing a land profile",
-      "epicTitle": "Licensing POS \u2014 stop agents from changing a land profile",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1616",
-          "name": "Land Profile: How do we not allow POS to manage a land profile?"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "The sales counter should not edit land; that is how acres get changed during a rush. Missouri wants land edits in the back office. Clerks sell; specialists maintain land.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3063",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Confirm the land before buying a landowner permit",
-      "ticketTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
-      "epicTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1853",
-          "name": "Updates to Cart/Purchase functionality for Landowner"
-        },
-        {
-          "key": "COMO-2035",
-          "name": "Available Properties to display upon purchase of permits"
-        },
-        {
-          "key": "COMO-156",
-          "name": "2.5.55\u00a0- Landowner Sales Process"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Missouri landowner permits should not sell until the hunter confirms the land. A wrong tract is a compliance miss. Confirm at buy time.",
-      "rank": null
-    },
-    {
       "key": "LICS-2157",
       "q": "2027 Q1",
       "project": "LICS",
       "title": "Multiple attachments on a land record",
       "ticketTitle": "Land Profile Attachment Updates (MO)",
       "epicTitle": "Land Profile Attachment Updates (MO)",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -2697,7 +2361,7 @@ window.ROADMAP_DATA = {
       "title": "Clearer residency rules and display",
       "ticketTitle": "Residency choices \u2014 short name, optional explanation, and agent-type limit",
       "epicTitle": "Residency choices \u2014 short name, optional explanation, and agent-type limit",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -2708,10 +2372,96 @@ window.ROADMAP_DATA = {
         {
           "key": "COMO-151",
           "name": "2.5.50\u00a0- Customer Exemption Tracking"
+        },
+        {
+          "key": "COMO-1527",
+          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+        },
+        {
+          "key": "COMO-1574",
+          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Residency rules are easy to misread on screen, so a nonresident buys a resident price or vice versa. Minnesota and Missouri need the rule and the display to match. This is money and eligibility, not copy-editing.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3018",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Better land search results for staff",
+      "ticketTitle": "Land Related Control Center Search Results Grid Updates (MO)",
+      "epicTitle": "Land Related Control Center Search Results Grid Updates (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1629",
+          "name": "Land Profile>Search Return Columns: Required Columns on Search Display"
+        },
+        {
+          "key": "COMO-1484",
+          "name": "Land>County Display: Need columns displayed"
+        },
+        {
+          "key": "COMO-1627",
+          "name": "Land Profile>Search: Include Conservation ID as a Search Field"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Missouri staff search land and get results they cannot use. Better results mean they find the tract before the hunter leaves the counter. Search quality is a landowner-sale problem.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3020",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Customer-facing property card on the web",
+      "ticketTitle": "Display Customer Property Card on Web/POS (MO)",
+      "epicTitle": "Display Customer Property Card on Web/POS (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2000",
+          "name": "Land Profile Tile - The information presented will NOT work"
+        },
+        {
+          "key": "COMO-1623",
+          "name": "Land Profile>Licensing Display: Information displayed needs to be updated"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Missouri landowners should see their property card on the web the way staff see it. Today they call in because they cannot verify acres or type. Self-serve here cuts counter volume.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3031",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Hide land editing from the sales counter",
+      "ticketTitle": "Licensing POS \u2014 stop agents from changing a land profile",
+      "epicTitle": "Licensing POS \u2014 stop agents from changing a land profile",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1616",
+          "name": "Land Profile: How do we not allow POS to manage a land profile?"
         }
       ],
       "ticketCount": 1,
-      "why": "Residency rules are easy to misread on screen, so a nonresident buys a resident price or vice versa. Minnesota and Missouri need the rule and the display to match. This is money and eligibility, not copy-editing.",
+      "why": "The sales counter should not edit land; that is how acres get changed during a rush. Missouri wants land edits in the back office. Clerks sell; specialists maintain land.",
       "rank": null
     },
     {
@@ -2721,7 +2471,7 @@ window.ROADMAP_DATA = {
       "title": "Show land used on a past sale",
       "ticketTitle": "Transaction Detail \u2014 show each parcel from the landowner sale (MO)",
       "epicTitle": "Transaction Detail \u2014 show each parcel from the landowner sale (MO)",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -2737,13 +2487,69 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-3062",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Simpler land fields for landowners (part 2)",
+      "ticketTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
+      "epicTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1559",
+          "name": "CC>Landowner/Property Information Gaps/Questions"
+        },
+        {
+          "key": "COMO-1626",
+          "name": "Land Profile>Customers: As an Admin User/Customer, I need to see USEFUL information with minimal scrolling or swapping between screens, tabs, or tiles, to view the entire picture of my landprofile. "
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Second slice of simpler land fields for Missouri landowners: collect what the rule needs, hide the rest. Landowners abandon the form when it looks like a GIS survey. This is still configuration, not a new module.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3063",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Confirm the land before buying a landowner permit",
+      "ticketTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
+      "epicTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1853",
+          "name": "Updates to Cart/Purchase functionality for Landowner"
+        },
+        {
+          "key": "COMO-2035",
+          "name": "Available Properties to display upon purchase of permits"
+        },
+        {
+          "key": "COMO-156",
+          "name": "2.5.55\u00a0- Landowner Sales Process"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Missouri landowner permits should not sell until the hunter confirms the land. A wrong tract is a compliance miss. Confirm at buy time.",
+      "rank": null
+    },
+    {
       "key": "LICS-3712",
       "q": "2027 Q1",
       "project": "LICS",
       "title": "Turn land profiles on separately for businesses vs people",
       "ticketTitle": "Land profiles \u2014 independent on/off for business vs individual customers",
       "epicTitle": "Land profiles \u2014 independent on/off for business vs individual customers",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Missouri"
@@ -2760,7 +2566,7 @@ window.ROADMAP_DATA = {
       "title": "Draw group: leader buys the quota, members buy a companion license",
       "ticketTitle": "Draw Award \u2014 leader Product A / member Product B purchase with single group quota",
       "epicTitle": "Draw Award \u2014 leader Product A / member Product B purchase with single group quota",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota"
@@ -2782,7 +2588,7 @@ window.ROADMAP_DATA = {
       "title": "Survey \u2014 phone pill label per harvest report and product notching survey",
       "ticketTitle": "Survey \u2014 phone pill label per harvest report and product notching survey",
       "epicTitle": "Survey \u2014 phone pill label per harvest report and product notching survey",
-      "sprint": "2027 Q2 - MO Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Ohio",
@@ -2791,6 +2597,23 @@ window.ROADMAP_DATA = {
         "Mississippi",
         "Arkansas",
         "Cherokee"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4273",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "ticketTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "epicTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -2820,35 +2643,22 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-775",
+      "key": "LICS-4285",
       "q": "2027 Q1",
-      "project": "RESRV",
-      "title": "Find volunteer roles with search, filters, and categories",
-      "ticketTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
-      "epicTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
+      "project": "LICS",
+      "title": "Shopping Cart Update",
+      "ticketTitle": "Shopping Cart Update",
+      "epicTitle": "Shopping Cart Update",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "L - 3 sprints",
       "clients": [
-        "Ohio",
         "Minnesota",
-        "Missouri"
+        "Mississippi",
+        "Louisiana"
       ],
-      "tickets": [
-        {
-          "key": "CROH-201",
-          "name": "5.3.7 Map Features"
-        },
-        {
-          "key": "MELS-188",
-          "name": "8.1.26 - Map Features"
-        },
-        {
-          "key": "COMO-160",
-          "name": "2.5.59\u00a0- Interactive Maps"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Volunteer roles are buried unless you already know the name. Search, filters, and categories let a new volunteer find 'range safety' without a staff email. Same states as event find.",
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -2858,7 +2668,7 @@ window.ROADMAP_DATA = {
       "title": "Save, withdraw, or submit a volunteer application (not tied to one event)",
       "ticketTitle": "Adoption & Conversion Optimization - Volunteer / Student Requirements - (NN) (All)",
       "epicTitle": "Adoption & Conversion Optimization - Volunteer / Student Requirements - (NN) (All)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -2883,7 +2693,7 @@ window.ROADMAP_DATA = {
       "title": "Find events by proximity, calendar date, and category",
       "ticketTitle": "Adoption & Conversion Optimization- Attend an Event - Students (NN) (ALL)",
       "epicTitle": "Adoption & Conversion Optimization- Attend an Event - Students (NN) (ALL)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Ohio",
@@ -2925,7 +2735,7 @@ window.ROADMAP_DATA = {
       "title": "Find volunteer shifts at events with location, date, and role filters",
       "ticketTitle": "Adoption & Conversion Optimization - Volunteer at Event - Volunteer (NN) (ALL)",
       "epicTitle": "Adoption & Conversion Optimization - Volunteer at Event - Volunteer (NN) (ALL)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -2941,6 +2751,55 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 1,
       "why": "Volunteer shift finding is the same problem: location, date, and role. Coordinators get no-shows when people cannot see what is open. Missouri and shared VEMS.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-775",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Find volunteer roles with search, filters, and categories",
+      "ticketTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
+      "epicTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-201",
+          "name": "5.3.7 Map Features"
+        },
+        {
+          "key": "MELS-188",
+          "name": "8.1.26 - Map Features"
+        },
+        {
+          "key": "COMO-160",
+          "name": "2.5.59\u00a0- Interactive Maps"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Volunteer roles are buried unless you already know the name. Search, filters, and categories let a new volunteer find 'range safety' without a staff email. Same states as event find.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-433",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Phase 2 - Grant Revisions",
+      "ticketTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
+      "epicTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
+      "sprint": "Core RESRV 2027-Q1-S1",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Oregon"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -2996,6 +2855,75 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-3217",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Check new accounts against interstate revocation data before they can buy",
+      "ticketTitle": "MEDA-505 - IWVC Updates (OH, MO, AR, MN)",
+      "epicTitle": "MEDA-505 - IWVC Updates (OH, MO, AR, MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Arkansas",
+        "Mississippi",
+        "Missouri",
+        "Ohio",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-167",
+          "name": "2.5.66\u00a0- IWVC Integration"
+        },
+        {
+          "key": "COMO-603",
+          "name": "CORE: Legacy Customer Screen Gaps"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "A revoked hunter from another state can still open an account and buy. Missouri and Ohio want interstate revocation checked before the first sale. This is compact enforcement, not a marketing flag.",
+      "rank": null
+    },
+    {
+      "key": "SYST-3711",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Hard Card image selection needs refactored",
+      "ticketTitle": "Hard Card image selection needs refactored",
+      "epicTitle": "Hard Card image selection needs refactored",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-235",
+          "name": "2.10.2\u00a0- Conservation Permit Cards 6 Images"
+        },
+        {
+          "key": "COMO-722",
+          "name": "Hard Cards: Unable to manage background images within CC"
+        },
+        {
+          "key": "COMO-236",
+          "name": "2.10.3\u00a0- Conservation Permit Cards Image Mgmt"
+        },
+        {
+          "key": "CROH-905",
+          "name": "Hard Card selection process"
+        },
+        {
+          "key": "CROH-61",
+          "name": "1.6.1 Hard Card Fulfillment"
+        }
+      ],
+      "ticketCount": 5,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "SYST-3822",
       "q": "2027 Q1",
       "project": "SYST",
@@ -3005,7 +2933,15 @@ window.ROADMAP_DATA = {
       "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Michigan",
+        "Arkansas",
+        "Louisiana",
+        "Minnesota",
+        "Mississippi",
+        "Ohio",
+        "Oregon",
+        "Cherokee"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -3035,100 +2971,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-3087",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Group mailed credentials from the same sale consistently",
-      "ticketTitle": "Printing/Delivery Refactor (PayIt) (All Clients)",
-      "epicTitle": "Printing/Delivery Refactor (PayIt) (All Clients)",
-      "sprint": "Changes - Future work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Credentials from the same sale mail as separate packets and confuse the household. Group them. Platform-wide fulfillment quality.",
-      "rank": null
-    },
-    {
-      "key": "SYST-3217",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Check new accounts against interstate revocation data before they can buy",
-      "ticketTitle": "MEDA-505 - IWVC Updates (OH, MO)",
-      "epicTitle": "MEDA-505 - IWVC Updates (OH, MO)",
-      "sprint": "2027 Q1",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Arkansas",
-        "Mississippi",
-        "Missouri",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-167",
-          "name": "2.5.66\u00a0- IWVC Integration"
-        },
-        {
-          "key": "COMO-603",
-          "name": "CORE: Legacy Customer Screen Gaps"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "A revoked hunter from another state can still open an account and buy. Missouri and Ohio want interstate revocation checked before the first sale. This is compact enforcement, not a marketing flag.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5075",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Customer match and verify, with nickname dictionary",
-      "ticketTitle": "Customer match and verify, with nickname dictionary (FF)",
-      "epicTitle": "Customer match and verify, with nickname dictionary (FF)",
-      "sprint": "2027 Q1",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota",
-        "Mississippi",
-        "Louisiana",
-        "Klamath",
-        "Arkansas",
-        "New Hampshire",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2176",
-          "name": "PILogin: Text Verification Only Option Returned"
-        },
-        {
-          "key": "COMO-1736",
-          "name": "Creating a PayIt Login with matching CID, different name and DOB"
-        },
-        {
-          "key": "COMO-1519",
-          "name": "PILogin>Customer Profile: Include help note on how to locate this number"
-        },
-        {
-          "key": "COMO-1509",
-          "name": "PILogin>PW Reset: Now What? "
-        }
-      ],
-      "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "SYST-5098",
       "q": "2027 Q1",
       "project": "SYST",
       "title": "Messages (PayIt)",
       "ticketTitle": "Messages (PayIt)",
       "epicTitle": "Messages (PayIt)",
-      "sprint": "2027 Q1",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "PayIt"
@@ -3148,8 +2997,8 @@ window.ROADMAP_DATA = {
       "sprint": "SYST 2026-Q4-S1",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Minnesota",
         "Missouri",
+        "Minnesota",
         "Mississippi",
         "Arkansas",
         "Oregon",
@@ -3158,6 +3007,55 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-882",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Buy licenses for other people in one checkout",
+      "ticketTitle": "Multi-Customer Flow Update (MO, MN, MS)",
+      "epicTitle": "Multi-Customer Flow Update (MO, MN, MS)",
+      "sprint": "SYST 2026-Q4-S4",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Mississippi",
+        "Minnesota",
+        "Arkansas",
+        "Oregon",
+        "Louisiana",
+        "Ohio",
+        "Cherokee"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-120",
+          "name": "2.5.19\u00a0- Multi-Customer, Multi-Item"
+        },
+        {
+          "key": "COMO-118",
+          "name": "2.5.17\u00a0- Multi-Customer"
+        },
+        {
+          "key": "COMO-502",
+          "name": "Legacy Multi-Customer Sales"
+        },
+        {
+          "key": "COMO-147",
+          "name": "2.5.46\u00a0- Multi-Customer Reporting"
+        },
+        {
+          "key": "COMO-819",
+          "name": "Auto-Renewal: Multi-Customer/Managed Relationship Sale - AR NOT allowed"
+        },
+        {
+          "key": "COMO-992",
+          "name": "Multi-Customer Flow"
+        }
+      ],
+      "ticketCount": 20,
+      "why": "Buying licenses for a spouse or child still means extra checkouts. One cart for other people is how families actually buy. Minnesota, Mississippi, Missouri, and anyone using household sales will feel this.",
       "rank": null
     },
     {
@@ -3234,6 +3132,65 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-117",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Staff can correct registration start and end dates",
+      "ticketTitle": "Edit Reg Validity Dates (CR) (All)",
+      "epicTitle": "Edit Reg Validity Dates (CR) (All)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Minnesota",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-138",
+          "name": "10.9 - 10.9\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow manual adjustment of registration expiration date by administrators with the proper role- based security level."
+        },
+        {
+          "key": "MDWFP-148",
+          "name": "10.19 - 10.19\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 All historical information and comments must be kept so that users can easily identify who owned what boats, when, and how they were registered, and include historical comments made by System administrators and System users,..."
+        },
+        {
+          "key": "MELS-1864",
+          "name": "UAT-VEH-CCA - Need Expiration Date Field on Vehicle Profile"
+        },
+        {
+          "key": "MELS-3319",
+          "name": "UAT-VEH-CC-Vehicle Registration Expiration Date Not Editable"
+        },
+        {
+          "key": "MDWFP-156",
+          "name": "11.6 - 11.6\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow authorized Agency, Agent, or Vendor staff to maintain a narrative comments section for each unique customer record.The System must be capable of recording comments over time and associating each comme..."
+        }
+      ],
+      "ticketCount": 5,
+      "why": "Staff issue a registration with the wrong start or end date and cannot fix it without a ticket. Louisiana, Minnesota, and Mississippi need a staff correction path. Customers should not wait on PayIt for a date typo.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1185",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Configurable Vehicle Details by Transaction (LA,MN)",
+      "ticketTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
+      "epicTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
+      "clients": [
+        "Louisiana",
+        "Minnesota",
+        "Mississippi"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1375",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -3297,6 +3254,81 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-1412",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Fill make and year from the hull ID",
+      "ticketTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
+      "epicTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1848",
+          "name": "Auto populate a boat's manufacturer name based off of the MIC number the Coast Guard assigned"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Hull ID already knows make and year; clerks retype it and mismatch. Autofill from the hull ID for Louisiana, Minnesota, and Mississippi. Faster counter, fewer typos on the title.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1420",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "One primary owner on each vehicle",
+      "ticketTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
+      "epicTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-2538",
+          "name": "Remove Owner Prompt - \"Who is performing the transaction?\""
+        },
+        {
+          "key": "MDWFP-1603",
+          "name": "Co-owner on boat must always keep the primary owner as the primary owner. It should not switch based on who is completing the transaction. "
+        },
+        {
+          "key": "MDWFP-1679",
+          "name": "Clear definition between Owner 1 and Owner 2"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Vehicles end up with two 'primary' owners and then every mailing and liability question is ambiguous. One primary owner. Minnesota, Mississippi, and platform vehicle clients.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1571",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Search and autofill lienholder banks",
+      "ticketTitle": "Financial Institution Selection Search (NN) (ALL)",
+      "epicTitle": "Financial Institution Selection Search (NN) (ALL)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1843",
+          "name": "Auto populate lien holder information for titles "
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Lienholder banks are retyped every time, so names never match. Search and autofill the bank. Title staff stop inventing a new spelling of the same lender.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1617",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -3351,6 +3383,23 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-2838",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "ticketTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "epicTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-2875",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -3361,6 +3410,25 @@ window.ROADMAP_DATA = {
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2889",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "ticketTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "epicTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -3440,32 +3508,18 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-686",
+      "key": "CVEH-3009",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Structured registration and title questions by vehicle type",
-      "ticketTitle": "Reg and Title Question Changes",
-      "epicTitle": "Reg and Title Question Changes",
+      "title": "Dealer and manufacturer registrations \u2014 co-owners",
+      "ticketTitle": "Dealer and manufacturer registrations \u2014 co-owners",
+      "epicTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Registration and title questions are a blob instead of a structure by vehicle type. A boat asks car questions and clerks skip or guess. PayIt-owned so later states inherit a sane form.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2838",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "ticketTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "epicTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
         "Louisiana"
       ],
       "tickets": [],
@@ -3474,18 +3528,35 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2889",
+      "key": "CVEH-3011",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "ticketTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "epicTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
+      "title": "Vehicle registration \u2014 owners come before the products",
+      "ticketTitle": "Vehicle registration \u2014 owners come before the products",
+      "epicTitle": "Vehicle registration \u2014 owners come before the products",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota",
         "Mississippi",
         "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-3026",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "ticketTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "epicTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
+      "clients": [
+        "New Hampshire"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -3499,7 +3570,7 @@ window.ROADMAP_DATA = {
       "title": "Require boat inspections before registration when the rules say so",
       "ticketTitle": "Inspections (FF) [LA, MS]",
       "epicTitle": "Inspections (FF) [LA, MS]",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Louisiana",
@@ -3524,158 +3595,72 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-117",
+      "key": "CVEH-686",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Staff can correct registration start and end dates",
-      "ticketTitle": "Edit Reg Validity Dates (CR) (All)",
-      "epicTitle": "Edit Reg Validity Dates (CR) (All)",
-      "sprint": "Priority Unrefined Work",
+      "title": "Structured registration and title questions by vehicle type",
+      "ticketTitle": "Reg and Title Question Changes",
+      "epicTitle": "Reg and Title Question Changes",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-138",
-          "name": "10.9 - 10.9\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow manual adjustment of registration expiration date by administrators with the proper role- based security level."
-        },
-        {
-          "key": "MDWFP-148",
-          "name": "10.19 - 10.19\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 All historical information and comments must be kept so that users can easily identify who owned what boats, when, and how they were registered, and include historical comments made by System administrators and System users,..."
-        },
-        {
-          "key": "MELS-1864",
-          "name": "UAT-VEH-CCA - Need Expiration Date Field on Vehicle Profile"
-        },
-        {
-          "key": "MELS-3319",
-          "name": "UAT-VEH-CC-Vehicle Registration Expiration Date Not Editable"
-        },
-        {
-          "key": "MDWFP-156",
-          "name": "11.6 - 11.6\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow authorized Agency, Agent, or Vendor staff to maintain a narrative comments section for each unique customer record.The System must be capable of recording comments over time and associating each comme..."
-        }
-      ],
-      "ticketCount": 5,
-      "why": "Staff issue a registration with the wrong start or end date and cannot fix it without a ticket. Louisiana, Minnesota, and Mississippi need a staff correction path. Customers should not wait on PayIt for a date typo.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1412",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Fill make and year from the hull ID",
-      "ticketTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
-      "epicTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
-      "sprint": "Priority Unrefined Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1848",
-          "name": "Auto populate a boat's manufacturer name based off of the MIC number the Coast Guard assigned"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Hull ID already knows make and year; clerks retype it and mismatch. Autofill from the hull ID for Louisiana, Minnesota, and Mississippi. Faster counter, fewer typos on the title.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1571",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Search and autofill lienholder banks",
-      "ticketTitle": "Financial Institution Selection Search (NN) (ALL)",
-      "epicTitle": "Financial Institution Selection Search (NN) (ALL)",
-      "sprint": "Priority Unrefined Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1843",
-          "name": "Auto populate lien holder information for titles "
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Lienholder banks are retyped every time, so names never match. Search and autofill the bank. Title staff stop inventing a new spelling of the same lender.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2879",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "ticketTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "epicTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Ohio",
-        "Missouri",
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Registration and title questions are a blob instead of a structure by vehicle type. A boat asks car questions and clerks skip or guess. PayIt-owned so later states inherit a sane form.",
       "rank": null
     },
     {
-      "key": "CVEH-2895",
+      "key": "FNCL-1547",
       "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Ownership letter \u2014 one letter for every vehicles client",
-      "ticketTitle": "Ownership letter \u2014 one letter for every vehicles client",
-      "epicTitle": "Ownership letter \u2014 one letter for every vehicles client",
-      "sprint": "2027 Q1 - All Work",
+      "project": "FNCL",
+      "title": "Accounting reports \u2014 next set",
+      "ticketTitle": "Accounting Reports 3 (FF) (MO,MN)",
+      "epicTitle": "Accounting Reports 3 (FF) (MO,MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2240",
+          "name": "Reports: Product Sales Report - Does it exist?"
+        },
+        {
+          "key": "COMO-438",
+          "name": "2.21.3\u00a0- ACH Reporting"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Minnesota and Missouri still need the next set of accounting reports they close the books on. If a report is missing, they keep a shadow spreadsheet. This is finance's month-end, not a dashboard for fun.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-1626",
+      "q": "2027 Q2",
+      "project": "FNCL",
+      "title": "Accounting reports \u2014 additional states",
+      "ticketTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
+      "epicTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
+        "Missouri",
+        "Mississippi",
         "Minnesota",
-        "Louisiana",
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1420",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "One primary owner on each vehicle",
-      "ticketTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
-      "epicTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
-      "sprint": "Vehicles 2026-Q1-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi"
+        "Louisiana"
       ],
       "tickets": [
         {
-          "key": "MELS-2538",
-          "name": "Remove Owner Prompt - \"Who is performing the transaction?\""
-        },
-        {
-          "key": "MDWFP-1603",
-          "name": "Co-owner on boat must always keep the primary owner as the primary owner. It should not switch based on who is completing the transaction. "
-        },
-        {
-          "key": "MDWFP-1679",
-          "name": "Clear definition between Owner 1 and Owner 2"
+          "key": "COMO-438",
+          "name": "2.21.3\u00a0- ACH Reporting"
         }
       ],
-      "ticketCount": 3,
-      "why": "Vehicles end up with two 'primary' owners and then every mailing and liability question is ambiguous. One primary owner. Minnesota, Mississippi, and platform vehicle clients.",
+      "ticketCount": 1,
+      "why": "Additional states need those same accounting reports, not a one-off for the first two. Louisiana, Minnesota, Mississippi, and Missouri all have to file. Same reports, more books.",
       "rank": null
     },
     {
@@ -3807,65 +3792,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-1547",
-      "q": "2027 Q2",
-      "project": "FNCL",
-      "title": "Accounting reports \u2014 next set",
-      "ticketTitle": "Accounting Reports 3 (FF) (MO,MN)",
-      "epicTitle": "Accounting Reports 3 (FF) (MO,MN)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2240",
-          "name": "Reports: Product Sales Report - Does it exist?"
-        },
-        {
-          "key": "COMO-438",
-          "name": "2.21.3\u00a0- ACH Reporting"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Minnesota and Missouri still need the next set of accounting reports they close the books on. If a report is missing, they keep a shadow spreadsheet. This is finance's month-end, not a dashboard for fun.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-1626",
-      "q": "2027 Q2",
-      "project": "FNCL",
-      "title": "Accounting reports \u2014 additional states",
-      "ticketTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
-      "epicTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri",
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-438",
-          "name": "2.21.3\u00a0- ACH Reporting"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Additional states need those same accounting reports, not a one-off for the first two. Louisiana, Minnesota, Mississippi, and Missouri all have to file. Same reports, more books.",
-      "rank": null
-    },
-    {
       "key": "FNCL-74",
       "q": "2027 Q2",
       "project": "FNCL",
       "title": "Take cash and card (or multiple tenders) on a single sale",
       "ticketTitle": "Enhanced Multi-Tender Payment Handling and Configurable Tender Types (NN) (FF) (LA)",
       "epicTitle": "Enhanced Multi-Tender Payment Handling and Configurable Tender Types (NN) (FF) (LA)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Louisiana",
@@ -3908,80 +3841,35 @@ window.ROADMAP_DATA = {
       "ticketTitle": "MO Requests (Pt. 1 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 1 of 4) (MO)",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Ohio"
       ],
       "tickets": [
         {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
+          "key": "COMO-1446",
+          "name": "Draw Award Policy restricted to one Draw App for mapping"
         },
         {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
+          "key": "COMO-1503",
+          "name": "Products>Policies: Some Weird when managing match license year toggle"
         },
         {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
+          "key": "COMO-2007",
+          "name": "Products>Max Qty/Sale Policy: Set at 25, but stopping at 10"
         },
         {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
+          "key": "COMO-1955",
+          "name": "Copy Draw does not allow for Hunt Choice Selection"
         },
         {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+          "key": "COMO-2598",
+          "name": "Products: Same Code/License Year Error "
         }
       ],
-      "ticketCount": 13,
+      "ticketCount": 5,
       "why": "First slice of Missouri's contracted licensing requests, not a single product. Capacity is reserved so COMO licensing tickets can close. Use the linked tickets when you brief a customer.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3770",
-      "q": "2027 Q2",
-      "project": "LICS",
-      "title": "Missouri-requested licensing (part 3 of 4)",
-      "ticketTitle": "MO Requests (Pt. 3 of 4) (MO)",
-      "epicTitle": "MO Requests (Pt. 3 of 4) (MO)",
-      "sprint": "",
-      "shirt": "L - 3 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
-        {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
-        }
-      ],
-      "ticketCount": 13,
-      "why": "Third slice of Missouri's licensing request pack. Still a delivery bucket for contracted tickets, not a new license type.",
       "rank": null
     },
     {
@@ -3991,39 +3879,88 @@ window.ROADMAP_DATA = {
       "title": "Missouri-requested licensing (part 2 of 4)",
       "ticketTitle": "MO Requests (Pt. 2 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 2 of 4) (MO)",
-      "sprint": "2027 Q2 - MO Work",
-      "shirt": "L - 3 sprints",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1956",
+          "name": "System allowed creation of duplicate Product codes"
+        },
+        {
+          "key": "COMO-1863",
+          "name": "Admin Sale: Setting residency when not set on customer record  MAJOR ISSUE"
+        },
+        {
+          "key": "COMO-1154",
+          "name": "Products>Copy Season>Fees: Copied Product Fee Est. as FUTURE and Rolled Fee Start Date FWD when it shouldn't have"
+        },
+        {
+          "key": "COMO-1148",
+          "name": "POS>Replacements: Should not display if replacement toggle is 'off'"
+        }
+      ],
+      "ticketCount": 4,
+      "why": "Second slice of the same Missouri licensing request pack. Same rule: do not brief the bucket; brief the COMO tickets inside it.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3770",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Missouri-requested licensing (part 3 of 4)",
+      "ticketTitle": "Transaction search \u2014 find a sale by alternate number",
+      "epicTitle": "Transaction search \u2014 find a sale by alternate number",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Third slice of Missouri's licensing request pack. Still a delivery bucket for contracted tickets, not a new license type.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4113",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "ticketTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "epicTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
       "clients": [
         "Missouri"
       ],
       "tickets": [
         {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
-        {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+          "key": "COMO-94",
+          "name": "2.4.33\u00a0- Reporting"
         }
       ],
-      "ticketCount": 15,
-      "why": "Second slice of the same Missouri licensing request pack. Same rule: do not brief the bucket; brief the COMO tickets inside it.",
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4327",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Product Profile \u2014 edit Product Code after the product is saved",
+      "ticketTitle": "Product Profile \u2014 edit Product Code after the product is saved",
+      "epicTitle": "Product Profile \u2014 edit Product Code after the product is saved",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -4145,36 +4082,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-447",
-      "q": "2027 Q2",
-      "project": "RESRV",
-      "title": "Favorite people list and join events as a group",
-      "ticketTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
-      "epicTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-177",
-          "name": "2.6.7\u00a0- Favorite Event Staff"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "People hunt and take classes as a group, then register one by one. Favorites and join-as-group is how families and clubs actually sign up. Minnesota and Missouri.",
-      "rank": null
-    },
-    {
       "key": "RESRV-437",
       "q": "2027 Q2",
       "project": "RESRV",
       "title": "Warn on duplicate locations and double-booked facilities; relax rigid seat limits",
       "ticketTitle": "Duplicate Engagement Location Prevention and Management Logic (FF) (AR, MN, OH, OR)",
       "epicTitle": "Duplicate Engagement Location Prevention and Management Logic (FF) (AR, MN, OH, OR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Minnesota",
@@ -4205,13 +4119,36 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "RESRV-447",
+      "q": "2027 Q2",
+      "project": "RESRV",
+      "title": "Favorite people list and join events as a group",
+      "ticketTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
+      "epicTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-177",
+          "name": "2.6.7\u00a0- Favorite Event Staff"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "People hunt and take classes as a group, then register one by one. Favorites and join-as-group is how families and clubs actually sign up. Minnesota and Missouri.",
+      "rank": null
+    },
+    {
       "key": "SYST-2277",
       "q": "2027 Q2",
       "project": "SYST",
       "title": "User Platform Detection for Device Type Identification",
       "ticketTitle": "User Platform Detection for Device Type Identification (CR) (MO)",
       "epicTitle": "User Platform Detection for Device Type Identification (CR) (MO)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Missouri",
@@ -4242,7 +4179,7 @@ window.ROADMAP_DATA = {
       "title": "Automated HIP File Generation & Configuration (All",
       "ticketTitle": "Automated HIP File Generation & Configuration (NN) (All)",
       "epicTitle": "Automated HIP File Generation & Configuration (NN) (All)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota",
@@ -4270,7 +4207,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri-requested platform (part 1 of 2)",
       "ticketTitle": "MO Requests (Pt. 1 of 2) (MO)",
       "epicTitle": "MO Requests (Pt. 1 of 2) (MO)",
-      "sprint": "SYST Bug Surge 2025-Q4-S5",
+      "sprint": "",
       "shirt": "2XL - 8 sprints",
       "clients": [
         "Missouri"
@@ -4303,6 +4240,65 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 48,
       "why": "First half of Missouri's contracted platform request pack (Control Center, customer, cross-cutting tickets). Brief the COMO list, not the bucket. XXL because it is many tickets, not one screen.",
+      "rank": null
+    },
+    {
+      "key": "SYST-4500",
+      "q": "2027 Q2",
+      "project": "SYST",
+      "title": "Readable notification history with actual email content",
+      "ticketTitle": "Update Notifications History for usability/readability",
+      "epicTitle": "Update Notifications History for usability/readability",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri",
+        "Arkansas",
+        "Louisiana",
+        "Minnesota",
+        "Mississippi",
+        "Oregon"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1904",
+          "name": "Questions around Notification History"
+        },
+        {
+          "key": "COMO-134",
+          "name": "2.5.33\u00a0- Manual Journals"
+        },
+        {
+          "key": "COMO-145",
+          "name": "2.5.44\u00a0\u00a0- Auto Renewal"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Notification history is a list of labels with no body, so staff cannot see what the customer was actually emailed. Show the content. Missouri and platform support both need this to answer 'I never got it.'",
+      "rank": null
+    },
+    {
+      "key": "SYST-5197",
+      "q": "2027 Q2",
+      "project": "SYST",
+      "title": "Additional print templates and product fee-type setup",
+      "ticketTitle": "Additional print templates and product fee-type setup",
+      "epicTitle": "Additional print templates and product fee-type setup",
+      "sprint": "",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Minnesota",
+        "Arkansas",
+        "Louisiana",
+        "Mississippi",
+        "Missouri",
+        "Ohio",
+        "Oregon",
+        "Cherokee"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -4397,7 +4393,7 @@ window.ROADMAP_DATA = {
       "title": "Admin and API for Mobile Features (All)",
       "ticketTitle": "Admin and API for Mobile Features (NN) (All)",
       "epicTitle": "Admin and API for Mobile Features (NN) (All)",
-      "sprint": "AR Mobile Sprint 47",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota"
@@ -4596,60 +4592,19 @@ window.ROADMAP_DATA = {
       "ticketTitle": "MO Requests (Pt. 4 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 4 of 4) (MO)",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Oregon"
       ],
       "tickets": [
-        {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
         {
           "key": "COMO-1803",
           "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
-        }
-      ],
-      "ticketCount": 13,
-      "why": "Fourth and last slice of Missouri's licensing request pack. Closes the contracted licensing list for that year. Still a bucket\u2014use the linked tickets in a client meeting.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4113",
-      "q": "2027 Q3",
-      "project": "LICS",
-      "title": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "ticketTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "epicTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-94",
-          "name": "2.4.33\u00a0- Reporting"
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Fourth and last slice of Missouri's licensing request pack. Closes the contracted licensing list for that year. Still a bucket\u2014use the linked tickets in a client meeting.",
       "rank": null
     },
     {
@@ -4777,13 +4732,55 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-4103",
+      "q": "2027 Q3",
+      "project": "SYST",
+      "title": "Missouri-requested platform (part 2 of 2)",
+      "ticketTitle": "MO Requests (Pt. 2 of 2) (MO)",
+      "epicTitle": "MO Requests (Pt. 2 of 2) (MO)",
+      "sprint": "",
+      "shirt": "2XL - 8 sprints",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1984",
+          "name": "Certification Type Policy - Required to drive attestment at certain vendor types ONLY"
+        },
+        {
+          "key": "COMO-1900",
+          "name": "Roles>POS Clerk: Don't Show SSN still shows last 4 but not always"
+        },
+        {
+          "key": "COMO-1787",
+          "name": "Print Templates: Print Exemption Type on Template"
+        },
+        {
+          "key": "COMO-1374",
+          "name": "Peer to Peer Create New Automatically linked, no approve/deny option"
+        },
+        {
+          "key": "COMO-1198",
+          "name": "POS and CC: Creating CID on New Account Prior to Saving Acct"
+        },
+        {
+          "key": "COMO-1932",
+          "name": "PILogin Does Not Work"
+        }
+      ],
+      "ticketCount": 44,
+      "why": "Second half of Missouri's platform request pack. XXL for the same reason as part 1: many contracted tickets, one delivery bucket.",
+      "rank": null
+    },
+    {
       "key": "SYST-856",
       "q": "2027 Q3",
       "project": "SYST",
       "title": "Merge duplicate customers into one surviving record",
       "ticketTitle": "Interactive Customer Merge Management / Prime Customer Record (FF) (MO)",
       "epicTitle": "Interactive Customer Merge Management / Prime Customer Record (FF) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Arkansas",
@@ -4820,48 +4817,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 8,
       "why": "Duplicate customers split sales, harvest, and money across two people. Merge into one surviving record for Arkansas, Louisiana, Minnesota, and Missouri. This is how you stop refunding the wrong file.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4103",
-      "q": "2027 Q3",
-      "project": "SYST",
-      "title": "Missouri-requested platform (part 2 of 2)",
-      "ticketTitle": "MO Requests (Pt. 2 of 2) (MO)",
-      "epicTitle": "MO Requests (Pt. 2 of 2) (MO)",
-      "sprint": "2027 Q1",
-      "shirt": "2XL - 8 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1984",
-          "name": "Certification Type Policy - Required to drive attestment at certain vendor types ONLY"
-        },
-        {
-          "key": "COMO-1900",
-          "name": "Roles>POS Clerk: Don't Show SSN still shows last 4 but not always"
-        },
-        {
-          "key": "COMO-1787",
-          "name": "Print Templates: Print Exemption Type on Template"
-        },
-        {
-          "key": "COMO-1374",
-          "name": "Peer to Peer Create New Automatically linked, no approve/deny option"
-        },
-        {
-          "key": "COMO-1198",
-          "name": "POS and CC: Creating CID on New Account Prior to Saving Acct"
-        },
-        {
-          "key": "COMO-1932",
-          "name": "PILogin Does Not Work"
-        }
-      ],
-      "ticketCount": 44,
-      "why": "Second half of Missouri's platform request pack. XXL for the same reason as part 1: many contracted tickets, one delivery bucket.",
       "rank": null
     },
     {
@@ -5094,6 +5049,29 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4269",
+      "q": "2027 Q4",
+      "project": "LICS",
+      "title": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "ticketTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "epicTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Mississippi",
+        "Arkansas"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-2439",
+          "name": "Commercial Application Submission Notifications - Ability to send notification to all members of the task user group"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-4274",
       "q": "2027 Q4",
       "project": "LICS",
@@ -5107,29 +5085,6 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4269",
-      "q": "2027 Q4",
-      "project": "LICS",
-      "title": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "ticketTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "epicTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Mississippi",
-        "Arkansas"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-2439",
-          "name": "Commercial Application Submission Notifications - Ability to send notification to all members of the task user group"
-        }
-      ],
-      "ticketCount": 1,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
@@ -5200,6 +5155,28 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "RESRV-462",
+      "q": "2027 Q4",
+      "project": "RESRV",
+      "title": "Filter event reports by type, location, capacity, and volunteer roles",
+      "ticketTitle": "Criteria for Event Reports (FF) (OH)",
+      "epicTitle": "Criteria for Event Reports (FF) (OH)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-169",
+          "name": "5.1.6 Event Configuration"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Ohio event reports cannot filter by type, location, capacity, or volunteer roles, so they export and slice in Excel. Filters in CORE are how a coordinator runs the week.",
+      "rank": null
+    },
+    {
       "key": "RESRV-463",
       "q": "2027 Q4",
       "project": "RESRV",
@@ -5219,28 +5196,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 1,
       "why": "A customer cannot hold seats at two Ohio events on the same day, even when that is allowed. Families book a morning class and an evening hunt. Lift the false restriction.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-462",
-      "q": "2027 Q4",
-      "project": "RESRV",
-      "title": "Filter event reports by type, location, capacity, and volunteer roles",
-      "ticketTitle": "Criteria for Event Reports (FF) (OH)",
-      "epicTitle": "Criteria for Event Reports (FF) (OH)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "CROH-169",
-          "name": "5.1.6 Event Configuration"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Ohio event reports cannot filter by type, location, capacity, or volunteer roles, so they export and slice in Excel. Filters in CORE are how a coordinator runs the week.",
       "rank": null
     },
     {
@@ -5311,7 +5266,7 @@ window.ROADMAP_DATA = {
       "title": "Control Center and counter usability fixes from client feedback",
       "ticketTitle": "Control Center & POS UI/UX Enhancements (FF) (MO, All States)",
       "epicTitle": "Control Center & POS UI/UX Enhancements (FF) (MO, All States)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Missouri",
@@ -5555,7 +5510,7 @@ window.ROADMAP_DATA = {
       "title": "Volunteer expenses and reimbursements, including personal vehicles",
       "ticketTitle": "CV-391 - Phase 2 - Volunteer Expenses & Reimbursements (OR)",
       "epicTitle": "CV-391 - Phase 2 - Volunteer Expenses & Reimbursements (OR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Oregon"
@@ -5588,6 +5543,52 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 17,
       "why": "Oregon volunteers drive personal vehicles and need expenses reimbursed. CORE has no place for that, so it lives in spreadsheets. Reimbursement is how they keep volunteers.",
+      "rank": null
+    },
+    {
+      "key": "SYST-1041",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Enhanced Agent Identity, Vendor Association, and POS Usability (MO, MN)",
+      "ticketTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
+      "epicTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Arkansas",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-1087",
+          "name": "1 user for agents w/ multiple locations"
+        },
+        {
+          "key": "COMO-709",
+          "name": "POS: Others Actions Vs. Agent Tools"
+        },
+        {
+          "key": "COMO-578",
+          "name": "Licensing POS - Update Order/Remove Agent Options"
+        },
+        {
+          "key": "COMO-689",
+          "name": "Vendors Gap"
+        },
+        {
+          "key": "COMO-353",
+          "name": "2.15.18\u00a0- Single Users for Multiple Agents"
+        },
+        {
+          "key": "COMO-67",
+          "name": "2.4.6\u00a0- Allow administrative users to manage accounts"
+        }
+      ],
+      "ticketCount": 18,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -5633,6 +5634,88 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-5142",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri CMS FAQ Images and POS Vocabulary",
+      "ticketTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
+      "epicTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2381",
+          "name": "CMS>FAQS: Unable to add more than one image to an FAQ. This needs to be fixed for go live"
+        },
+        {
+          "key": "COMO-1389",
+          "name": "POS: Change Tile Titles to Match Missouri Terminology"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5143",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri Marketing Tag Lookup Cleanup",
+      "ticketTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
+      "epicTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1983",
+          "name": "Marketing Tag Custom Lookups - ALL need to be removed"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5144",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri Notification Resend and Correspondence",
+      "ticketTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
+      "epicTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-776",
+          "name": "2.4.45 - Resending of Notifications"
+        },
+        {
+          "key": "COMO-775",
+          "name": "2.4.44 - Correspondence Notifications"
+        },
+        {
+          "key": "COMO-194",
+          "name": "2.6.24\u00a0- Notifications"
+        },
+        {
+          "key": "COMO-2185",
+          "name": "Reports>Sales by Time Period Report: Received 2 notifications for the same report"
+        }
+      ],
+      "ticketCount": 4,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "SYST-5145",
       "q": "2028 Q1",
       "project": "SYST",
@@ -5663,107 +5746,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-1041",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Enhanced Agent Identity, Vendor Association, and POS Usability (MO, MN)",
-      "ticketTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
-      "epicTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
-      "sprint": "Changes - Future work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Missouri",
-        "Arkansas",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-1087",
-          "name": "1 user for agents w/ multiple locations"
-        },
-        {
-          "key": "COMO-709",
-          "name": "POS: Others Actions Vs. Agent Tools"
-        },
-        {
-          "key": "COMO-578",
-          "name": "Licensing POS - Update Order/Remove Agent Options"
-        },
-        {
-          "key": "COMO-689",
-          "name": "Vendors Gap"
-        },
-        {
-          "key": "COMO-353",
-          "name": "2.15.18\u00a0- Single Users for Multiple Agents"
-        },
-        {
-          "key": "COMO-67",
-          "name": "2.4.6\u00a0- Allow administrative users to manage accounts"
-        }
-      ],
-      "ticketCount": 18,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5142",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri CMS FAQ Images and POS Vocabulary",
-      "ticketTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
-      "epicTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2381",
-          "name": "CMS>FAQS: Unable to add more than one image to an FAQ. This needs to be fixed for go live"
-        },
-        {
-          "key": "COMO-1389",
-          "name": "POS: Change Tile Titles to Match Missouri Terminology"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5143",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri Marketing Tag Lookup Cleanup",
-      "ticketTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
-      "epicTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1983",
-          "name": "Marketing Tag Custom Lookups - ALL need to be removed"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "SYST-5146",
       "q": "2028 Q1",
       "project": "SYST",
       "title": "Missouri Call Center Fulfillment",
       "ticketTitle": "Missouri Call Center Fulfillment (CR) (MO)",
       "epicTitle": "Missouri Call Center Fulfillment (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -5789,7 +5778,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Hard Card Reissue from Customer Record",
       "ticketTitle": "Missouri Hard Card Reissue from Customer Record (CR) (MO)",
       "epicTitle": "Missouri Hard Card Reissue from Customer Record (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -5805,69 +5794,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-5144",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri Notification Resend and Correspondence",
-      "ticketTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
-      "epicTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
-      "sprint": "MEDA 2025-Q3-S06",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-776",
-          "name": "2.4.45 - Resending of Notifications"
-        },
-        {
-          "key": "COMO-775",
-          "name": "2.4.44 - Correspondence Notifications"
-        },
-        {
-          "key": "COMO-194",
-          "name": "2.6.24\u00a0- Notifications"
-        },
-        {
-          "key": "COMO-2185",
-          "name": "Reports>Sales by Time Period Report: Received 2 notifications for the same report"
-        }
-      ],
-      "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-2766",
-      "q": "2028 Q2",
-      "project": "LICS",
-      "title": "After the hunt, the permit holder confirms which named partners showed up",
-      "ticketTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
-      "epicTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "CROH-156",
-          "name": "4.5.4 Confirm Customer Partners in Survey"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "After the Ohio hunt, the permit holder must confirm which named partners actually showed up. Today that is a phone call or nothing. The regulation cares who was in the field.",
-      "rank": null
-    },
-    {
       "key": "LICS-2663",
       "q": "2028 Q2",
       "project": "LICS",
       "title": "Sell by one map (hunt area) and report harvest on another (deer permit area)",
       "ticketTitle": "Geo boundaries for sale and harvest (NN) (MN)",
       "epicTitle": "Geo boundaries for sale and harvest (NN) (MN)",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota",
@@ -5905,6 +5838,28 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-2766",
+      "q": "2028 Q2",
+      "project": "LICS",
+      "title": "After the hunt, the permit holder confirms which named partners showed up",
+      "ticketTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
+      "epicTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-156",
+          "name": "4.5.4 Confirm Customer Partners in Survey"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "After the Ohio hunt, the permit holder must confirm which named partners actually showed up. Today that is a phone call or nothing. The regulation cares who was in the field.",
+      "rank": null
+    },
+    {
       "key": "SYST-5148",
       "q": "2028 Q2",
       "project": "SYST",
@@ -5933,7 +5888,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Customer Record Open Failures",
       "ticketTitle": "Missouri Customer Record Open Failures (CR) (MO)",
       "epicTitle": "Missouri Customer Record Open Failures (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -5959,7 +5914,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Business Profile Field Visibility",
       "ticketTitle": "Missouri Business Profile Field Visibility (CR) (MO)",
       "epicTitle": "Missouri Business Profile Field Visibility (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -5981,7 +5936,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Control Center Password Reset URL",
       "ticketTitle": "Missouri Control Center Password Reset URL (CR) (MO)",
       "epicTitle": "Missouri Control Center Password Reset URL (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -6007,7 +5962,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Category Group Delete",
       "ticketTitle": "Missouri Category Group Delete (CR) (MO)",
       "epicTitle": "Missouri Category Group Delete (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -6029,7 +5984,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Peer Linked User Create",
       "ticketTitle": "Missouri Peer Linked User Create (CR) (MO)",
       "epicTitle": "Missouri Peer Linked User Create (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -6051,7 +6006,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri POS History After Merge",
       "ticketTitle": "Missouri POS History After Merge (CR) (MO)",
       "epicTitle": "Missouri POS History After Merge (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -6212,8 +6167,7 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q3-S5",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
-        "Arkansas",
-        "Ohio"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -6230,11 +6184,7 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q3-S6",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Ohio",
-        "Michigan",
-        "Minnesota",
-        "Arkansas",
-        "Mississippi"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -6800,59 +6750,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-1093",
-      "q": "2026 Q3",
-      "project": "RESRV",
-      "title": "Support ADA Accommodation Process",
-      "ticketTitle": "Support ADA Accommodation Process (MO)",
-      "epicTitle": "Support ADA Accommodation Process (MO)",
-      "sprint": "Core RESRV 2026-Q3-S4",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1810",
-          "name": "VEMS: ADA Accommodation Tracking Function"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1517",
-      "q": "2026 Q3",
-      "project": "RESRV",
-      "title": "Supporting Physical and On-Line Classes",
-      "ticketTitle": "Supporting Physical and On-Line Classes (MO)",
-      "epicTitle": "Supporting Physical and On-Line Classes (MO)",
-      "sprint": "Core RESRV 2026-Q3-S5",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Oregon",
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "OV-4930",
-          "name": "Online Event Occurrence - Create/Edit Online Occurrence (1589)(CC)"
-        },
-        {
-          "key": "OV-4929",
-          "name": "Online Event Occurrence - Occurrences Tab Button and Search Results (1587)(CC)"
-        },
-        {
-          "key": "OV-4931",
-          "name": "Online Event Occurrence - Int Display and Logic (INT)"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "RESRV-449",
       "q": "2026 Q3",
       "project": "RESRV",
@@ -7282,7 +7179,7 @@ window.ROADMAP_DATA = {
       "title": "Move mobile builds from Azure DevOps to GitHub and Fastlane",
       "ticketTitle": "Switch from Azure DevOps to GitHub and FastLane",
       "epicTitle": "Switch from Azure DevOps to GitHub and FastLane",
-      "sprint": "CALM 2026-Q4-S4",
+      "sprint": "CALM 2026-Q4-S5",
       "shirt": "M - 2 sprints",
       "clients": [
         "Michigan"
@@ -7290,23 +7187,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "Mobile builds still depend on a pipeline we are leaving. If we do not move to GitHub and Fastlane, every client release gets slower and riskier. Hunters never see this; product managers will if a season build cannot ship.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3516",
-      "q": "2026 Q4",
-      "project": "CALM",
-      "title": "Sort and paginate available vs submitted surveys on mobile",
-      "ticketTitle": "Survey Tab updates (MI)",
-      "epicTitle": "Survey Tab updates (MI)",
-      "sprint": "CALM 2026-Q4-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Michigan"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Michigan officers and biologists cannot tell submitted surveys from ones still on the device when the list is one long scroll. Sort and page so field staff find the right survey without calling support. This is a field-time saver, not a new survey type.",
       "rank": null
     },
     {
@@ -7336,16 +7216,33 @@ window.ROADMAP_DATA = {
       "sprint": "CALM 2026-Q4-S6",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Ohio",
+        "Arkansas",
         "Michigan",
         "Minnesota",
-        "Arkansas",
         "Mississippi",
+        "Ohio",
         "Cherokee"
       ],
       "tickets": [],
       "ticketCount": 0,
       "why": "Routine mobile release work for Q4: submit, fix, ship. If this slips, hunters stay on a stale build through fall. Not a product announcement.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3516",
+      "q": "2026 Q4",
+      "project": "CALM",
+      "title": "Sort and paginate available vs submitted surveys on mobile",
+      "ticketTitle": "Survey Tab updates (MI)",
+      "epicTitle": "Survey Tab updates (MI)",
+      "sprint": "CALM 2026-Q4-S6",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Michigan"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Michigan officers and biologists cannot tell submitted surveys from ones still on the device when the list is one long scroll. Sort and page so field staff find the right survey without calling support. This is a field-time saver, not a new survey type.",
       "rank": null
     },
     {
@@ -7415,38 +7312,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-1586",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicle Ownership Transfer Pending State (LA, MS, MN)",
-      "ticketTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
-      "epicTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
-      "sprint": "CVEH 2026-Q4-S4",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi",
-        "Louisiana",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1593",
-          "name": "Pending Owner status when a boat application is in pending or more information needed. "
-        },
-        {
-          "key": "MDWFP-1480",
-          "name": "Online Boat application that has titles and liens is making it disappear when the customer uploads their transfer request."
-        },
-        {
-          "key": "MELS-2361",
-          "name": "Vehicle - Transfer to Same Owner (Add/Remove Owner) - Retain Owner Information"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "CVEH-1815",
       "q": "2026 Q4",
       "project": "CVEH",
@@ -7511,13 +7376,45 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-1586",
+      "q": "2026 Q4",
+      "project": "CVEH",
+      "title": "Vehicle Ownership Transfer Pending State (LA, MS, MN)",
+      "ticketTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
+      "epicTitle": "Vehicle transfer \u2014 keep the current owner until an approval-required registration is approved",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Louisiana",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1593",
+          "name": "Pending Owner status when a boat application is in pending or more information needed. "
+        },
+        {
+          "key": "MDWFP-1480",
+          "name": "Online Boat application that has titles and liens is making it disappear when the customer uploads their transfer request."
+        },
+        {
+          "key": "MELS-2361",
+          "name": "Vehicle - Transfer to Same Owner (Add/Remove Owner) - Retain Owner Information"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1577",
       "q": "2026 Q4",
       "project": "CVEH",
       "title": "Configurable Dealer Product Quantities and Cross-Sells (LA, MN, MS)",
       "ticketTitle": "Minnesota dealer and manufacturer plates \u2014 included quantity, added plates, and renewal fulfillment",
       "epicTitle": "Minnesota dealer and manufacturer plates \u2014 included quantity, added plates, and renewal fulfillment",
-      "sprint": "CVEH 2026-Q4-S5",
+      "sprint": "CVEH 2026-Q4-S6",
       "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
@@ -7539,32 +7436,6 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-1545",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Support 1099-NEC for IRS IRIS Format",
-      "ticketTitle": "Support 1099-NEC for IRS IRIS Format (FF) (MN)",
-      "epicTitle": "Support 1099-NEC for IRS IRIS Format (FF) (MN)",
-      "sprint": "FNCL 2026-Q4-S2",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-150",
-          "name": "10.4.1 - Tax Reports"
-        },
-        {
-          "key": "MELS-1137",
-          "name": "1099 Federal Forms"
-        }
-      ],
-      "ticketCount": 2,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
@@ -7632,7 +7503,7 @@ window.ROADMAP_DATA = {
       "title": "MN Reconciliation Updates",
       "ticketTitle": "MN Reconciliation Updates (FF) (MN) ",
       "epicTitle": "MN Reconciliation Updates (FF) (MN) ",
-      "sprint": "FNCL 2026-Q4-S5",
+      "sprint": "FNCL 2026-Q4-S4",
       "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
@@ -7641,6 +7512,76 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2701",
+      "q": "2026 Q4",
+      "project": "FNCL",
+      "title": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "sprint": "FNCL 2026-Q4-S6",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-2514",
+          "name": "UAT-VEH-POS-No option for POS user to navigate to customer's full vehicle list from vehicle search results"
+        },
+        {
+          "key": "MELS-3927",
+          "name": "UAT-VEH-POS & CC:Additional Sales Tax transaction not linked to vehicle or customer; receipt and purchase history missing vehicle details"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3064",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Residency, contiguous acres, and landowner attestations",
+      "ticketTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
+      "epicTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1581",
+          "name": "Land Profile: Contiguous"
+        },
+        {
+          "key": "COMO-1624",
+          "name": "Land Profile: How does residency limitations play a role in land profile collection?"
+        },
+        {
+          "key": "COMO-1402",
+          "name": "Product 101: 75+ Acre Policy"
+        },
+        {
+          "key": "COMO-1590",
+          "name": "Land Profile: Land Profile Validation Level - We need more info on this"
+        },
+        {
+          "key": "COMO-1594",
+          "name": "Land Profile>Attestation: Attestation is only required by the customer, not by admin staff"
+        },
+        {
+          "key": "COMO-1481",
+          "name": "Landowner Design Issues"
+        }
+      ],
+      "ticketCount": 16,
+      "why": "Missouri landowner permits depend on residency, contiguous acres, and attestations that CORE does not enforce cleanly. Get those wrong and a permit is issued on land that does not qualify. This is eligibility, not a form tweak.",
       "rank": null
     },
     {
@@ -7766,6 +7707,25 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4286",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-2740",
       "q": "2026 Q4",
       "project": "LICS",
@@ -7808,48 +7768,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-3064",
-      "q": "2026 Q4",
-      "project": "LICS",
-      "title": "Residency, contiguous acres, and landowner attestations",
-      "ticketTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
-      "epicTitle": "Customer Land Profile Attestation / Contiguous / Residency Requirements (MO)",
-      "sprint": "LICS 2026-Q4-S6",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1581",
-          "name": "Land Profile: Contiguous"
-        },
-        {
-          "key": "COMO-1624",
-          "name": "Land Profile: How does residency limitations play a role in land profile collection?"
-        },
-        {
-          "key": "COMO-1402",
-          "name": "Product 101: 75+ Acre Policy"
-        },
-        {
-          "key": "COMO-1590",
-          "name": "Land Profile: Land Profile Validation Level - We need more info on this"
-        },
-        {
-          "key": "COMO-1594",
-          "name": "Land Profile>Attestation: Attestation is only required by the customer, not by admin staff"
-        },
-        {
-          "key": "COMO-1481",
-          "name": "Landowner Design Issues"
-        }
-      ],
-      "ticketCount": 16,
-      "why": "Missouri landowner permits depend on residency, contiguous acres, and attestations that CORE does not enforce cleanly. Get those wrong and a permit is issued on land that does not qualify. This is eligibility, not a form tweak.",
-      "rank": null
-    },
-    {
       "key": "RESRV-1381",
       "q": "2026 Q4",
       "project": "RESRV",
@@ -7864,33 +7782,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "Missouri needs to tag which division owns an event so Education and Protection are not sharing a pile. Filters and reports only work if ownership is on the event. This is org structure, not a new calendar.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1519",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Support County / District / Regions Model",
-      "ticketTitle": "Support County / District / Regions Model (MO)",
-      "epicTitle": "Support County / District / Regions Model (MO)",
-      "sprint": "Core RESRV 2026-Q4-S1",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri",
-        "Oregon"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-213",
-          "name": "2.7.10\u00a0\u00a0- Volunteer Reporting"
-        },
-        {
-          "key": "COMO-201",
-          "name": "2.6.31\u00a0- Event Reporting"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -7946,7 +7837,7 @@ window.ROADMAP_DATA = {
       "title": "Stop signup when an event is full; keep waitlists accurate",
       "ticketTitle": "Event Capacity & Waitlist Management (AR, MN, MO, OR)",
       "epicTitle": "Event Capacity & Waitlist Management (AR, MN, MO, OR)",
-      "sprint": "Core RESRV 2026-Q4-S5",
+      "sprint": "Core RESRV 2026-Q4-S4",
       "shirt": "S - 1 sprint",
       "clients": [
         "Mississippi",
@@ -7984,23 +7875,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 7,
       "why": "Events still take signups after they are full, and waitlists lie. Stop the extra seat and keep the waitlist honest. Shared across the states that sell seats in CORE.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-433",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Phase 2 - Grant Revisions",
-      "ticketTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
-      "epicTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Oregon"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -8111,180 +7985,25 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-3711",
+      "key": "SYST-3087",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "Hard Card image selection needs refactored",
-      "ticketTitle": "Hard Card image selection needs refactored",
-      "epicTitle": "Hard Card image selection needs refactored",
-      "sprint": "SYST 2026-Q4-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-235",
-          "name": "2.10.2\u00a0- Conservation Permit Cards 6 Images"
-        },
-        {
-          "key": "COMO-722",
-          "name": "Hard Cards: Unable to manage background images within CC"
-        },
-        {
-          "key": "COMO-236",
-          "name": "2.10.3\u00a0- Conservation Permit Cards Image Mgmt"
-        },
-        {
-          "key": "CROH-905",
-          "name": "Hard Card selection process"
-        },
-        {
-          "key": "CROH-61",
-          "name": "1.6.1 Hard Card Fulfillment"
-        }
-      ],
-      "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4500",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Readable notification history with actual email content",
-      "ticketTitle": "Update Notifications History for usability/readability",
-      "epicTitle": "Update Notifications History for usability/readability",
-      "sprint": "SYST 2026-Q4-S5",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri",
-        "Arkansas",
-        "Louisiana",
-        "Minnesota",
-        "Mississippi",
-        "Oregon"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1904",
-          "name": "Questions around Notification History"
-        },
-        {
-          "key": "COMO-134",
-          "name": "2.5.33\u00a0- Manual Journals"
-        },
-        {
-          "key": "COMO-145",
-          "name": "2.5.44\u00a0\u00a0- Auto Renewal"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Notification history is a list of labels with no body, so staff cannot see what the customer was actually emailed. Show the content. Missouri and platform support both need this to answer 'I never got it.'",
-      "rank": null
-    },
-    {
-      "key": "SYST-882",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Buy licenses for other people in one checkout",
-      "ticketTitle": "Multi-Customer Flow Update (MO, MN, MS)",
-      "epicTitle": "Multi-Customer Flow Update (MO, MN, MS)",
-      "sprint": "SYST 2026-Q4-S5",
+      "title": "Group mailed credentials from the same sale consistently",
+      "ticketTitle": "Delivery Refactor (PayIt) (MN, All Clients)",
+      "epicTitle": "Delivery Refactor (PayIt) (MN, All Clients)",
+      "sprint": "SYST 2026-Q4-S6",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri",
-        "Mississippi",
-        "Minnesota",
-        "Arkansas",
-        "Oregon",
-        "Louisiana",
-        "Ohio",
-        "Cherokee"
+        "Minnesota"
       ],
       "tickets": [
         {
-          "key": "COMO-120",
-          "name": "2.5.19\u00a0- Multi-Customer, Multi-Item"
-        },
-        {
-          "key": "COMO-118",
-          "name": "2.5.17\u00a0- Multi-Customer"
-        },
-        {
-          "key": "COMO-502",
-          "name": "Legacy Multi-Customer Sales"
-        },
-        {
-          "key": "COMO-147",
-          "name": "2.5.46\u00a0- Multi-Customer Reporting"
-        },
-        {
-          "key": "COMO-819",
-          "name": "Auto-Renewal: Multi-Customer/Managed Relationship Sale - AR NOT allowed"
-        },
-        {
-          "key": "COMO-992",
-          "name": "Multi-Customer Flow"
+          "key": "MELS-2825",
+          "name": "Fulfilment: Mail In Renewals"
         }
       ],
-      "ticketCount": 20,
-      "why": "Buying licenses for a spouse or child still means extra checkouts. One cart for other people is how families actually buy. Minnesota, Mississippi, Missouri, and anyone using household sales will feel this.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3383",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "Mobile release maintenance",
-      "ticketTitle": "2027 Q1 Release Maintenance",
-      "epicTitle": "2027 Q1 Release Maintenance",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Q1 mobile release maintenance so winter builds still ship. Not a feature. App clients stay current.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3554",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "LED iOS builds and Apple Business Manager distribution to client devices",
-      "ticketTitle": "LED iOS Builds and Client Apple Business Manager Distribution, Android for Arkansas",
-      "epicTitle": "LED iOS Builds and Client Apple Business Manager Distribution, Android for Arkansas",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Ohio",
-        "Minnesota",
-        "Mississippi",
-        "Arkansas"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Law-enforcement iOS builds still have to reach agency devices through Apple Business Manager. If that pipeline is not owned, officers stay on a stale build and a client cannot roll a fix. This is distribution, not a new LED feature.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3384",
-      "q": "2027 Q1",
-      "project": "CALM",
-      "title": "Mobile app upgrades and maintenance",
-      "ticketTitle": "2027 Q1 Tech Debt/Upgrades",
-      "epicTitle": "2027 Q1 Tech Debt/Upgrades",
-      "sprint": "CALM Tech Debt",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Q1 mobile upgrades and OS maintenance. PayIt-owned. Required to keep the store listing alive.",
+      "ticketCount": 1,
+      "why": "Credentials from the same sale mail as separate packets and confuse the household. Group them. Platform-wide fulfillment quality.",
       "rank": null
     },
     {
@@ -8294,7 +8013,7 @@ window.ROADMAP_DATA = {
       "title": "API - Vehicle Ownership Transfer Pending State (LA, MS, MN)",
       "ticketTitle": "API - Vehicle Ownership Transfer Pending State (NN) (LA, MS, MN)",
       "epicTitle": "API - Vehicle Ownership Transfer Pending State (NN) (LA, MS, MN)",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Mississippi",
@@ -8322,18 +8041,68 @@ window.ROADMAP_DATA = {
       "title": "Clearer mobile home screen and navigation (part 2)",
       "ticketTitle": "Drive Mobile Adoption through UX Modernization (All) Pt. 2",
       "epicTitle": "Drive Mobile Adoption through UX Modernization (All) Pt. 2",
-      "sprint": "CALM 2025-Q4-S3",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Michigan",
-        "Arkansas",
-        "Mississippi",
-        "Minnesota",
-        "Ohio"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
       "why": "Second slice of the clearer mobile home: navigation that gets a hunter to buy, check, and find without hunting through menus. Same research as part 1\u2014make the job obvious, do not restyle for its own sake.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3383",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "Mobile release maintenance",
+      "ticketTitle": "2027 Q1 Release Maintenance",
+      "epicTitle": "2027 Q1 Release Maintenance",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Q1 mobile release maintenance so winter builds still ship. Not a feature. App clients stay current.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3384",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "Mobile app upgrades and maintenance",
+      "ticketTitle": "2027 Q1 Tech Debt/Upgrades",
+      "epicTitle": "2027 Q1 Tech Debt/Upgrades",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Q1 mobile upgrades and OS maintenance. PayIt-owned. Required to keep the store listing alive.",
+      "rank": null
+    },
+    {
+      "key": "CALM-3554",
+      "q": "2027 Q1",
+      "project": "CALM",
+      "title": "LED iOS builds and Apple Business Manager distribution to client devices",
+      "ticketTitle": "LED iOS ABM and Arkansas Android Managed Google Play distribution",
+      "epicTitle": "LED iOS ABM and Arkansas Android Managed Google Play distribution",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
+        "Arkansas"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Law-enforcement iOS builds still have to reach agency devices through Apple Business Manager. If that pipeline is not owned, officers stay on a stale build and a client cannot roll a fix. This is distribution, not a new LED feature.",
       "rank": null
     },
     {
@@ -8348,7 +8117,72 @@ window.ROADMAP_DATA = {
       "clients": [
         "Louisiana",
         "Minnesota",
-        "Mississippi"
+        "Mississippi",
+        "Ohio"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1648",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Merge duplicate vehicle records",
+      "ticketTitle": "Control Center \u2014 merge two vehicles of the same classification",
+      "epicTitle": "Control Center \u2014 merge two vehicles of the same classification",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Minnesota",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1562",
+          "name": "Boat merge button request for when a boat has two boat profiles?"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Mississippi has duplicate vehicle records for the same hull or VIN, so history and fees split. Merge them. Title staff cannot certify a file that exists twice.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2879",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "ticketTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "epicTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Missouri",
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2895",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Ownership letter \u2014 one letter for every vehicles client",
+      "ticketTitle": "Ownership letter \u2014 one letter for every vehicles client",
+      "epicTitle": "Ownership letter \u2014 one letter for every vehicles client",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -8375,14 +8209,51 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2948",
+      "key": "CVEH-3008",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
-      "ticketTitle": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
-      "epicTitle": "Cart \u2014 complete a dealer plate quantity at Minnesota volume",
+      "title": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "ticketTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "epicTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-3019",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "ticketTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "epicTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "New Hampshire"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2956",
+      "q": "2027 Q1",
+      "project": "CVEH",
+      "title": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "ticketTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "epicTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "S - 1 sprint",
       "clients": [
         "Minnesota",
         "Mississippi",
@@ -8398,111 +8269,10 @@ window.ROADMAP_DATA = {
       "q": "2027 Q1",
       "project": "CVEH",
       "title": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "ticketTitle": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "epicTitle": "Vehicle sale \u2014 start a customer-centric registration in the same sale",
-      "sprint": "",
+      "ticketTitle": "Vehicle sale \u2014 sell more than one registration in the same sale",
+      "epicTitle": "Vehicle sale \u2014 sell more than one registration in the same sale",
+      "sprint": "CVEH 2026-Q4-S6",
       "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2956",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "ticketTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "epicTitle": "Minnesota vehicle sales \u2014 prove the go-live peaks",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1888",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Change vehicle type based on vehicle",
-      "ticketTitle": "Change vehicle type based on vehicle",
-      "epicTitle": "Change vehicle type based on vehicle",
-      "sprint": "MN Future Work (non-go live)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1471",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Navigate to Customer Profile from Vehicle View (All)",
-      "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
-      "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-2514",
-          "name": "UAT-VEH-POS-No option for POS user to navigate to customer's full vehicle list from vehicle search results"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1648",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Merge duplicate vehicle records",
-      "ticketTitle": "Control Center \u2014 merge two vehicles of the same classification",
-      "epicTitle": "Control Center \u2014 merge two vehicles of the same classification",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1562",
-          "name": "Boat merge button request for when a boat has two boat profiles?"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Mississippi has duplicate vehicle records for the same hull or VIN, so history and fees split. Merge them. Title staff cannot certify a file that exists twice.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2899",
-      "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Minnesota",
         "Mississippi",
@@ -8520,7 +8290,7 @@ window.ROADMAP_DATA = {
       "title": "EFT Fund Distribution Reporting Enhancements and NGO Fund Separation",
       "ticketTitle": "Partner Organization Funds and Merchant Fees on State Reports (NN) (AR)",
       "epicTitle": "Partner Organization Funds and Merchant Fees on State Reports (NN) (AR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Mississippi",
@@ -8540,7 +8310,7 @@ window.ROADMAP_DATA = {
       "title": "Calculate sales tax on merchandise and fees (licenses can stay untaxed)",
       "ticketTitle": "Sales Tax Configuration and Enforcement for Merchandise and Fees (NN) (MS, MN, OH)",
       "epicTitle": "Sales Tax Configuration and Enforcement for Merchandise and Fees (NN) (MS, MN, OH)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Mississippi",
@@ -8574,7 +8344,7 @@ window.ROADMAP_DATA = {
       "title": "Clearer history of voids, refunds, and invalidations",
       "ticketTitle": "Post-sweep voids and agent statements (MO, MS)",
       "epicTitle": "Post-sweep voids and agent statements (MO, MS)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Missouri",
@@ -8612,164 +8382,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-3018",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Better land search results for staff",
-      "ticketTitle": "Land Related Control Center Search Results Grid Updates (MO)",
-      "epicTitle": "Land Related Control Center Search Results Grid Updates (MO)",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1629",
-          "name": "Land Profile>Search Return Columns: Required Columns on Search Display"
-        },
-        {
-          "key": "COMO-1484",
-          "name": "Land>County Display: Need columns displayed"
-        },
-        {
-          "key": "COMO-1627",
-          "name": "Land Profile>Search: Include Conservation ID as a Search Field"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Missouri staff search land and get results they cannot use. Better results mean they find the tract before the hunter leaves the counter. Search quality is a landowner-sale problem.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3062",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Simpler land fields for landowners (part 2)",
-      "ticketTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
-      "epicTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1559",
-          "name": "CC>Landowner/Property Information Gaps/Questions"
-        },
-        {
-          "key": "COMO-1626",
-          "name": "Land Profile>Customers: As an Admin User/Customer, I need to see USEFUL information with minimal scrolling or swapping between screens, tabs, or tiles, to view the entire picture of my landprofile. "
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Second slice of simpler land fields for Missouri landowners: collect what the rule needs, hide the rest. Landowners abandon the form when it looks like a GIS survey. This is still configuration, not a new module.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4273",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "ticketTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "epicTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3020",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Customer-facing property card on the web",
-      "ticketTitle": "Display Customer Property Card on Web/POS (MO)",
-      "epicTitle": "Display Customer Property Card on Web/POS (MO)",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2000",
-          "name": "Land Profile Tile - The information presented will NOT work"
-        },
-        {
-          "key": "COMO-1623",
-          "name": "Land Profile>Licensing Display: Information displayed needs to be updated"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Missouri landowners should see their property card on the web the way staff see it. Today they call in because they cannot verify acres or type. Self-serve here cuts counter volume.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3031",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Hide land editing from the sales counter",
-      "ticketTitle": "Licensing POS \u2014 stop agents from changing a land profile",
-      "epicTitle": "Licensing POS \u2014 stop agents from changing a land profile",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1616",
-          "name": "Land Profile: How do we not allow POS to manage a land profile?"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "The sales counter should not edit land; that is how acres get changed during a rush. Missouri wants land edits in the back office. Clerks sell; specialists maintain land.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3063",
-      "q": "2027 Q1",
-      "project": "LICS",
-      "title": "Confirm the land before buying a landowner permit",
-      "ticketTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
-      "epicTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
-      "sprint": "2027 Q1 - MO Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1853",
-          "name": "Updates to Cart/Purchase functionality for Landowner"
-        },
-        {
-          "key": "COMO-2035",
-          "name": "Available Properties to display upon purchase of permits"
-        },
-        {
-          "key": "COMO-156",
-          "name": "2.5.55\u00a0- Landowner Sales Process"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Missouri landowner permits should not sell until the hunter confirms the land. A wrong tract is a compliance miss. Confirm at buy time.",
-      "rank": null
-    },
-    {
       "key": "LICS-2157",
       "q": "2027 Q1",
       "project": "LICS",
       "title": "Multiple attachments on a land record",
       "ticketTitle": "Land Profile Attachment Updates (MO)",
       "epicTitle": "Land Profile Attachment Updates (MO)",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -8811,7 +8430,7 @@ window.ROADMAP_DATA = {
       "title": "Clearer residency rules and display",
       "ticketTitle": "Residency choices \u2014 short name, optional explanation, and agent-type limit",
       "epicTitle": "Residency choices \u2014 short name, optional explanation, and agent-type limit",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -8822,10 +8441,96 @@ window.ROADMAP_DATA = {
         {
           "key": "COMO-151",
           "name": "2.5.50\u00a0- Customer Exemption Tracking"
+        },
+        {
+          "key": "COMO-1527",
+          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+        },
+        {
+          "key": "COMO-1574",
+          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Residency rules are easy to misread on screen, so a nonresident buys a resident price or vice versa. Minnesota and Missouri need the rule and the display to match. This is money and eligibility, not copy-editing.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3018",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Better land search results for staff",
+      "ticketTitle": "Land Related Control Center Search Results Grid Updates (MO)",
+      "epicTitle": "Land Related Control Center Search Results Grid Updates (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1629",
+          "name": "Land Profile>Search Return Columns: Required Columns on Search Display"
+        },
+        {
+          "key": "COMO-1484",
+          "name": "Land>County Display: Need columns displayed"
+        },
+        {
+          "key": "COMO-1627",
+          "name": "Land Profile>Search: Include Conservation ID as a Search Field"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Missouri staff search land and get results they cannot use. Better results mean they find the tract before the hunter leaves the counter. Search quality is a landowner-sale problem.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3020",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Customer-facing property card on the web",
+      "ticketTitle": "Display Customer Property Card on Web/POS (MO)",
+      "epicTitle": "Display Customer Property Card on Web/POS (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2000",
+          "name": "Land Profile Tile - The information presented will NOT work"
+        },
+        {
+          "key": "COMO-1623",
+          "name": "Land Profile>Licensing Display: Information displayed needs to be updated"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Missouri landowners should see their property card on the web the way staff see it. Today they call in because they cannot verify acres or type. Self-serve here cuts counter volume.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3031",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Hide land editing from the sales counter",
+      "ticketTitle": "Licensing POS \u2014 stop agents from changing a land profile",
+      "epicTitle": "Licensing POS \u2014 stop agents from changing a land profile",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1616",
+          "name": "Land Profile: How do we not allow POS to manage a land profile?"
         }
       ],
       "ticketCount": 1,
-      "why": "Residency rules are easy to misread on screen, so a nonresident buys a resident price or vice versa. Minnesota and Missouri need the rule and the display to match. This is money and eligibility, not copy-editing.",
+      "why": "The sales counter should not edit land; that is how acres get changed during a rush. Missouri wants land edits in the back office. Clerks sell; specialists maintain land.",
       "rank": null
     },
     {
@@ -8835,7 +8540,7 @@ window.ROADMAP_DATA = {
       "title": "Show land used on a past sale",
       "ticketTitle": "Transaction Detail \u2014 show each parcel from the landowner sale (MO)",
       "epicTitle": "Transaction Detail \u2014 show each parcel from the landowner sale (MO)",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -8851,13 +8556,69 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-3062",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Simpler land fields for landowners (part 2)",
+      "ticketTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
+      "epicTitle": "Land Profile Attribute Configuration Pt 2. (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1559",
+          "name": "CC>Landowner/Property Information Gaps/Questions"
+        },
+        {
+          "key": "COMO-1626",
+          "name": "Land Profile>Customers: As an Admin User/Customer, I need to see USEFUL information with minimal scrolling or swapping between screens, tabs, or tiles, to view the entire picture of my landprofile. "
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Second slice of simpler land fields for Missouri landowners: collect what the rule needs, hide the rest. Landowners abandon the form when it looks like a GIS survey. This is still configuration, not a new module.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3063",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Confirm the land before buying a landowner permit",
+      "ticketTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
+      "epicTitle": "Confirm Land Property Details During Landowner Permit Purchase (MO)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1853",
+          "name": "Updates to Cart/Purchase functionality for Landowner"
+        },
+        {
+          "key": "COMO-2035",
+          "name": "Available Properties to display upon purchase of permits"
+        },
+        {
+          "key": "COMO-156",
+          "name": "2.5.55\u00a0- Landowner Sales Process"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Missouri landowner permits should not sell until the hunter confirms the land. A wrong tract is a compliance miss. Confirm at buy time.",
+      "rank": null
+    },
+    {
       "key": "LICS-3712",
       "q": "2027 Q1",
       "project": "LICS",
       "title": "Turn land profiles on separately for businesses vs people",
       "ticketTitle": "Land profiles \u2014 independent on/off for business vs individual customers",
       "epicTitle": "Land profiles \u2014 independent on/off for business vs individual customers",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Missouri"
@@ -8874,7 +8635,7 @@ window.ROADMAP_DATA = {
       "title": "Draw group: leader buys the quota, members buy a companion license",
       "ticketTitle": "Draw Award \u2014 leader Product A / member Product B purchase with single group quota",
       "epicTitle": "Draw Award \u2014 leader Product A / member Product B purchase with single group quota",
-      "sprint": "2027 Q1 Work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota"
@@ -8896,7 +8657,7 @@ window.ROADMAP_DATA = {
       "title": "Survey \u2014 phone pill label per harvest report and product notching survey",
       "ticketTitle": "Survey \u2014 phone pill label per harvest report and product notching survey",
       "epicTitle": "Survey \u2014 phone pill label per harvest report and product notching survey",
-      "sprint": "2027 Q2 - MO Work",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Ohio",
@@ -8905,6 +8666,23 @@ window.ROADMAP_DATA = {
         "Mississippi",
         "Arkansas",
         "Cherokee"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4273",
+      "q": "2027 Q1",
+      "project": "LICS",
+      "title": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "ticketTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "epicTitle": "Auto-renew \u2014 prove a 250,000-transaction day for Missouri",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -8934,35 +8712,22 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-775",
+      "key": "LICS-4285",
       "q": "2027 Q1",
-      "project": "RESRV",
-      "title": "Find volunteer roles with search, filters, and categories",
-      "ticketTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
-      "epicTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
-      "sprint": "",
-      "shirt": "S - 1 sprint",
+      "project": "LICS",
+      "title": "Shopping Cart Update",
+      "ticketTitle": "Shopping Cart Update",
+      "epicTitle": "Shopping Cart Update",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "L - 3 sprints",
       "clients": [
-        "Ohio",
         "Minnesota",
-        "Missouri"
+        "Mississippi",
+        "Louisiana"
       ],
-      "tickets": [
-        {
-          "key": "CROH-201",
-          "name": "5.3.7 Map Features"
-        },
-        {
-          "key": "MELS-188",
-          "name": "8.1.26 - Map Features"
-        },
-        {
-          "key": "COMO-160",
-          "name": "2.5.59\u00a0- Interactive Maps"
-        }
-      ],
-      "ticketCount": 3,
-      "why": "Volunteer roles are buried unless you already know the name. Search, filters, and categories let a new volunteer find 'range safety' without a staff email. Same states as event find.",
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -8972,7 +8737,7 @@ window.ROADMAP_DATA = {
       "title": "Save, withdraw, or submit a volunteer application (not tied to one event)",
       "ticketTitle": "Adoption & Conversion Optimization - Volunteer / Student Requirements - (NN) (All)",
       "epicTitle": "Adoption & Conversion Optimization - Volunteer / Student Requirements - (NN) (All)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -8997,7 +8762,7 @@ window.ROADMAP_DATA = {
       "title": "Find events by proximity, calendar date, and category",
       "ticketTitle": "Adoption & Conversion Optimization- Attend an Event - Students (NN) (ALL)",
       "epicTitle": "Adoption & Conversion Optimization- Attend an Event - Students (NN) (ALL)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Ohio",
@@ -9039,7 +8804,7 @@ window.ROADMAP_DATA = {
       "title": "Find volunteer shifts at events with location, date, and role filters",
       "ticketTitle": "Adoption & Conversion Optimization - Volunteer at Event - Volunteer (NN) (ALL)",
       "epicTitle": "Adoption & Conversion Optimization - Volunteer at Event - Volunteer (NN) (ALL)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri",
@@ -9055,6 +8820,55 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 1,
       "why": "Volunteer shift finding is the same problem: location, date, and role. Coordinators get no-shows when people cannot see what is open. Missouri and shared VEMS.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-775",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Find volunteer roles with search, filters, and categories",
+      "ticketTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
+      "epicTitle": "Adoption & Conversion Optimization - Become a Volunteer (NN) (ALL)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-201",
+          "name": "5.3.7 Map Features"
+        },
+        {
+          "key": "MELS-188",
+          "name": "8.1.26 - Map Features"
+        },
+        {
+          "key": "COMO-160",
+          "name": "2.5.59\u00a0- Interactive Maps"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Volunteer roles are buried unless you already know the name. Search, filters, and categories let a new volunteer find 'range safety' without a staff email. Same states as event find.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-433",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Phase 2 - Grant Revisions",
+      "ticketTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
+      "epicTitle": "CV-726 - Phase 2 - Grant Revisions (OR)",
+      "sprint": "Core RESRV 2027-Q1-S1",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Oregon"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -9110,6 +8924,75 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-3217",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Check new accounts against interstate revocation data before they can buy",
+      "ticketTitle": "MEDA-505 - IWVC Updates (OH, MO, AR, MN)",
+      "epicTitle": "MEDA-505 - IWVC Updates (OH, MO, AR, MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Arkansas",
+        "Mississippi",
+        "Missouri",
+        "Ohio",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-167",
+          "name": "2.5.66\u00a0- IWVC Integration"
+        },
+        {
+          "key": "COMO-603",
+          "name": "CORE: Legacy Customer Screen Gaps"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "A revoked hunter from another state can still open an account and buy. Missouri and Ohio want interstate revocation checked before the first sale. This is compact enforcement, not a marketing flag.",
+      "rank": null
+    },
+    {
+      "key": "SYST-3711",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Hard Card image selection needs refactored",
+      "ticketTitle": "Hard Card image selection needs refactored",
+      "epicTitle": "Hard Card image selection needs refactored",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-235",
+          "name": "2.10.2\u00a0- Conservation Permit Cards 6 Images"
+        },
+        {
+          "key": "COMO-722",
+          "name": "Hard Cards: Unable to manage background images within CC"
+        },
+        {
+          "key": "COMO-236",
+          "name": "2.10.3\u00a0- Conservation Permit Cards Image Mgmt"
+        },
+        {
+          "key": "CROH-905",
+          "name": "Hard Card selection process"
+        },
+        {
+          "key": "CROH-61",
+          "name": "1.6.1 Hard Card Fulfillment"
+        }
+      ],
+      "ticketCount": 5,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "SYST-3822",
       "q": "2027 Q1",
       "project": "SYST",
@@ -9119,7 +9002,15 @@ window.ROADMAP_DATA = {
       "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Michigan",
+        "Arkansas",
+        "Louisiana",
+        "Minnesota",
+        "Mississippi",
+        "Ohio",
+        "Oregon",
+        "Cherokee"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -9149,100 +9040,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-3087",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Group mailed credentials from the same sale consistently",
-      "ticketTitle": "Printing/Delivery Refactor (PayIt) (All Clients)",
-      "epicTitle": "Printing/Delivery Refactor (PayIt) (All Clients)",
-      "sprint": "Changes - Future work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Credentials from the same sale mail as separate packets and confuse the household. Group them. Platform-wide fulfillment quality.",
-      "rank": null
-    },
-    {
-      "key": "SYST-3217",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Check new accounts against interstate revocation data before they can buy",
-      "ticketTitle": "MEDA-505 - IWVC Updates (OH, MO)",
-      "epicTitle": "MEDA-505 - IWVC Updates (OH, MO)",
-      "sprint": "2027 Q1",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Arkansas",
-        "Mississippi",
-        "Missouri",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-167",
-          "name": "2.5.66\u00a0- IWVC Integration"
-        },
-        {
-          "key": "COMO-603",
-          "name": "CORE: Legacy Customer Screen Gaps"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "A revoked hunter from another state can still open an account and buy. Missouri and Ohio want interstate revocation checked before the first sale. This is compact enforcement, not a marketing flag.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5075",
-      "q": "2027 Q1",
-      "project": "SYST",
-      "title": "Customer match and verify, with nickname dictionary",
-      "ticketTitle": "Customer match and verify, with nickname dictionary (FF)",
-      "epicTitle": "Customer match and verify, with nickname dictionary (FF)",
-      "sprint": "2027 Q1",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota",
-        "Mississippi",
-        "Louisiana",
-        "Klamath",
-        "Arkansas",
-        "New Hampshire",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2176",
-          "name": "PILogin: Text Verification Only Option Returned"
-        },
-        {
-          "key": "COMO-1736",
-          "name": "Creating a PayIt Login with matching CID, different name and DOB"
-        },
-        {
-          "key": "COMO-1519",
-          "name": "PILogin>Customer Profile: Include help note on how to locate this number"
-        },
-        {
-          "key": "COMO-1509",
-          "name": "PILogin>PW Reset: Now What? "
-        }
-      ],
-      "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "SYST-5098",
       "q": "2027 Q1",
       "project": "SYST",
       "title": "Messages (PayIt)",
       "ticketTitle": "Messages (PayIt)",
       "epicTitle": "Messages (PayIt)",
-      "sprint": "2027 Q1",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "PayIt"
@@ -9262,8 +9066,8 @@ window.ROADMAP_DATA = {
       "sprint": "SYST 2026-Q4-S1",
       "shirt": "S - 1 sprint",
       "clients": [
-        "Minnesota",
         "Missouri",
+        "Minnesota",
         "Mississippi",
         "Arkansas",
         "Oregon",
@@ -9272,6 +9076,55 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-882",
+      "q": "2027 Q1",
+      "project": "SYST",
+      "title": "Buy licenses for other people in one checkout",
+      "ticketTitle": "Multi-Customer Flow Update (MO, MN, MS)",
+      "epicTitle": "Multi-Customer Flow Update (MO, MN, MS)",
+      "sprint": "SYST 2026-Q4-S4",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Mississippi",
+        "Minnesota",
+        "Arkansas",
+        "Oregon",
+        "Louisiana",
+        "Ohio",
+        "Cherokee"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-120",
+          "name": "2.5.19\u00a0- Multi-Customer, Multi-Item"
+        },
+        {
+          "key": "COMO-118",
+          "name": "2.5.17\u00a0- Multi-Customer"
+        },
+        {
+          "key": "COMO-502",
+          "name": "Legacy Multi-Customer Sales"
+        },
+        {
+          "key": "COMO-147",
+          "name": "2.5.46\u00a0- Multi-Customer Reporting"
+        },
+        {
+          "key": "COMO-819",
+          "name": "Auto-Renewal: Multi-Customer/Managed Relationship Sale - AR NOT allowed"
+        },
+        {
+          "key": "COMO-992",
+          "name": "Multi-Customer Flow"
+        }
+      ],
+      "ticketCount": 20,
+      "why": "Buying licenses for a spouse or child still means extra checkouts. One cart for other people is how families actually buy. Minnesota, Mississippi, Missouri, and anyone using household sales will feel this.",
       "rank": null
     },
     {
@@ -9348,6 +9201,65 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-117",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Staff can correct registration start and end dates",
+      "ticketTitle": "Edit Reg Validity Dates (CR) (All)",
+      "epicTitle": "Edit Reg Validity Dates (CR) (All)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi",
+        "Minnesota",
+        "Louisiana"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-138",
+          "name": "10.9 - 10.9\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow manual adjustment of registration expiration date by administrators with the proper role- based security level."
+        },
+        {
+          "key": "MDWFP-148",
+          "name": "10.19 - 10.19\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 All historical information and comments must be kept so that users can easily identify who owned what boats, when, and how they were registered, and include historical comments made by System administrators and System users,..."
+        },
+        {
+          "key": "MELS-1864",
+          "name": "UAT-VEH-CCA - Need Expiration Date Field on Vehicle Profile"
+        },
+        {
+          "key": "MELS-3319",
+          "name": "UAT-VEH-CC-Vehicle Registration Expiration Date Not Editable"
+        },
+        {
+          "key": "MDWFP-156",
+          "name": "11.6 - 11.6\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow authorized Agency, Agent, or Vendor staff to maintain a narrative comments section for each unique customer record.The System must be capable of recording comments over time and associating each comme..."
+        }
+      ],
+      "ticketCount": 5,
+      "why": "Staff issue a registration with the wrong start or end date and cannot fix it without a ticket. Louisiana, Minnesota, and Mississippi need a staff correction path. Customers should not wait on PayIt for a date typo.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1185",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Configurable Vehicle Details by Transaction (LA,MN)",
+      "ticketTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
+      "epicTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
+      "clients": [
+        "Louisiana",
+        "Minnesota",
+        "Mississippi"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1375",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -9411,6 +9323,81 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-1412",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Fill make and year from the hull ID",
+      "ticketTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
+      "epicTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1848",
+          "name": "Auto populate a boat's manufacturer name based off of the MIC number the Coast Guard assigned"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Hull ID already knows make and year; clerks retype it and mismatch. Autofill from the hull ID for Louisiana, Minnesota, and Mississippi. Faster counter, fewer typos on the title.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1420",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "One primary owner on each vehicle",
+      "ticketTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
+      "epicTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-2538",
+          "name": "Remove Owner Prompt - \"Who is performing the transaction?\""
+        },
+        {
+          "key": "MDWFP-1603",
+          "name": "Co-owner on boat must always keep the primary owner as the primary owner. It should not switch based on who is completing the transaction. "
+        },
+        {
+          "key": "MDWFP-1679",
+          "name": "Clear definition between Owner 1 and Owner 2"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Vehicles end up with two 'primary' owners and then every mailing and liability question is ambiguous. One primary owner. Minnesota, Mississippi, and platform vehicle clients.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-1571",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Search and autofill lienholder banks",
+      "ticketTitle": "Financial Institution Selection Search (NN) (ALL)",
+      "epicTitle": "Financial Institution Selection Search (NN) (ALL)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Mississippi"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-1843",
+          "name": "Auto populate lien holder information for titles "
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Lienholder banks are retyped every time, so names never match. Search and autofill the bank. Title staff stop inventing a new spelling of the same lender.",
+      "rank": null
+    },
+    {
       "key": "CVEH-1617",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -9465,6 +9452,23 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CVEH-2838",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "ticketTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "epicTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CVEH-2875",
       "q": "2027 Q2",
       "project": "CVEH",
@@ -9475,6 +9479,25 @@ window.ROADMAP_DATA = {
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2889",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "ticketTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "epicTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Louisiana"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -9554,32 +9577,18 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-686",
+      "key": "CVEH-3009",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Structured registration and title questions by vehicle type",
-      "ticketTitle": "Reg and Title Question Changes",
-      "epicTitle": "Reg and Title Question Changes",
+      "title": "Dealer and manufacturer registrations \u2014 co-owners",
+      "ticketTitle": "Dealer and manufacturer registrations \u2014 co-owners",
+      "epicTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Registration and title questions are a blob instead of a structure by vehicle type. A boat asks car questions and clerks skip or guess. PayIt-owned so later states inherit a sane form.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2838",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "ticketTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "epicTitle": "Louisiana fulfillment delivery \u2014 place outgoing files in the PSS SFTP location",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
+        "Ohio",
+        "Minnesota",
+        "Mississippi",
         "Louisiana"
       ],
       "tickets": [],
@@ -9588,18 +9597,35 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2889",
+      "key": "CVEH-3011",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "ticketTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "epicTitle": "Fulfillment file job \u2014 place each Mississippi and Minnesota file in its own destination",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
+      "title": "Vehicle registration \u2014 owners come before the products",
+      "ticketTitle": "Vehicle registration \u2014 owners come before the products",
+      "epicTitle": "Vehicle registration \u2014 owners come before the products",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota",
         "Mississippi",
         "Louisiana"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-3026",
+      "q": "2027 Q2",
+      "project": "CVEH",
+      "title": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "ticketTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "epicTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "sprint": "",
+      "shirt": "L - 3 sprints",
+      "clients": [
+        "New Hampshire"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -9613,7 +9639,7 @@ window.ROADMAP_DATA = {
       "title": "Require boat inspections before registration when the rules say so",
       "ticketTitle": "Inspections (FF) [LA, MS]",
       "epicTitle": "Inspections (FF) [LA, MS]",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Louisiana",
@@ -9638,158 +9664,72 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-117",
+      "key": "CVEH-686",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Staff can correct registration start and end dates",
-      "ticketTitle": "Edit Reg Validity Dates (CR) (All)",
-      "epicTitle": "Edit Reg Validity Dates (CR) (All)",
-      "sprint": "Priority Unrefined Work",
+      "title": "Structured registration and title questions by vehicle type",
+      "ticketTitle": "Reg and Title Question Changes",
+      "epicTitle": "Reg and Title Question Changes",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-138",
-          "name": "10.9 - 10.9\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow manual adjustment of registration expiration date by administrators with the proper role- based security level."
-        },
-        {
-          "key": "MDWFP-148",
-          "name": "10.19 - 10.19\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 All historical information and comments must be kept so that users can easily identify who owned what boats, when, and how they were registered, and include historical comments made by System administrators and System users,..."
-        },
-        {
-          "key": "MELS-1864",
-          "name": "UAT-VEH-CCA - Need Expiration Date Field on Vehicle Profile"
-        },
-        {
-          "key": "MELS-3319",
-          "name": "UAT-VEH-CC-Vehicle Registration Expiration Date Not Editable"
-        },
-        {
-          "key": "MDWFP-156",
-          "name": "11.6 - 11.6\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 The System must allow authorized Agency, Agent, or Vendor staff to maintain a narrative comments section for each unique customer record.The System must be capable of recording comments over time and associating each comme..."
-        }
-      ],
-      "ticketCount": 5,
-      "why": "Staff issue a registration with the wrong start or end date and cannot fix it without a ticket. Louisiana, Minnesota, and Mississippi need a staff correction path. Customers should not wait on PayIt for a date typo.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1412",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Fill make and year from the hull ID",
-      "ticketTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
-      "epicTitle": "Vehicle registration \u2014 autofill Make and Year from HIN",
-      "sprint": "Priority Unrefined Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1848",
-          "name": "Auto populate a boat's manufacturer name based off of the MIC number the Coast Guard assigned"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Hull ID already knows make and year; clerks retype it and mismatch. Autofill from the hull ID for Louisiana, Minnesota, and Mississippi. Faster counter, fewer typos on the title.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1571",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Search and autofill lienholder banks",
-      "ticketTitle": "Financial Institution Selection Search (NN) (ALL)",
-      "epicTitle": "Financial Institution Selection Search (NN) (ALL)",
-      "sprint": "Priority Unrefined Work",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-1843",
-          "name": "Auto populate lien holder information for titles "
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Lienholder banks are retyped every time, so names never match. Search and autofill the bank. Title staff stop inventing a new spelling of the same lender.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2879",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "ticketTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "epicTitle": "Vehicle information and catalog \u2014 current data after a change, without a manual clear",
-      "sprint": "2027 Q1 - All Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Ohio",
-        "Missouri",
-        "Minnesota",
-        "Mississippi",
-        "Louisiana"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Registration and title questions are a blob instead of a structure by vehicle type. A boat asks car questions and clerks skip or guess. PayIt-owned so later states inherit a sane form.",
       "rank": null
     },
     {
-      "key": "CVEH-2895",
+      "key": "FNCL-1547",
       "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "Ownership letter \u2014 one letter for every vehicles client",
-      "ticketTitle": "Ownership letter \u2014 one letter for every vehicles client",
-      "epicTitle": "Ownership letter \u2014 one letter for every vehicles client",
-      "sprint": "2027 Q1 - All Work",
+      "project": "FNCL",
+      "title": "Accounting reports \u2014 next set",
+      "ticketTitle": "Accounting Reports 3 (FF) (MO,MN)",
+      "epicTitle": "Accounting Reports 3 (FF) (MO,MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2240",
+          "name": "Reports: Product Sales Report - Does it exist?"
+        },
+        {
+          "key": "COMO-438",
+          "name": "2.21.3\u00a0- ACH Reporting"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "Minnesota and Missouri still need the next set of accounting reports they close the books on. If a report is missing, they keep a shadow spreadsheet. This is finance's month-end, not a dashboard for fun.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-1626",
+      "q": "2027 Q2",
+      "project": "FNCL",
+      "title": "Accounting reports \u2014 additional states",
+      "ticketTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
+      "epicTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
+        "Missouri",
+        "Mississippi",
         "Minnesota",
-        "Louisiana",
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-1420",
-      "q": "2027 Q2",
-      "project": "CVEH",
-      "title": "One primary owner on each vehicle",
-      "ticketTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
-      "epicTitle": "(Rollover) Primary Vehicle Owner (NC) (All)",
-      "sprint": "Vehicles 2026-Q1-S5",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi"
+        "Louisiana"
       ],
       "tickets": [
         {
-          "key": "MELS-2538",
-          "name": "Remove Owner Prompt - \"Who is performing the transaction?\""
-        },
-        {
-          "key": "MDWFP-1603",
-          "name": "Co-owner on boat must always keep the primary owner as the primary owner. It should not switch based on who is completing the transaction. "
-        },
-        {
-          "key": "MDWFP-1679",
-          "name": "Clear definition between Owner 1 and Owner 2"
+          "key": "COMO-438",
+          "name": "2.21.3\u00a0- ACH Reporting"
         }
       ],
-      "ticketCount": 3,
-      "why": "Vehicles end up with two 'primary' owners and then every mailing and liability question is ambiguous. One primary owner. Minnesota, Mississippi, and platform vehicle clients.",
+      "ticketCount": 1,
+      "why": "Additional states need those same accounting reports, not a one-off for the first two. Louisiana, Minnesota, Mississippi, and Missouri all have to file. Same reports, more books.",
       "rank": null
     },
     {
@@ -9921,65 +9861,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-1547",
-      "q": "2027 Q2",
-      "project": "FNCL",
-      "title": "Accounting reports \u2014 next set",
-      "ticketTitle": "Accounting Reports 3 (FF) (MO,MN)",
-      "epicTitle": "Accounting Reports 3 (FF) (MO,MN)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2240",
-          "name": "Reports: Product Sales Report - Does it exist?"
-        },
-        {
-          "key": "COMO-438",
-          "name": "2.21.3\u00a0- ACH Reporting"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "Minnesota and Missouri still need the next set of accounting reports they close the books on. If a report is missing, they keep a shadow spreadsheet. This is finance's month-end, not a dashboard for fun.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-1626",
-      "q": "2027 Q2",
-      "project": "FNCL",
-      "title": "Accounting reports \u2014 additional states",
-      "ticketTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
-      "epicTitle": "Accounting - Reports Update 2 (FF) (MS, MO, MN, LA)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri",
-        "Mississippi",
-        "Minnesota",
-        "Louisiana"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-438",
-          "name": "2.21.3\u00a0- ACH Reporting"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Additional states need those same accounting reports, not a one-off for the first two. Louisiana, Minnesota, Mississippi, and Missouri all have to file. Same reports, more books.",
-      "rank": null
-    },
-    {
       "key": "FNCL-74",
       "q": "2027 Q2",
       "project": "FNCL",
       "title": "Take cash and card (or multiple tenders) on a single sale",
       "ticketTitle": "Enhanced Multi-Tender Payment Handling and Configurable Tender Types (NN) (FF) (LA)",
       "epicTitle": "Enhanced Multi-Tender Payment Handling and Configurable Tender Types (NN) (FF) (LA)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "S - 1 sprint",
       "clients": [
         "Louisiana",
@@ -10022,80 +9910,35 @@ window.ROADMAP_DATA = {
       "ticketTitle": "MO Requests (Pt. 1 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 1 of 4) (MO)",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Ohio"
       ],
       "tickets": [
         {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
+          "key": "COMO-1446",
+          "name": "Draw Award Policy restricted to one Draw App for mapping"
         },
         {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
+          "key": "COMO-1503",
+          "name": "Products>Policies: Some Weird when managing match license year toggle"
         },
         {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
+          "key": "COMO-2007",
+          "name": "Products>Max Qty/Sale Policy: Set at 25, but stopping at 10"
         },
         {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
+          "key": "COMO-1955",
+          "name": "Copy Draw does not allow for Hunt Choice Selection"
         },
         {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+          "key": "COMO-2598",
+          "name": "Products: Same Code/License Year Error "
         }
       ],
-      "ticketCount": 13,
+      "ticketCount": 5,
       "why": "First slice of Missouri's contracted licensing requests, not a single product. Capacity is reserved so COMO licensing tickets can close. Use the linked tickets when you brief a customer.",
-      "rank": null
-    },
-    {
-      "key": "LICS-3770",
-      "q": "2027 Q2",
-      "project": "LICS",
-      "title": "Missouri-requested licensing (part 3 of 4)",
-      "ticketTitle": "MO Requests (Pt. 3 of 4) (MO)",
-      "epicTitle": "MO Requests (Pt. 3 of 4) (MO)",
-      "sprint": "",
-      "shirt": "L - 3 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
-        {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
-        }
-      ],
-      "ticketCount": 13,
-      "why": "Third slice of Missouri's licensing request pack. Still a delivery bucket for contracted tickets, not a new license type.",
       "rank": null
     },
     {
@@ -10105,39 +9948,88 @@ window.ROADMAP_DATA = {
       "title": "Missouri-requested licensing (part 2 of 4)",
       "ticketTitle": "MO Requests (Pt. 2 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 2 of 4) (MO)",
-      "sprint": "2027 Q2 - MO Work",
-      "shirt": "L - 3 sprints",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1956",
+          "name": "System allowed creation of duplicate Product codes"
+        },
+        {
+          "key": "COMO-1863",
+          "name": "Admin Sale: Setting residency when not set on customer record  MAJOR ISSUE"
+        },
+        {
+          "key": "COMO-1154",
+          "name": "Products>Copy Season>Fees: Copied Product Fee Est. as FUTURE and Rolled Fee Start Date FWD when it shouldn't have"
+        },
+        {
+          "key": "COMO-1148",
+          "name": "POS>Replacements: Should not display if replacement toggle is 'off'"
+        }
+      ],
+      "ticketCount": 4,
+      "why": "Second slice of the same Missouri licensing request pack. Same rule: do not brief the bucket; brief the COMO tickets inside it.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3770",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Missouri-requested licensing (part 3 of 4)",
+      "ticketTitle": "Transaction search \u2014 find a sale by alternate number",
+      "epicTitle": "Transaction search \u2014 find a sale by alternate number",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Third slice of Missouri's licensing request pack. Still a delivery bucket for contracted tickets, not a new license type.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4113",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "ticketTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "epicTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
       "clients": [
         "Missouri"
       ],
       "tickets": [
         {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
-        {
-          "key": "COMO-1803",
-          "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
+          "key": "COMO-94",
+          "name": "2.4.33\u00a0- Reporting"
         }
       ],
-      "ticketCount": 15,
-      "why": "Second slice of the same Missouri licensing request pack. Same rule: do not brief the bucket; brief the COMO tickets inside it.",
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4327",
+      "q": "2027 Q2",
+      "project": "LICS",
+      "title": "Product Profile \u2014 edit Product Code after the product is saved",
+      "ticketTitle": "Product Profile \u2014 edit Product Code after the product is saved",
+      "epicTitle": "Product Profile \u2014 edit Product Code after the product is saved",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -10259,36 +10151,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-447",
-      "q": "2027 Q2",
-      "project": "RESRV",
-      "title": "Favorite people list and join events as a group",
-      "ticketTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
-      "epicTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri",
-        "Minnesota"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-177",
-          "name": "2.6.7\u00a0- Favorite Event Staff"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "People hunt and take classes as a group, then register one by one. Favorites and join-as-group is how families and clubs actually sign up. Minnesota and Missouri.",
-      "rank": null
-    },
-    {
       "key": "RESRV-437",
       "q": "2027 Q2",
       "project": "RESRV",
       "title": "Warn on duplicate locations and double-booked facilities; relax rigid seat limits",
       "ticketTitle": "Duplicate Engagement Location Prevention and Management Logic (FF) (AR, MN, OH, OR)",
       "epicTitle": "Duplicate Engagement Location Prevention and Management Logic (FF) (AR, MN, OH, OR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Minnesota",
@@ -10319,13 +10188,36 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "RESRV-447",
+      "q": "2027 Q2",
+      "project": "RESRV",
+      "title": "Favorite people list and join events as a group",
+      "ticketTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
+      "epicTitle": "CV-440 - List of favorite people to assign to VEMS programs Join events as a group (FF) (MN)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Minnesota"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-177",
+          "name": "2.6.7\u00a0- Favorite Event Staff"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "People hunt and take classes as a group, then register one by one. Favorites and join-as-group is how families and clubs actually sign up. Minnesota and Missouri.",
+      "rank": null
+    },
+    {
       "key": "SYST-2277",
       "q": "2027 Q2",
       "project": "SYST",
       "title": "User Platform Detection for Device Type Identification",
       "ticketTitle": "User Platform Detection for Device Type Identification (CR) (MO)",
       "epicTitle": "User Platform Detection for Device Type Identification (CR) (MO)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Missouri",
@@ -10356,7 +10248,7 @@ window.ROADMAP_DATA = {
       "title": "Automated HIP File Generation & Configuration (All",
       "ticketTitle": "Automated HIP File Generation & Configuration (NN) (All)",
       "epicTitle": "Automated HIP File Generation & Configuration (NN) (All)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "M - 2 sprints",
       "clients": [
         "Minnesota",
@@ -10384,7 +10276,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri-requested platform (part 1 of 2)",
       "ticketTitle": "MO Requests (Pt. 1 of 2) (MO)",
       "epicTitle": "MO Requests (Pt. 1 of 2) (MO)",
-      "sprint": "SYST Bug Surge 2025-Q4-S5",
+      "sprint": "",
       "shirt": "2XL - 8 sprints",
       "clients": [
         "Missouri"
@@ -10417,6 +10309,65 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 48,
       "why": "First half of Missouri's contracted platform request pack (Control Center, customer, cross-cutting tickets). Brief the COMO list, not the bucket. XXL because it is many tickets, not one screen.",
+      "rank": null
+    },
+    {
+      "key": "SYST-4500",
+      "q": "2027 Q2",
+      "project": "SYST",
+      "title": "Readable notification history with actual email content",
+      "ticketTitle": "Update Notifications History for usability/readability",
+      "epicTitle": "Update Notifications History for usability/readability",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri",
+        "Arkansas",
+        "Louisiana",
+        "Minnesota",
+        "Mississippi",
+        "Oregon"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1904",
+          "name": "Questions around Notification History"
+        },
+        {
+          "key": "COMO-134",
+          "name": "2.5.33\u00a0- Manual Journals"
+        },
+        {
+          "key": "COMO-145",
+          "name": "2.5.44\u00a0\u00a0- Auto Renewal"
+        }
+      ],
+      "ticketCount": 3,
+      "why": "Notification history is a list of labels with no body, so staff cannot see what the customer was actually emailed. Show the content. Missouri and platform support both need this to answer 'I never got it.'",
+      "rank": null
+    },
+    {
+      "key": "SYST-5197",
+      "q": "2027 Q2",
+      "project": "SYST",
+      "title": "Additional print templates and product fee-type setup",
+      "ticketTitle": "Additional print templates and product fee-type setup",
+      "epicTitle": "Additional print templates and product fee-type setup",
+      "sprint": "",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Minnesota",
+        "Arkansas",
+        "Louisiana",
+        "Mississippi",
+        "Missouri",
+        "Ohio",
+        "Oregon",
+        "Cherokee"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -10511,7 +10462,7 @@ window.ROADMAP_DATA = {
       "title": "Admin and API for Mobile Features (All)",
       "ticketTitle": "Admin and API for Mobile Features (NN) (All)",
       "epicTitle": "Admin and API for Mobile Features (NN) (All)",
-      "sprint": "AR Mobile Sprint 47",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota"
@@ -10710,60 +10661,19 @@ window.ROADMAP_DATA = {
       "ticketTitle": "MO Requests (Pt. 4 of 4) (MO)",
       "epicTitle": "MO Requests (Pt. 4 of 4) (MO)",
       "sprint": "",
-      "shirt": "L - 3 sprints",
+      "shirt": "M - 2 sprints",
       "clients": [
-        "Missouri"
+        "Missouri",
+        "Oregon"
       ],
       "tickets": [
-        {
-          "key": "COMO-1988",
-          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
-        },
-        {
-          "key": "COMO-1839",
-          "name": "Transasctions: Unable to search using telecheck ID"
-        },
-        {
-          "key": "COMO-1804",
-          "name": "Customers>Active Privileges/Transactions: Unable to view telecheck IDs, ginseng certifications, etc."
-        },
         {
           "key": "COMO-1803",
           "name": "Products: TELECHECK ID # Assignment - GO LIVE and TESTING CRITICAL"
-        },
-        {
-          "key": "COMO-1574",
-          "name": "Residency Exemptions: Not All Exemptions are able to be sold by all vendor types"
-        },
-        {
-          "key": "COMO-1527",
-          "name": "Custom Lookups> Residency Exemption Reasons Updates Needed Pt 2"
-        }
-      ],
-      "ticketCount": 13,
-      "why": "Fourth and last slice of Missouri's licensing request pack. Closes the contracted licensing list for that year. Still a bucket\u2014use the linked tickets in a client meeting.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4113",
-      "q": "2027 Q3",
-      "project": "LICS",
-      "title": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "ticketTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "epicTitle": "Missouri licensing reports \u2014 landowner, IWVC import, revocations, auto-renew, Amplex",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-94",
-          "name": "2.4.33\u00a0- Reporting"
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Fourth and last slice of Missouri's licensing request pack. Closes the contracted licensing list for that year. Still a bucket\u2014use the linked tickets in a client meeting.",
       "rank": null
     },
     {
@@ -10891,13 +10801,55 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-4103",
+      "q": "2027 Q3",
+      "project": "SYST",
+      "title": "Missouri-requested platform (part 2 of 2)",
+      "ticketTitle": "MO Requests (Pt. 2 of 2) (MO)",
+      "epicTitle": "MO Requests (Pt. 2 of 2) (MO)",
+      "sprint": "",
+      "shirt": "2XL - 8 sprints",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1984",
+          "name": "Certification Type Policy - Required to drive attestment at certain vendor types ONLY"
+        },
+        {
+          "key": "COMO-1900",
+          "name": "Roles>POS Clerk: Don't Show SSN still shows last 4 but not always"
+        },
+        {
+          "key": "COMO-1787",
+          "name": "Print Templates: Print Exemption Type on Template"
+        },
+        {
+          "key": "COMO-1374",
+          "name": "Peer to Peer Create New Automatically linked, no approve/deny option"
+        },
+        {
+          "key": "COMO-1198",
+          "name": "POS and CC: Creating CID on New Account Prior to Saving Acct"
+        },
+        {
+          "key": "COMO-1932",
+          "name": "PILogin Does Not Work"
+        }
+      ],
+      "ticketCount": 44,
+      "why": "Second half of Missouri's platform request pack. XXL for the same reason as part 1: many contracted tickets, one delivery bucket.",
+      "rank": null
+    },
+    {
       "key": "SYST-856",
       "q": "2027 Q3",
       "project": "SYST",
       "title": "Merge duplicate customers into one surviving record",
       "ticketTitle": "Interactive Customer Merge Management / Prime Customer Record (FF) (MO)",
       "epicTitle": "Interactive Customer Merge Management / Prime Customer Record (FF) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Arkansas",
@@ -10934,48 +10886,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 8,
       "why": "Duplicate customers split sales, harvest, and money across two people. Merge into one surviving record for Arkansas, Louisiana, Minnesota, and Missouri. This is how you stop refunding the wrong file.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4103",
-      "q": "2027 Q3",
-      "project": "SYST",
-      "title": "Missouri-requested platform (part 2 of 2)",
-      "ticketTitle": "MO Requests (Pt. 2 of 2) (MO)",
-      "epicTitle": "MO Requests (Pt. 2 of 2) (MO)",
-      "sprint": "2027 Q1",
-      "shirt": "2XL - 8 sprints",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1984",
-          "name": "Certification Type Policy - Required to drive attestment at certain vendor types ONLY"
-        },
-        {
-          "key": "COMO-1900",
-          "name": "Roles>POS Clerk: Don't Show SSN still shows last 4 but not always"
-        },
-        {
-          "key": "COMO-1787",
-          "name": "Print Templates: Print Exemption Type on Template"
-        },
-        {
-          "key": "COMO-1374",
-          "name": "Peer to Peer Create New Automatically linked, no approve/deny option"
-        },
-        {
-          "key": "COMO-1198",
-          "name": "POS and CC: Creating CID on New Account Prior to Saving Acct"
-        },
-        {
-          "key": "COMO-1932",
-          "name": "PILogin Does Not Work"
-        }
-      ],
-      "ticketCount": 44,
-      "why": "Second half of Missouri's platform request pack. XXL for the same reason as part 1: many contracted tickets, one delivery bucket.",
       "rank": null
     },
     {
@@ -11208,6 +11118,29 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4269",
+      "q": "2027 Q4",
+      "project": "LICS",
+      "title": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "ticketTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "epicTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
+      "sprint": "",
+      "shirt": "S - 1 sprint",
+      "clients": [
+        "Mississippi",
+        "Arkansas"
+      ],
+      "tickets": [
+        {
+          "key": "MDWFP-2439",
+          "name": "Commercial Application Submission Notifications - Ability to send notification to all members of the task user group"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-4274",
       "q": "2027 Q4",
       "project": "LICS",
@@ -11221,29 +11154,6 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-4269",
-      "q": "2027 Q4",
-      "project": "LICS",
-      "title": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "ticketTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "epicTitle": "Commercial Application Submitted - Internal \u2014 manage the shared email and the lake email",
-      "sprint": "Future Work",
-      "shirt": "S - 1 sprint",
-      "clients": [
-        "Mississippi",
-        "Arkansas"
-      ],
-      "tickets": [
-        {
-          "key": "MDWFP-2439",
-          "name": "Commercial Application Submission Notifications - Ability to send notification to all members of the task user group"
-        }
-      ],
-      "ticketCount": 1,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
@@ -11314,6 +11224,28 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "RESRV-462",
+      "q": "2027 Q4",
+      "project": "RESRV",
+      "title": "Filter event reports by type, location, capacity, and volunteer roles",
+      "ticketTitle": "Criteria for Event Reports (FF) (OH)",
+      "epicTitle": "Criteria for Event Reports (FF) (OH)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-169",
+          "name": "5.1.6 Event Configuration"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "Ohio event reports cannot filter by type, location, capacity, or volunteer roles, so they export and slice in Excel. Filters in CORE are how a coordinator runs the week.",
+      "rank": null
+    },
+    {
       "key": "RESRV-463",
       "q": "2027 Q4",
       "project": "RESRV",
@@ -11333,28 +11265,6 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 1,
       "why": "A customer cannot hold seats at two Ohio events on the same day, even when that is allowed. Families book a morning class and an evening hunt. Lift the false restriction.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-462",
-      "q": "2027 Q4",
-      "project": "RESRV",
-      "title": "Filter event reports by type, location, capacity, and volunteer roles",
-      "ticketTitle": "Criteria for Event Reports (FF) (OH)",
-      "epicTitle": "Criteria for Event Reports (FF) (OH)",
-      "sprint": "Features To Schedule (Roadmap)",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "CROH-169",
-          "name": "5.1.6 Event Configuration"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "Ohio event reports cannot filter by type, location, capacity, or volunteer roles, so they export and slice in Excel. Filters in CORE are how a coordinator runs the week.",
       "rank": null
     },
     {
@@ -11425,7 +11335,7 @@ window.ROADMAP_DATA = {
       "title": "Control Center and counter usability fixes from client feedback",
       "ticketTitle": "Control Center & POS UI/UX Enhancements (FF) (MO, All States)",
       "epicTitle": "Control Center & POS UI/UX Enhancements (FF) (MO, All States)",
-      "sprint": "Changes - Future work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Missouri",
@@ -11669,7 +11579,7 @@ window.ROADMAP_DATA = {
       "title": "Volunteer expenses and reimbursements, including personal vehicles",
       "ticketTitle": "CV-391 - Phase 2 - Volunteer Expenses & Reimbursements (OR)",
       "epicTitle": "CV-391 - Phase 2 - Volunteer Expenses & Reimbursements (OR)",
-      "sprint": "Features To Schedule (Roadmap)",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Oregon"
@@ -11702,6 +11612,52 @@ window.ROADMAP_DATA = {
       ],
       "ticketCount": 17,
       "why": "Oregon volunteers drive personal vehicles and need expenses reimbursed. CORE has no place for that, so it lives in spreadsheets. Reimbursement is how they keep volunteers.",
+      "rank": null
+    },
+    {
+      "key": "SYST-1041",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Enhanced Agent Identity, Vendor Association, and POS Usability (MO, MN)",
+      "ticketTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
+      "epicTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Arkansas",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "MELS-1087",
+          "name": "1 user for agents w/ multiple locations"
+        },
+        {
+          "key": "COMO-709",
+          "name": "POS: Others Actions Vs. Agent Tools"
+        },
+        {
+          "key": "COMO-578",
+          "name": "Licensing POS - Update Order/Remove Agent Options"
+        },
+        {
+          "key": "COMO-689",
+          "name": "Vendors Gap"
+        },
+        {
+          "key": "COMO-353",
+          "name": "2.15.18\u00a0- Single Users for Multiple Agents"
+        },
+        {
+          "key": "COMO-67",
+          "name": "2.4.6\u00a0- Allow administrative users to manage accounts"
+        }
+      ],
+      "ticketCount": 18,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -11747,6 +11703,88 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-5142",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri CMS FAQ Images and POS Vocabulary",
+      "ticketTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
+      "epicTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2381",
+          "name": "CMS>FAQS: Unable to add more than one image to an FAQ. This needs to be fixed for go live"
+        },
+        {
+          "key": "COMO-1389",
+          "name": "POS: Change Tile Titles to Match Missouri Terminology"
+        }
+      ],
+      "ticketCount": 2,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5143",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri Marketing Tag Lookup Cleanup",
+      "ticketTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
+      "epicTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-1983",
+          "name": "Marketing Tag Custom Lookups - ALL need to be removed"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5144",
+      "q": "2028 Q1",
+      "project": "SYST",
+      "title": "Missouri Notification Resend and Correspondence",
+      "ticketTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
+      "epicTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
+      "sprint": "",
+      "shirt": "XS - Less than 1 sprint",
+      "clients": [
+        "Missouri"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-776",
+          "name": "2.4.45 - Resending of Notifications"
+        },
+        {
+          "key": "COMO-775",
+          "name": "2.4.44 - Correspondence Notifications"
+        },
+        {
+          "key": "COMO-194",
+          "name": "2.6.24\u00a0- Notifications"
+        },
+        {
+          "key": "COMO-2185",
+          "name": "Reports>Sales by Time Period Report: Received 2 notifications for the same report"
+        }
+      ],
+      "ticketCount": 4,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "SYST-5145",
       "q": "2028 Q1",
       "project": "SYST",
@@ -11777,107 +11815,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-1041",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Enhanced Agent Identity, Vendor Association, and POS Usability (MO, MN)",
-      "ticketTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
-      "epicTitle": "Enhanced Agent Identity, Vendor Association, and POS Usability (NN) (MO, MN)",
-      "sprint": "Changes - Future work",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Minnesota",
-        "Mississippi",
-        "Missouri",
-        "Arkansas",
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "MELS-1087",
-          "name": "1 user for agents w/ multiple locations"
-        },
-        {
-          "key": "COMO-709",
-          "name": "POS: Others Actions Vs. Agent Tools"
-        },
-        {
-          "key": "COMO-578",
-          "name": "Licensing POS - Update Order/Remove Agent Options"
-        },
-        {
-          "key": "COMO-689",
-          "name": "Vendors Gap"
-        },
-        {
-          "key": "COMO-353",
-          "name": "2.15.18\u00a0- Single Users for Multiple Agents"
-        },
-        {
-          "key": "COMO-67",
-          "name": "2.4.6\u00a0- Allow administrative users to manage accounts"
-        }
-      ],
-      "ticketCount": 18,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5142",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri CMS FAQ Images and POS Vocabulary",
-      "ticketTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
-      "epicTitle": "Missouri CMS FAQ Images and POS Vocabulary (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-2381",
-          "name": "CMS>FAQS: Unable to add more than one image to an FAQ. This needs to be fixed for go live"
-        },
-        {
-          "key": "COMO-1389",
-          "name": "POS: Change Tile Titles to Match Missouri Terminology"
-        }
-      ],
-      "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5143",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri Marketing Tag Lookup Cleanup",
-      "ticketTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
-      "epicTitle": "Missouri Marketing Tag Lookup Cleanup (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-1983",
-          "name": "Marketing Tag Custom Lookups - ALL need to be removed"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "SYST-5146",
       "q": "2028 Q1",
       "project": "SYST",
       "title": "Missouri Call Center Fulfillment",
       "ticketTitle": "Missouri Call Center Fulfillment (CR) (MO)",
       "epicTitle": "Missouri Call Center Fulfillment (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -11903,7 +11847,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Hard Card Reissue from Customer Record",
       "ticketTitle": "Missouri Hard Card Reissue from Customer Record (CR) (MO)",
       "epicTitle": "Missouri Hard Card Reissue from Customer Record (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -11919,69 +11863,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-5144",
-      "q": "2028 Q1",
-      "project": "SYST",
-      "title": "Missouri Notification Resend and Correspondence",
-      "ticketTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
-      "epicTitle": "Missouri Notification Resend and Correspondence (CR) (MO)",
-      "sprint": "MEDA 2025-Q3-S06",
-      "shirt": "XS - Less than 1 sprint",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [
-        {
-          "key": "COMO-776",
-          "name": "2.4.45 - Resending of Notifications"
-        },
-        {
-          "key": "COMO-775",
-          "name": "2.4.44 - Correspondence Notifications"
-        },
-        {
-          "key": "COMO-194",
-          "name": "2.6.24\u00a0- Notifications"
-        },
-        {
-          "key": "COMO-2185",
-          "name": "Reports>Sales by Time Period Report: Received 2 notifications for the same report"
-        }
-      ],
-      "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "LICS-2766",
-      "q": "2028 Q2",
-      "project": "LICS",
-      "title": "After the hunt, the permit holder confirms which named partners showed up",
-      "ticketTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
-      "epicTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
-      "sprint": "",
-      "shirt": "M - 2 sprints",
-      "clients": [
-        "Ohio"
-      ],
-      "tickets": [
-        {
-          "key": "CROH-156",
-          "name": "4.5.4 Confirm Customer Partners in Survey"
-        }
-      ],
-      "ticketCount": 1,
-      "why": "After the Ohio hunt, the permit holder must confirm which named partners actually showed up. Today that is a phone call or nothing. The regulation cares who was in the field.",
-      "rank": null
-    },
-    {
       "key": "LICS-2663",
       "q": "2028 Q2",
       "project": "LICS",
       "title": "Sell by one map (hunt area) and report harvest on another (deer permit area)",
       "ticketTitle": "Geo boundaries for sale and harvest (NN) (MN)",
       "epicTitle": "Geo boundaries for sale and harvest (NN) (MN)",
-      "sprint": "Future Work",
+      "sprint": "",
       "shirt": "L - 3 sprints",
       "clients": [
         "Minnesota",
@@ -12019,6 +11907,28 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-2766",
+      "q": "2028 Q2",
+      "project": "LICS",
+      "title": "After the hunt, the permit holder confirms which named partners showed up",
+      "ticketTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
+      "epicTitle": "FLOW-786 -Lottery Partner Attendance Verification (NC) (OH)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "CROH-156",
+          "name": "4.5.4 Confirm Customer Partners in Survey"
+        }
+      ],
+      "ticketCount": 1,
+      "why": "After the Ohio hunt, the permit holder must confirm which named partners actually showed up. Today that is a phone call or nothing. The regulation cares who was in the field.",
+      "rank": null
+    },
+    {
       "key": "SYST-5148",
       "q": "2028 Q2",
       "project": "SYST",
@@ -12047,7 +11957,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Customer Record Open Failures",
       "ticketTitle": "Missouri Customer Record Open Failures (CR) (MO)",
       "epicTitle": "Missouri Customer Record Open Failures (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -12073,7 +11983,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Business Profile Field Visibility",
       "ticketTitle": "Missouri Business Profile Field Visibility (CR) (MO)",
       "epicTitle": "Missouri Business Profile Field Visibility (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -12095,7 +12005,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Control Center Password Reset URL",
       "ticketTitle": "Missouri Control Center Password Reset URL (CR) (MO)",
       "epicTitle": "Missouri Control Center Password Reset URL (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -12121,7 +12031,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Category Group Delete",
       "ticketTitle": "Missouri Category Group Delete (CR) (MO)",
       "epicTitle": "Missouri Category Group Delete (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -12143,7 +12053,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri Peer Linked User Create",
       "ticketTitle": "Missouri Peer Linked User Create (CR) (MO)",
       "epicTitle": "Missouri Peer Linked User Create (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -12165,7 +12075,7 @@ window.ROADMAP_DATA = {
       "title": "Missouri POS History After Merge",
       "ticketTitle": "Missouri POS History After Merge (CR) (MO)",
       "epicTitle": "Missouri POS History After Merge (CR) (MO)",
-      "sprint": "SYST Bugs (prioritized)",
+      "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
         "Missouri"
@@ -27141,25 +27051,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-1185",
-      "q": "Not Scheduled",
-      "project": "CVEH",
-      "title": "Configurable Vehicle Details by Transaction (LA,MN)",
-      "ticketTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
-      "epicTitle": "Configurable Vehicle Details by Transaction (CR) (LA,MN)",
-      "sprint": "",
-      "shirt": "L - 3 sprints",
-      "clients": [
-        "Louisiana",
-        "Minnesota",
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "CVEH-1188",
       "q": "Not Scheduled",
       "project": "CVEH",
@@ -30572,6 +30463,24 @@ window.ROADMAP_DATA = {
       "shirt": "L - 3 sprints",
       "clients": [
         "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4278",
+      "q": "Not Scheduled",
+      "project": "LICS",
+      "title": "Need ability for staff to add CITES tag number to harvest survey after submission",
+      "ticketTitle": "Need ability for staff to add CITES tag number to harvest survey after submission",
+      "epicTitle": "Need ability for staff to add CITES tag number to harvest survey after submission",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Ohio",
+        "Mississippi"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -34972,10 +34881,15 @@ window.ROADMAP_DATA = {
       "sprint": "",
       "shirt": "XS - Less than 1 sprint",
       "clients": [
-        "PayIt"
+        "Missouri"
       ],
-      "tickets": [],
-      "ticketCount": 0,
+      "tickets": [
+        {
+          "key": "COMO-1988",
+          "name": "Customers>Transactions: Returning Sales by Product Code Doesn't Return Entire Transaction Information"
+        }
+      ],
+      "ticketCount": 1,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
@@ -35157,6 +35071,47 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5075",
+      "q": "Not Scheduled",
+      "project": "SYST",
+      "title": "Customer match and verify, with nickname dictionary",
+      "ticketTitle": "Customer match and verify, with nickname dictionary (FF)",
+      "epicTitle": "Customer match and verify, with nickname dictionary (FF)",
+      "sprint": "",
+      "shirt": "M - 2 sprints",
+      "clients": [
+        "Missouri",
+        "Minnesota",
+        "Mississippi",
+        "Louisiana",
+        "Klamath",
+        "Arkansas",
+        "New Hampshire",
+        "Ohio"
+      ],
+      "tickets": [
+        {
+          "key": "COMO-2176",
+          "name": "PILogin: Text Verification Only Option Returned"
+        },
+        {
+          "key": "COMO-1736",
+          "name": "Creating a PayIt Login with matching CID, different name and DOB"
+        },
+        {
+          "key": "COMO-1519",
+          "name": "PILogin>Customer Profile: Include help note on how to locate this number"
+        },
+        {
+          "key": "COMO-1509",
+          "name": "PILogin>PW Reset: Now What? "
+        }
+      ],
+      "ticketCount": 4,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
