@@ -1,6 +1,6 @@
 window.ROADMAP_DATA = {
   "updated": "2026-12-02",
-  "source": "Live Jira Features + Not Scheduled backlog 2026-12-02, overlay title/why/rank preserved; bugs overlay reapplied",
+  "source": "Live Jira Features + backlog 2026-12-02 overlay preserved; Bugs sprint + parent quarter live-refreshed 2026-12-02",
   "epics": [
     {
       "key": "CALM-3213",
@@ -19718,13 +19718,30 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "CALM-3647",
+      "q": "2026 Q4",
+      "project": "CALM",
+      "title": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
+      "ticketTitle": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
+      "epicTitle": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
+      "sprint": "CALM 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Arkansas"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "CALM-3679",
       "q": "2026 Q4",
       "project": "CALM",
       "title": "Consumer mobile app \u2014 sync the primary customer and linked users together",
       "ticketTitle": "Consumer mobile app \u2014 sync the primary customer and linked users together",
       "epicTitle": "Consumer mobile app \u2014 sync the primary customer and linked users together",
-      "sprint": "CALM 2026-Q4-S4",
+      "sprint": "CALM 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -19741,7 +19758,7 @@ window.ROADMAP_DATA = {
       "title": "Double DPA recorded when submitting on mobile",
       "ticketTitle": "Double DPA recorded when submitting on mobile",
       "epicTitle": "Double DPA recorded when submitting on mobile",
-      "sprint": "CALM 2026-Q4-S4",
+      "sprint": "CALM 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -19758,7 +19775,7 @@ window.ROADMAP_DATA = {
       "title": "WMA Check-Out: General surveys",
       "ticketTitle": "WMA Check-Out: General surveys",
       "epicTitle": "WMA Check-Out: General surveys",
-      "sprint": "CALM 2026-Q4-S5",
+      "sprint": "CALM 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -19775,7 +19792,7 @@ window.ROADMAP_DATA = {
       "title": "WMA History: General surveys",
       "ticketTitle": "WMA History: General surveys",
       "epicTitle": "WMA History: General surveys",
-      "sprint": "CALM 2026-Q4-S5",
+      "sprint": "CALM 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -19783,23 +19800,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "WMA History: General surveys. If this stays broken, hunters hit a dead or wrong screen in the field. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CALM-3647",
-      "q": "2026 Q4",
-      "project": "CALM",
-      "title": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
-      "ticketTitle": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
-      "epicTitle": "MOBILE - FROM DTSD - Edit how/what certification data displays on customers mobile app profile",
-      "sprint": "CALM 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Arkansas"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -20822,12 +20822,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2723",
+      "key": "CVEH-2806",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246",
-      "ticketTitle": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246",
-      "epicTitle": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246",
+      "title": "Delete decals from migrated applications",
+      "ticketTitle": "Delete decals from migrated applications",
+      "epicTitle": "Delete decals from migrated applications",
       "sprint": "CVEH 2026-Q4-S4",
       "shirt": "Needs Estimate",
       "clients": [
@@ -20835,16 +20835,33 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
-      "key": "CVEH-2806",
+      "key": "CVEH-2904",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Delete decals from migrated applications",
-      "ticketTitle": "Delete decals from migrated applications",
-      "epicTitle": "Delete decals from migrated applications",
+      "title": "Licensing POS \u2014 sign out with items in the cart matches a license",
+      "ticketTitle": "Licensing POS \u2014 sign out with items in the cart matches a license",
+      "epicTitle": "Licensing POS \u2014 sign out with items in the cart matches a license",
+      "sprint": "CVEH 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2908",
+      "q": "2026 Q4",
+      "project": "CVEH",
+      "title": "Vehicle Title \u2014 show change history for each title",
+      "ticketTitle": "Vehicle Title \u2014 show change history for each title",
+      "epicTitle": "Vehicle Title \u2014 show change history for each title",
       "sprint": "CVEH 2026-Q4-S4",
       "shirt": "Needs Estimate",
       "clients": [
@@ -20975,16 +20992,16 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2667",
+      "key": "CVEH-2976",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Louisiana boats \u2014 assign leftover registration and customer numbers",
-      "ticketTitle": "Louisiana boats \u2014 assign leftover registration and customer numbers",
-      "epicTitle": "Louisiana boats \u2014 assign leftover registration and customer numbers",
-      "sprint": "CVEH 2026-Q4-S5",
+      "title": "PSS decal file \u2014 research the low numbers on two 2029 files",
+      "ticketTitle": "PSS decal file \u2014 research the low numbers on two 2029 files",
+      "epicTitle": "PSS decal file \u2014 research the low numbers on two 2029 files",
+      "sprint": "CVEH 2026-Q4-S4",
       "shirt": "Needs Estimate",
       "clients": [
-        "Louisiana"
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -20992,12 +21009,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2702",
+      "key": "CVEH-2677",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Control Center Owner / POS Title \u2014 one current listing per person",
-      "ticketTitle": "Control Center Owner / POS Title \u2014 one current listing per person",
-      "epicTitle": "Control Center Owner / POS Title \u2014 one current listing per person",
+      "title": "Vehicle Application Task List \u2014 keep apps on the Active customer after merge",
+      "ticketTitle": "Vehicle Application Task List \u2014 keep apps on the Active customer after merge",
+      "epicTitle": "Vehicle Application Task List \u2014 keep apps on the Active customer after merge",
       "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -21009,12 +21026,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2739",
+      "key": "CVEH-2723",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Vehicle profile \u2014 current registration dates on the summary",
-      "ticketTitle": "Vehicle profile \u2014 current registration dates on the summary",
-      "epicTitle": "Vehicle profile \u2014 current registration dates on the summary",
+      "title": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246",
+      "ticketTitle": "Louisiana outgoing mail \u2014 send the waiting 2024 combo fulfillments",
+      "epicTitle": "Louisiana outgoing mail \u2014 send the waiting 2024 combo fulfillments",
       "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -21022,33 +21039,16 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "PSS skipped Sold decal \u2014 remaining skip on still-Active 101246. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
       "rank": null
     },
     {
-      "key": "CVEH-2776",
+      "key": "CVEH-2803",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Chase renewal file log \u2014 include the check number",
-      "ticketTitle": "Chase renewal file log \u2014 include the check number",
-      "epicTitle": "Chase renewal file log \u2014 include the check number",
-      "sprint": "CVEH 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Louisiana"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Chase renewal file log \u2014 include the check number. If this stays broken, staff cannot finish a boat or title sale. Louisiana customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2904",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Licensing POS \u2014 sign out with items in the cart matches a license",
-      "ticketTitle": "Licensing POS \u2014 sign out with items in the cart matches a license",
-      "epicTitle": "Licensing POS \u2014 sign out with items in the cart matches a license",
+      "title": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
+      "ticketTitle": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
+      "epicTitle": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
       "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -21094,12 +21094,29 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2908",
+      "key": "CVEH-2913",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Vehicle Title \u2014 show change history for each title",
-      "ticketTitle": "Vehicle Title \u2014 show change history for each title",
-      "epicTitle": "Vehicle Title \u2014 show change history for each title",
+      "title": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "ticketTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "epicTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Minnesota"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2918",
+      "q": "2026 Q4",
+      "project": "CVEH",
+      "title": "Vehicles Web \u2014 citizens do not receive a state-assigned HIN",
+      "ticketTitle": "Vehicles Web \u2014 citizens do not receive a state-assigned HIN",
+      "epicTitle": "Vehicles Web \u2014 citizens do not receive a state-assigned HIN",
       "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -21111,16 +21128,33 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2913",
+      "key": "CVEH-2942",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
-      "ticketTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
-      "epicTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "title": "Licensing POS \u2014 renewal and transfer stay on the vehicle the clerk opened",
+      "ticketTitle": "Licensing POS \u2014 renewal and transfer stay on the vehicle the clerk opened",
+      "epicTitle": "Licensing POS \u2014 renewal and transfer stay on the vehicle the clerk opened",
       "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
-        "Minnesota"
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "CVEH-2968",
+      "q": "2026 Q4",
+      "project": "CVEH",
+      "title": "New registration \u2014 show the HIN that will be assigned, not an internal id",
+      "ticketTitle": "New registration \u2014 show the HIN that will be assigned, not an internal id",
+      "epicTitle": "New registration \u2014 show the HIN that will be assigned, not an internal id",
+      "sprint": "CVEH 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -21162,30 +21196,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-1986",
+      "key": "CVEH-3013",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "Vehicle year \u2014 show newest year first",
-      "ticketTitle": "Vehicle year \u2014 show newest year first",
-      "epicTitle": "Vehicle year \u2014 show newest year first",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Vehicle year \u2014 show newest year first. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2322",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicles \u2014 treat HIN/VIN dashes like registration numbers",
-      "ticketTitle": "Vehicles \u2014 treat HIN/VIN dashes like registration numbers",
-      "epicTitle": "Vehicles \u2014 treat HIN/VIN dashes like registration numbers",
-      "sprint": "CVEH 2026-Q4-S6",
+      "title": "Licensing POS \u2014 scan a driver license or customer QR when adding an owner",
+      "ticketTitle": "Licensing POS \u2014 scan a driver license or customer QR when adding an owner",
+      "epicTitle": "Licensing POS \u2014 scan a driver license or customer QR when adding an owner",
+      "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -21196,217 +21213,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2393",
+      "key": "CVEH-3015",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "MS vessel Duplicate Registration \u2014 retain existing MI number",
-      "ticketTitle": "MS vessel Duplicate Registration \u2014 retain existing MI number",
-      "epicTitle": "MS vessel Duplicate Registration \u2014 retain existing MI number",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "MS vessel Duplicate Registration \u2014 retain existing MI number. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2417",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Multiple owners on a vessel registration",
-      "ticketTitle": "Multiple owners on a vessel registration",
-      "epicTitle": "Multiple owners on a vessel registration",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Multiple owners on a vessel registration. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2435",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Control Center Workflow Application \u2014 open application when coded values are blank",
-      "ticketTitle": "Control Center Workflow Application \u2014 open application when coded values are blank",
-      "epicTitle": "Control Center Workflow Application \u2014 open application when coded values are blank",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Control Center Workflow Application \u2014 open application when coded values are blank. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2438",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Required Documents",
-      "ticketTitle": "Required Documents",
-      "epicTitle": "Required Documents",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Required Documents. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2455",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Co-owner on vessel incorrect",
-      "ticketTitle": "Co-owner on vessel incorrect ",
-      "epicTitle": "Co-owner on vessel incorrect ",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Co-owner on vessel incorrect. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2560",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Product serialized inventory \u2014 low-threshold notifications",
-      "ticketTitle": "Product serialized inventory \u2014 low-threshold notifications",
-      "epicTitle": "Product serialized inventory \u2014 low-threshold notifications",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Product serialized inventory \u2014 low-threshold notifications. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2585",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "FOIA Report: Public Boat Information Report",
-      "ticketTitle": "FOIA Report: Public Boat Information Report",
-      "epicTitle": "FOIA Report: Public Boat Information Report",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "FOIA Report: Public Boat Information Report. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2703",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "LA Title \u2014 Date Acquired is the current owner's acquire date",
-      "ticketTitle": "LA Title \u2014 Date Acquired is the current owner's acquire date",
-      "epicTitle": "LA Title \u2014 Date Acquired is the current owner's acquire date",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Louisiana"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2724",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Control Center Vehicles search \u2014 filter and display Year Built separately from Year",
-      "ticketTitle": "Control Center Vehicles search \u2014 filter and display Year Built separately from Year",
-      "epicTitle": "Control Center Vehicles search \u2014 filter and display Year Built separately from Year",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Control Center Vehicles search \u2014 filter and display Year Built separately from Year. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2725",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicle Status and Vehicles by Parameters \u2014 include Year Built in attribute output",
-      "ticketTitle": "Vehicle Status and Vehicles by Parameters \u2014 include Year Built in attribute output",
-      "epicTitle": "Vehicle Status and Vehicles by Parameters \u2014 include Year Built in attribute output",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Vehicle Status and Vehicles by Parameters \u2014 include Year Built in attribute output. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2726",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicle lists \u2014 show Year Built beside Year on Linked Vehicles, POS, and public",
-      "ticketTitle": "Vehicle lists \u2014 show Year Built beside Year on Linked Vehicles, POS, and public",
-      "epicTitle": "Vehicle lists \u2014 show Year Built beside Year on Linked Vehicles, POS, and public",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Vehicle lists \u2014 show Year Built beside Year on Linked Vehicles, POS, and public. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2732",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vessel leftover categories \u2014 inventory boats not on 2, 3, 4, or 5",
-      "ticketTitle": "Vessel leftover categories \u2014 inventory boats not on 2, 3, 4, or 5",
-      "epicTitle": "Vessel leftover categories \u2014 inventory boats not on 2, 3, 4, or 5",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Vessel leftover categories \u2014 inventory boats not on 2, 3, 4, or 5. If this stays broken, staff cannot finish a boat or title sale. Mississippi customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2745",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Vehicle registration \u2014 correct existing last-day End of Month end dates",
-      "ticketTitle": "Vehicle registration \u2014 correct existing last-day End of Month end dates",
-      "epicTitle": "Vehicle registration \u2014 correct existing last-day End of Month end dates",
-      "sprint": "CVEH 2026-Q4-S6",
+      "title": "Vehicle sales tax prompt \u2014 supply vehicle type names with the product instead of loading them in the page template",
+      "ticketTitle": "Vehicle sales tax prompt \u2014 supply vehicle type names with the product instead of loading them in the page template",
+      "epicTitle": "Vehicle sales tax prompt \u2014 supply vehicle type names with the product instead of loading them in the page template",
+      "sprint": "CVEH 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -21414,57 +21227,6 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2748",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "MS vessel Duplicate Registration \u2014 resend blank-MI registration cards",
-      "ticketTitle": "MS vessel Duplicate Registration \u2014 resend blank-MI registration cards",
-      "epicTitle": "MS vessel Duplicate Registration \u2014 resend blank-MI registration cards",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Mississippi"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2751",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Louisiana fulfillment jobs \u2014 download and view files sent to PSS",
-      "ticketTitle": "Louisiana fulfillment jobs \u2014 download and view files the job generated",
-      "epicTitle": "Louisiana fulfillment jobs \u2014 download and view files the job generated",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Louisiana"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Louisiana fulfillment jobs \u2014 download and view files sent to PSS. If this stays broken, staff cannot finish a boat or title sale. Louisiana customers and counter staff feel this first.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2765",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "Control Center \u2014 undo void shows an error after the sale is restored",
-      "ticketTitle": "Control Center \u2014 undo void shows an error after the sale is restored",
-      "epicTitle": "Control Center \u2014 undo void shows an error after the sale is restored",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Control Center \u2014 undo void shows an error after the sale is restored. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
       "rank": null
     },
     {
@@ -21519,12 +21281,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "CVEH-2803",
+      "key": "CVEH-2947",
       "q": "2026 Q4",
       "project": "CVEH",
-      "title": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
-      "ticketTitle": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
-      "epicTitle": "POS vessel renewal \u2014 refuse a second renewal when two adds overlap",
+      "title": "Control Center Vehicle \u2014 date errors name the field",
+      "ticketTitle": "Control Center Vehicle \u2014 date errors name the field",
+      "epicTitle": "Control Center Vehicle \u2014 date errors name the field",
       "sprint": "CVEH 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
@@ -21542,23 +21304,6 @@ window.ROADMAP_DATA = {
       "title": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
       "ticketTitle": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
       "epicTitle": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
-      "sprint": "CVEH 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2968",
-      "q": "2026 Q4",
-      "project": "CVEH",
-      "title": "New registration \u2014 show the HIN that will be assigned, not an internal id",
-      "ticketTitle": "New registration \u2014 show the HIN that will be assigned, not an internal id",
-      "epicTitle": "New registration \u2014 show the HIN that will be assigned, not an internal id",
       "sprint": "CVEH 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
@@ -22047,23 +21792,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-2450",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "PayIt Arkansas Outdoors Checkout Return Remiitance Report Issue",
-      "ticketTitle": "PayIt Arkansas Outdoors Checkout Return Remiitance Report Issue",
-      "epicTitle": "PayIt Arkansas Outdoors Checkout Return Remiitance Report Issue",
-      "sprint": "FNCL 2026-Q4-S4",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Arkansas"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "FNCL-2655",
       "q": "2026 Q4",
       "project": "FNCL",
@@ -22166,74 +21894,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-2688",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Activity Swept at a later date than initial statement not included in WIRES",
-      "ticketTitle": "Activity Swept at a later date than initial statement not included in WIRES",
-      "epicTitle": "Activity Swept at a later date than initial statement not included in WIRES",
-      "sprint": "FNCL 2026-Q4-S4",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2691",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "New Agents have not received statements or been swept properly since creation",
-      "ticketTitle": "New Agents have not received statements or been swept properly since creation ",
-      "epicTitle": "New Agents have not received statements or been swept properly since creation ",
-      "sprint": "FNCL 2026-Q4-S4",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2343",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Customer has active license - is not showing in purchase history",
-      "ticketTitle": "Customer has active license - is not showing in purchase history",
-      "epicTitle": "Customer has active license - is not showing in purchase history",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2527",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Agent \u2014 hunting preserve channel takes a card only",
-      "ticketTitle": "Agent \u2014 hunting preserve channel takes a card only",
-      "epicTitle": "Agent \u2014 hunting preserve channel takes a card only",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Missouri"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
       "key": "FNCL-2628",
       "q": "2026 Q4",
       "project": "FNCL",
@@ -22244,57 +21904,6 @@ window.ROADMAP_DATA = {
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2629",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Add checks for journal failures and missing NACHA/OAKS outputs before their processing cutoffs.",
-      "ticketTitle": "Add checks for journal failures and missing NACHA/OAKS outputs before their processing cutoffs.",
-      "epicTitle": "Add checks for journal failures and missing NACHA/OAKS outputs before their processing cutoffs.",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2630",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Make each EFT schedule independent so a failure in one does not stop another due the same day.",
-      "ticketTitle": "Make each EFT schedule independent so a failure in one does not stop another due the same day.",
-      "epicTitle": "Make each EFT schedule independent so a failure in one does not stop another due the same day.",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2631",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "OAKS: monthly Non-EFT and gift card files must net to zero",
-      "ticketTitle": "OAKS: monthly Non-EFT and gift card files must net to zero",
-      "epicTitle": "OAKS: monthly Non-EFT and gift card files must net to zero",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Ohio"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -22319,29 +21928,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-2634",
+      "key": "FNCL-2691",
       "q": "2026 Q4",
       "project": "FNCL",
-      "title": "NH: set up PayIt Payments in lower environments",
-      "ticketTitle": "NH: set up PayIt Payments in lower environments",
-      "epicTitle": "NH: set up PayIt Payments in lower environments",
-      "sprint": "FNCL 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "New Hampshire"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2653",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Transaction fees \u2014 show grouped fees in configured lookup order",
-      "ticketTitle": "Transaction fees \u2014 show grouped fees in configured lookup order",
-      "epicTitle": "Transaction fees \u2014 show grouped fees in configured lookup order",
+      "title": "New Agents have not received statements or been swept properly since creation",
+      "ticketTitle": "New Agents have not received statements or been swept properly since creation ",
+      "epicTitle": "New Agents have not received statements or been swept properly since creation ",
       "sprint": "FNCL 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -22353,166 +21945,13 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "FNCL-2402",
+      "key": "FNCL-2710",
       "q": "2026 Q4",
       "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2403",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2404",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2405",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2406",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2407",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2408",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2626",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "MN cash sales: round cash due per 16A.402",
-      "ticketTitle": "MN cash sales: round cash due per 16A.402",
-      "epicTitle": "MN cash sales: round cash due per 16A.402",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Minnesota"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2657",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Financials_ Turn off NACHA File Job for Lower Environments",
-      "ticketTitle": "Financials_ Turn off NACHA File Job for Lower Environments",
-      "epicTitle": "Financials_ Turn off NACHA File Job for Lower Environments",
-      "sprint": "FNCL 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "FNCL-2669",
-      "q": "2026 Q4",
-      "project": "FNCL",
-      "title": "Products_ Fee Not Correct for Package_ Discounted Deer Permit Charge Amount Wrong",
-      "ticketTitle": "Products_ Fee Not Correct for Package_ Discounted Deer Permit Charge Amount Wrong",
-      "epicTitle": "Products_ Fee Not Correct for Package_ Discounted Deer Permit Charge Amount Wrong",
-      "sprint": "FNCL 2026-Q4-S6",
+      "title": "Vehicle Change History \u2014 show a saved registration date and conjunction",
+      "ticketTitle": "Vehicle Change History \u2014 show a saved registration date and conjunction",
+      "epicTitle": "Vehicle Change History \u2014 show a saved registration date and conjunction",
+      "sprint": "FNCL 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -23376,6 +22815,23 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4029",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "DL check",
+      "ticketTitle": "DL check",
+      "epicTitle": "DL check",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-4083",
       "q": "2026 Q4",
       "project": "LICS",
@@ -23410,16 +22866,50 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-4124",
+      "key": "LICS-4125",
       "q": "2026 Q4",
       "project": "LICS",
-      "title": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
-      "ticketTitle": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
-      "epicTitle": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
+      "title": "Draw Profile \u2014 change the claiming deadline after finalize",
+      "ticketTitle": "Draw Profile \u2014 change the claiming deadline after finalize",
+      "epicTitle": "Draw Profile \u2014 change the claiming deadline after finalize",
       "sprint": "LICS 2026-Q4-S4",
       "shirt": "Needs Estimate",
       "clients": [
-        "Mississippi"
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4218",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Deer Game Check \u2014 reject a blank required answer",
+      "ticketTitle": "Deer Game Check \u2014 reject a blank required answer",
+      "epicTitle": "Deer Game Check \u2014 reject a blank required answer",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4221",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Update current PR Template and add the missing PR Template to all repositories in Azure",
+      "ticketTitle": "Update current PR Template and add the missing PR Template to all repositories in Azure",
+      "epicTitle": "Update current PR Template and add the missing PR Template to all repositories in Azure",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -23495,6 +22985,74 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4275",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "County Profile \u2014 remove the County Bonus Points field",
+      "ticketTitle": "County Profile \u2014 remove the County Bonus Points field",
+      "epicTitle": "County Profile \u2014 remove the County Bonus Points field",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4277",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Duplicate License \u2014 configurable permit follows the replacement configuration",
+      "ticketTitle": "Duplicate License \u2014 configurable permit follows the replacement configuration",
+      "epicTitle": "Duplicate License \u2014 configurable permit follows the replacement configuration",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4283",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Create Base Sandbox app settings",
+      "ticketTitle": "Create Base Sandbox app settings",
+      "epicTitle": "Create Base Sandbox app settings",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4284",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Fur Dealer permit \u2014 a new single-year grant uses the Original price",
+      "ticketTitle": "Fur Dealer permit \u2014 a new single-year grant uses the Original price",
+      "epicTitle": "Fur Dealer permit \u2014 a new single-year grant uses the Original price",
+      "sprint": "LICS 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-3549",
       "q": "2026 Q4",
       "project": "LICS",
@@ -23512,12 +23070,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-3897",
+      "key": "LICS-3765",
       "q": "2026 Q4",
       "project": "LICS",
-      "title": "Commercial Application Survey \u2014 find species by common or scientific name",
-      "ticketTitle": "Commercial Application Survey \u2014 find species by common or scientific name",
-      "epicTitle": "Commercial Application Survey \u2014 find species by common or scientific name",
+      "title": "Surveys: Checkbox question rich-text formatting collapses on the customer-facing survey",
+      "ticketTitle": "Surveys: Checkbox question rich-text formatting collapses on the customer-facing survey",
+      "epicTitle": "Surveys: Checkbox question rich-text formatting collapses on the customer-facing survey",
       "sprint": "LICS 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -23525,7 +23083,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "Commercial Application Survey \u2014 find species by common or scientific name. If this stays broken, a hunter cannot buy or a clerk cannot finish the sale. Shared CORE work \u2014 not a client-specific product.",
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -23546,23 +23104,6 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "LICS-4001",
-      "q": "2026 Q4",
-      "project": "LICS",
-      "title": "File Upload \u2014 replace a lottery application hunt list",
-      "ticketTitle": "File Upload \u2014 replace a lottery application hunt list",
-      "epicTitle": "File Upload \u2014 replace a lottery application hunt list",
-      "sprint": "LICS 2026-Q4-S5",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "File Upload \u2014 replace a lottery application hunt list. If this stays broken, a hunter cannot buy or a clerk cannot finish the sale. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
       "key": "LICS-4017",
       "q": "2026 Q4",
       "project": "LICS",
@@ -23580,13 +23121,234 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "LICS-4124",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
+      "ticketTitle": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
+      "epicTitle": "2026 Super Sportsman \u2014 correct stored package dates on impacted transactions",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Mississippi"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4130",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Auto-renew enrollment \u2014 count a previous purchase that still meets Requires",
+      "ticketTitle": "Auto-renew enrollment \u2014 count a previous purchase that still meets Requires",
+      "epicTitle": "Auto-renew enrollment \u2014 count a previous purchase that still meets Requires",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4282",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "IWVC file upload \u2014 add revocations from the current file",
+      "ticketTitle": "IWVC file upload \u2014 add revocations from the current file",
+      "epicTitle": "IWVC file upload \u2014 add revocations from the current file",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4290",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "ticketTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "epicTitle": "Licensing POS \u2014 update Minnesota duplicate fulfillment configuration across product years",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4291",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
+      "ticketTitle": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
+      "epicTitle": "Shopping cart \u2014 keep a required title and its lien charges with the registration",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4292",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Licensing POS \u2014 undo a lien release before the new title is issued",
+      "ticketTitle": "Licensing POS \u2014 undo a lien release before the new title is issued",
+      "epicTitle": "Licensing POS \u2014 undo a lien release before the new title is issued",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4293",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Licensing POS Vehicles \u2014 keep Next unavailable until VIN Submit",
+      "ticketTitle": "Licensing POS Vehicles \u2014 keep Next unavailable until VIN Submit",
+      "epicTitle": "Licensing POS Vehicles \u2014 keep Next unavailable until VIN Submit",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4294",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Public Vehicles \u2014 continue when a new registration finds an existing vehicle",
+      "ticketTitle": "Public Vehicles \u2014 continue when a new registration finds an existing vehicle",
+      "epicTitle": "Public Vehicles \u2014 continue when a new registration finds an existing vehicle",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4313",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "NH-UA: Creating a Hunt Area overwrites the existing area instead of adding a new record",
+      "ticketTitle": "NH-UA: Creating a Hunt Area overwrites the existing area instead of adding a new record",
+      "epicTitle": "NH-UA: Creating a Hunt Area overwrites the existing area instead of adding a new record",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4314",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Run Update Script",
+      "ticketTitle": "Run Update Script",
+      "epicTitle": "Run Update Script",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-4326",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "698S product code not acceptable format",
+      "ticketTitle": "698S product code not acceptable format",
+      "epicTitle": "698S product code not acceptable format",
+      "sprint": "LICS 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3897",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "Commercial Application Survey \u2014 find species by common or scientific name",
+      "ticketTitle": "Commercial Application Survey \u2014 find species by common or scientific name",
+      "epicTitle": "Commercial Application Survey \u2014 find species by common or scientific name",
+      "sprint": "LICS 2026-Q4-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Commercial Application Survey \u2014 find species by common or scientific name. If this stays broken, a hunter cannot buy or a clerk cannot finish the sale. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "LICS-3905",
+      "q": "2026 Q4",
+      "project": "LICS",
+      "title": "UA- DPS check throwing a customer into an Unconfirmed status",
+      "ticketTitle": "UA- DPS check throwing a customer into an Unconfirmed status",
+      "epicTitle": "UA- DPS check throwing a customer into an Unconfirmed status",
+      "sprint": "LICS 2026-Q4-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "LICS-4034",
       "q": "2026 Q4",
       "project": "LICS",
       "title": "Hunter education \u2014 disable, attest, or collect by agent type, and honor the bypass",
       "ticketTitle": "Hunter education \u2014 disable, attest, or collect by agent type, and honor the bypass",
       "epicTitle": "Hunter education \u2014 disable, attest, or collect by agent type, and honor the bypass",
-      "sprint": "LICS 2026-Q4-S5",
+      "sprint": "LICS 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
@@ -24249,101 +24011,16 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-1594",
+      "key": "RESRV-1828",
       "q": "2026 Q4",
       "project": "RESRV",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "Core RESRV 2026-Q4-S6",
+      "title": "Duplicate HIN/VIN Report \u2014 return the matches for the selected filters",
+      "ticketTitle": "Duplicate HIN/VIN Report \u2014 return the matches for the selected filters",
+      "epicTitle": "Duplicate HIN/VIN Report \u2014 return the matches for the selected filters",
+      "sprint": "Core RESRV 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
         "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1595",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1596",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1597",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1598",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Placeholder to show epic doesn't close until Sprint 6",
-      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
-      "rank": null
-    },
-    {
-      "key": "RESRV-1809",
-      "q": "2026 Q4",
-      "project": "RESRV",
-      "title": "Attendee registration type \u2014 allow more than one on the template; engagement picks one",
-      "ticketTitle": "Attendee registration type \u2014 allow more than one on the template; engagement picks one",
-      "epicTitle": "Attendee registration type \u2014 allow more than one on the template; engagement picks one",
-      "sprint": "Core RESRV 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "Missouri"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -24351,17 +24028,33 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "RESRV-1825",
+      "key": "RESRV-1832",
       "q": "2026 Q4",
       "project": "RESRV",
-      "title": "VEMS: add volunteer email and phone to web and Control Center rosters",
-      "ticketTitle": "VEMS: add volunteer email and phone to web and Control Center rosters",
-      "epicTitle": "VEMS: add volunteer email and phone to web and Control Center rosters",
-      "sprint": "Core RESRV 2026-Q4-S6",
+      "title": "Pending title application \u2014 view, edit, add, and remove a lien before approval",
+      "ticketTitle": "Pending title application \u2014 view, edit, add, and remove a lien before approval",
+      "epicTitle": "Pending title application \u2014 view, edit, add, and remove a lien before approval",
+      "sprint": "Core RESRV 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
-        "Arkansas",
-        "Oregon"
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1833",
+      "q": "2026 Q4",
+      "project": "RESRV",
+      "title": "Vehicle title \u2014 download the watercraft title application",
+      "ticketTitle": "Vehicle title \u2014 download the watercraft title application",
+      "epicTitle": "Vehicle title \u2014 download the watercraft title application",
+      "sprint": "Core RESRV 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -25573,6 +25266,23 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
+      "key": "SYST-3076",
+      "q": "2026 Q4",
+      "project": "SYST",
+      "title": "Agent - Unable to Correct Invalid DOB and Creating Invalid Customer Records",
+      "ticketTitle": "Agent - Unable to Correct Invalid DOB and Creating Invalid Customer Records",
+      "epicTitle": "Agent - Unable to Correct Invalid DOB and Creating Invalid Customer Records",
+      "sprint": "SYST 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
       "key": "SYST-4113",
       "q": "2026 Q4",
       "project": "SYST",
@@ -25641,33 +25351,16 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-4987",
+      "key": "SYST-5010",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "PayIt Login \u2014 enable for Missouri production",
-      "ticketTitle": "PayIt Login \u2014 enable for Missouri production",
-      "epicTitle": "PayIt Login \u2014 enable for Missouri production",
+      "title": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
+      "ticketTitle": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
+      "epicTitle": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
       "sprint": "SYST 2026-Q4-S4",
       "shirt": "Needs Estimate",
       "clients": [
-        "Missouri"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5036",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "EBCI unable to create customers via terminal",
-      "ticketTitle": "EBCI unable to create customers via terminal",
-      "epicTitle": "EBCI unable to create customers via terminal",
-      "sprint": "SYST 2026-Q4-S4",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
+        "Louisiana"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -25685,23 +25378,6 @@ window.ROADMAP_DATA = {
       "shirt": "Needs Estimate",
       "clients": [
         "Minnesota"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5110",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "NH SSO setup",
-      "ticketTitle": "NH SSO setup",
-      "epicTitle": "NH SSO setup",
-      "sprint": "SYST 2026-Q4-S4",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "New Hampshire"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -25760,12 +25436,29 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-4957",
+      "key": "SYST-5182",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "Audit Trail Missing for Roles/Permission History",
-      "ticketTitle": "Audit Trail Missing for Roles/Permission History",
-      "epicTitle": "Audit Trail Missing for Roles/Permission History",
+      "title": "Add index and review poor performing query",
+      "ticketTitle": "Add index and review poor performing query",
+      "epicTitle": "Add index and review poor performing query",
+      "sprint": "SYST 2026-Q4-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-4343",
+      "q": "2026 Q4",
+      "project": "SYST",
+      "title": "CC user profile errors if there is no address linked from staff table",
+      "ticketTitle": "CC user profile errors if there is no address linked from staff table",
+      "epicTitle": "CC user profile errors if there is no address linked from staff table",
       "sprint": "SYST 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
@@ -25777,16 +25470,16 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-4962",
+      "key": "SYST-4987",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "Review and adjust password generation logic in SsoService.GeneratePassword to prevent infinite loop",
-      "ticketTitle": "Review and adjust password generation logic in SsoService.GeneratePassword to prevent infinite loop",
-      "epicTitle": "Review and adjust password generation logic in SsoService.GeneratePassword to prevent infinite loop",
+      "title": "PayIt Login \u2014 enable for Missouri production",
+      "ticketTitle": "PayIt Login \u2014 enable for Missouri production",
+      "epicTitle": "PayIt Login \u2014 enable for Missouri production",
       "sprint": "SYST 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
-        "PayIt"
+        "Missouri"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -25794,16 +25487,33 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-5010",
+      "key": "SYST-5110",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
-      "ticketTitle": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
-      "epicTitle": "LA Ownership Letter leaves out the owner's Street 2 (unit or apartment)",
+      "title": "NH SSO setup",
+      "ticketTitle": "NH SSO setup",
+      "epicTitle": "NH SSO setup",
       "sprint": "SYST 2026-Q4-S5",
       "shirt": "Needs Estimate",
       "clients": [
-        "Louisiana"
+        "New Hampshire"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "SYST-5213",
+      "q": "2026 Q4",
+      "project": "SYST",
+      "title": "Control Center user profile \u2014 do not validate fields that are not shown",
+      "ticketTitle": "Control Center user profile \u2014 do not validate fields that are not shown",
+      "epicTitle": "Control Center user profile \u2014 do not validate fields that are not shown",
+      "sprint": "SYST 2026-Q4-S5",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
       ],
       "tickets": [],
       "ticketCount": 0,
@@ -25930,12 +25640,12 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-4537",
+      "key": "SYST-4957",
       "q": "2026 Q4",
       "project": "SYST",
-      "title": "Remove CSP from local codebase",
-      "ticketTitle": "Remove CSP from local codebase",
-      "epicTitle": "Remove CSP from local codebase",
+      "title": "Audit Trail Missing for Roles/Permission History",
+      "ticketTitle": "Audit Trail Missing for Roles/Permission History",
+      "epicTitle": "Audit Trail Missing for Roles/Permission History",
       "sprint": "SYST 2026-Q4-S6",
       "shirt": "Needs Estimate",
       "clients": [
@@ -25947,88 +25657,20 @@ window.ROADMAP_DATA = {
       "rank": null
     },
     {
-      "key": "SYST-4538",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Move away from momentJS",
-      "ticketTitle": "Move away from momentJS",
-      "epicTitle": "Move away from momentJS",
-      "sprint": "SYST 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4578",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Add Inbox Notification option to Linked User Notfications",
-      "ticketTitle": "Add Inbox Notification option to Linked User Notfications",
-      "epicTitle": "Add Inbox Notification option to Linked User Notfications",
-      "sprint": "SYST 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-4667",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "FROM DTSD - Vendors: Why is address type required w/ every update made to Profile",
-      "ticketTitle": "FROM DTSD - Vendors: Why is address type required w/ every update made to Profile",
-      "epicTitle": "FROM DTSD - Vendors: Why is address type required w/ every update made to Profile",
-      "sprint": "SYST 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "SYST-5013",
-      "q": "2026 Q4",
-      "project": "SYST",
-      "title": "Shared web pages \u2014 minimize JavaScript to improve load performance",
-      "ticketTitle": "Shared web pages \u2014 minimize JavaScript to improve load performance",
-      "epicTitle": "Shared web pages \u2014 minimize JavaScript to improve load performance",
-      "sprint": "SYST 2026-Q4-S6",
-      "shirt": "Needs Estimate",
-      "clients": [
-        "PayIt"
-      ],
-      "tickets": [],
-      "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
-      "rank": null
-    },
-    {
-      "key": "CVEH-2343",
+      "key": "FNCL-2527",
       "q": "2027 Q1",
-      "project": "CVEH",
-      "title": "Registration card \u2014 print the current owner's address",
-      "ticketTitle": "Registration card \u2014 print the current owner's address",
-      "epicTitle": "Registration card \u2014 print the current owner's address",
-      "sprint": "CVEH 2026-Q4-S5",
+      "project": "FNCL",
+      "title": "Agent \u2014 hunting preserve channel takes a card only",
+      "ticketTitle": "Agent \u2014 hunting preserve channel takes a card only",
+      "epicTitle": "Agent \u2014 hunting preserve channel takes a card only",
+      "sprint": "FNCL 2027-Q1-S1",
       "shirt": "Needs Estimate",
       "clients": [
-        "PayIt"
+        "Missouri"
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "Registration card \u2014 print the current owner's address. If this stays broken, staff cannot finish a boat or title sale. Shared CORE work \u2014 not a client-specific product.",
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
       "rank": null
     },
     {
@@ -26046,6 +25688,312 @@ window.ROADMAP_DATA = {
       "tickets": [],
       "ticketCount": 0,
       "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2697",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Agent Sweep breakdown report \u2014 licenses sold",
+      "ticketTitle": "Agent Sweep breakdown report \u2014 licenses sold (MN)",
+      "epicTitle": "Agent Sweep breakdown report \u2014 licenses sold (MN)",
+      "sprint": "FNCL 2027-Q1-S1",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-1654",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "EFT Statement Search does not match EFT Statement Report and Batch Notification",
+      "ticketTitle": "EFT Statement Search does not match EFT Statement Report and Batch Notification",
+      "epicTitle": "EFT Statement Search does not match EFT Statement Report and Batch Notification",
+      "sprint": "FNCL 2027-Q1-S2",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2653",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Transaction fees \u2014 show grouped fees in configured lookup order",
+      "ticketTitle": "Transaction fees \u2014 show grouped fees in configured lookup order",
+      "epicTitle": "Transaction fees \u2014 show grouped fees in configured lookup order",
+      "sprint": "FNCL 2027-Q1-S2",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2447",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Federal Aid Report (MDWFP) \u2014 MS-only certification workbook",
+      "ticketTitle": "Federal Aid Report (MDWFP) \u2014 MS-only certification workbook",
+      "epicTitle": "Federal Aid Report (MDWFP) \u2014 MS-only certification workbook",
+      "sprint": "FNCL 2027-Q1-S3",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2475",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Monthly DNR File Transmissions are not properly encrypted & are missing data",
+      "ticketTitle": "Monthly DNR File Transmissions are not properly encrypted & are missing data",
+      "epicTitle": "Monthly DNR File Transmissions are not properly encrypted & are missing data",
+      "sprint": "FNCL 2027-Q1-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2626",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "MN cash sales: round cash due per 16A.402",
+      "ticketTitle": "MN cash sales: round cash due per 16A.402",
+      "epicTitle": "MN cash sales: round cash due per 16A.402",
+      "sprint": "FNCL 2027-Q1-S4",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "Minnesota"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2402",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2403",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2404",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2405",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2406",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2407",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "FNCL-2408",
+      "q": "2027 Q1",
+      "project": "FNCL",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "FNCL 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, money, statements, or renewals come out wrong. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1594",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "Core RESRV 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1595",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "Core RESRV 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1596",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "Core RESRV 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1597",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "Core RESRV 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
+      "rank": null
+    },
+    {
+      "key": "RESRV-1598",
+      "q": "2027 Q1",
+      "project": "RESRV",
+      "title": "Placeholder to show epic doesn't close until Sprint 6",
+      "ticketTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "epicTitle": "Placeholder to show epic doesn't close until Sprint 6",
+      "sprint": "Core RESRV 2027-Q1-S6",
+      "shirt": "Needs Estimate",
+      "clients": [
+        "PayIt"
+      ],
+      "tickets": [],
+      "ticketCount": 0,
+      "why": "Placeholder to show epic doesn't close until Sprint 6. If this stays broken, event signup or check-in fails. Shared CORE work \u2014 not a client-specific product.",
       "rank": null
     },
     {
