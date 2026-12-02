@@ -1449,7 +1449,7 @@ window.ROADMAP_DATA = {
       "key": "FNCL-2701",
       "q": "2026 Q4",
       "project": "FNCL",
-      "title": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "title": "Collect Minnesota vehicle fees and sales tax on Licensing POS",
       "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
       "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
       "sprint": "FNCL 2026-Q4-S6",
@@ -1470,7 +1470,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A deputy can collect an unpaid registration fee or remaining sales tax on a vehicle without voiding the registration. There is no Licensing POS path for that today, so Minnesota cannot collect the notice dollars it is owed. Minnesota deputies on Licensing POS; not Control Center, not the public boat page, and not Louisiana or Mississippi.",
       "rank": null
     },
     {
@@ -1641,7 +1641,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4286",
       "q": "2026 Q4",
       "project": "LICS",
-      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "title": "Duplicate a registration after it expires, by fulfillment item",
       "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
       "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
       "sprint": "LICS 2026-Q4-S5",
@@ -1653,7 +1653,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can still issue a registration card after the end date while decals stay blocked, because each fulfillment item has its own window. Today Order Duplicate dies the day the registration expires, so a hunter cannot replace a lost card. Minnesota turns Custom Duplicate on; Louisiana and Mississippi keep today's block until they do.",
       "rank": null
     },
     {
@@ -2143,7 +2143,7 @@ window.ROADMAP_DATA = {
       "key": "CVEH-3008",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "title": "List dealer and manufacturer registrations for people and businesses",
       "ticketTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "epicTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "sprint": "",
@@ -2156,14 +2156,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and signed-in customers can open, renew, transfer, and duplicate dealer and manufacturer registrations the same way a business already can. Licensing POS only lists those registrations for a business today, and the public Vehicles site only lists boats, so an individual dealer never sees the credential they hold. Louisiana, Minnesota, and Mississippi; this is not search and not Control Center.",
       "rank": null
     },
     {
       "key": "CVEH-3019",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "title": "Create the New Hampshire registration number from the sale",
       "ticketTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
       "epicTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
       "sprint": "",
@@ -2173,7 +2173,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "New Hampshire has no titles, so the kind of sale has to mint the registration number that a snowmobile, ATV, and trail bike share. Without that counter, staff cannot issue a legal number at the counter or on the web. This is the issued number, not a sticker and not a number the agent already holds.",
       "rank": null
     },
     {
@@ -2646,7 +2646,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4285",
       "q": "2027 Q1",
       "project": "LICS",
-      "title": "Shopping Cart Update",
+      "title": "Sell hundreds of dealer plates as one cart line",
       "ticketTitle": "Shopping Cart Update",
       "epicTitle": "Shopping Cart Update",
       "sprint": "LICS 2026-Q4-S5",
@@ -2658,7 +2658,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota dealers need to add up to 500 plates in one sale without waiting an hour. The current cart cannot take an add of that size, so the plate quantity Minnesota already specified cannot ship. Minnesota POS and web; other carts keep working, and Control Center is out.",
       "rank": null
     },
     {
@@ -3511,7 +3511,7 @@ window.ROADMAP_DATA = {
       "key": "CVEH-3009",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Dealer and manufacturer registrations \u2014 co-owners",
+      "title": "Add co-owners on dealer and manufacturer registrations",
       "ticketTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "epicTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "sprint": "",
@@ -3524,14 +3524,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A dealer or manufacturer registration can list more than one owner, added or removed on Licensing POS and on the public Vehicles site. Today the sale customer is the only owner, so a partner never appears on that credential. Louisiana, Minnesota, and Mississippi; boat owners stay on the boat.",
       "rank": null
     },
     {
       "key": "CVEH-3011",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 owners come before the products",
+      "title": "Put vehicle owners on the sale before products",
       "ticketTitle": "Vehicle registration \u2014 owners come before the products",
       "epicTitle": "Vehicle registration \u2014 owners come before the products",
       "sprint": "",
@@ -3543,14 +3543,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Who is on the vehicle decides which products show, so the Owner card has to come first and the catalog has to refresh when an owner changes. Today owners stay hidden until a product comes back, so staff pick products for the wrong people. Louisiana, Minnesota, and Mississippi; this is not the extra click when a vehicle already exists.",
       "rank": null
     },
     {
       "key": "CVEH-3026",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "title": "Sell from a New Hampshire number the agent already holds",
       "ticketTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
       "epicTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
       "sprint": "",
@@ -3560,7 +3560,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agents type a number from their stock, including dealer stickers, and staff set the first number of a new license year. The earlier counter epic only mints the next number, so leftover inventory and year start would still be wrong. New Hampshire only; the public site does not sell antique.",
       "rank": null
     },
     {
@@ -3950,7 +3950,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4327",
       "q": "2027 Q2",
       "project": "LICS",
-      "title": "Product Profile \u2014 edit Product Code after the product is saved",
+      "title": "Fix Product Code after the product is saved",
       "ticketTitle": "Product Profile \u2014 edit Product Code after the product is saved",
       "epicTitle": "Product Profile \u2014 edit Product Code after the product is saved",
       "sprint": "",
@@ -3960,7 +3960,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can correct a Product Code that was typed wrong without rebuilding the product. The field locks after save today, so a mistyped code has to be fixed outside the screen while sales, reports, and catalogs still show the error. Shared product behavior; other products and other license years keep their own codes.",
       "rank": null
     },
     {
@@ -4281,7 +4281,7 @@ window.ROADMAP_DATA = {
       "key": "SYST-5197",
       "q": "2027 Q2",
       "project": "SYST",
-      "title": "Additional print templates and product fee-type setup",
+      "title": "Give renewals their own print template and piece",
       "ticketTitle": "Additional print templates and product fee-type setup",
       "epicTitle": "Additional print templates and product fee-type setup",
       "sprint": "",
@@ -4298,7 +4298,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can assign more than two templates, set order and copies, and give a renewal its own template and in-house or vendor piece, with fallback to the original if none is set. The two-slot print card cannot do that, so a renewal prints the original credential or fails. Follows the Delivery tab; not a new template designer and not Minnesota vehicle renewal notices.",
       "rank": null
     },
     {
@@ -7518,7 +7518,7 @@ window.ROADMAP_DATA = {
       "key": "FNCL-2701",
       "q": "2026 Q4",
       "project": "FNCL",
-      "title": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
+      "title": "Collect Minnesota vehicle fees and sales tax on Licensing POS",
       "ticketTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
       "epicTitle": "Licensing POS \u2014 collect vehicle registration fee or sales tax from the vehicle",
       "sprint": "FNCL 2026-Q4-S6",
@@ -7539,7 +7539,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A deputy can collect an unpaid registration fee or remaining sales tax on a vehicle without voiding the registration. There is no Licensing POS path for that today, so Minnesota cannot collect the notice dollars it is owed. Minnesota deputies on Licensing POS; not Control Center, not the public boat page, and not Louisiana or Mississippi.",
       "rank": null
     },
     {
@@ -7710,7 +7710,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4286",
       "q": "2026 Q4",
       "project": "LICS",
-      "title": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
+      "title": "Duplicate a registration after it expires, by fulfillment item",
       "ticketTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
       "epicTitle": "Duplicate Registration \u2014 set a fulfillment item's expiration window",
       "sprint": "LICS 2026-Q4-S5",
@@ -7722,7 +7722,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can still issue a registration card after the end date while decals stay blocked, because each fulfillment item has its own window. Today Order Duplicate dies the day the registration expires, so a hunter cannot replace a lost card. Minnesota turns Custom Duplicate on; Louisiana and Mississippi keep today's block until they do.",
       "rank": null
     },
     {
@@ -8212,7 +8212,7 @@ window.ROADMAP_DATA = {
       "key": "CVEH-3008",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
+      "title": "List dealer and manufacturer registrations for people and businesses",
       "ticketTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "epicTitle": "Dealer and manufacturer registrations \u2014 an individual or a business, and the public list",
       "sprint": "",
@@ -8225,14 +8225,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and signed-in customers can open, renew, transfer, and duplicate dealer and manufacturer registrations the same way a business already can. Licensing POS only lists those registrations for a business today, and the public Vehicles site only lists boats, so an individual dealer never sees the credential they hold. Louisiana, Minnesota, and Mississippi; this is not search and not Control Center.",
       "rank": null
     },
     {
       "key": "CVEH-3019",
       "q": "2027 Q1",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 create the New Hampshire number from the sale",
+      "title": "Create the New Hampshire registration number from the sale",
       "ticketTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
       "epicTitle": "Vehicle registration \u2014 create the New Hampshire number from the sale",
       "sprint": "",
@@ -8242,7 +8242,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "New Hampshire has no titles, so the kind of sale has to mint the registration number that a snowmobile, ATV, and trail bike share. Without that counter, staff cannot issue a legal number at the counter or on the web. This is the issued number, not a sticker and not a number the agent already holds.",
       "rank": null
     },
     {
@@ -8715,7 +8715,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4285",
       "q": "2027 Q1",
       "project": "LICS",
-      "title": "Shopping Cart Update",
+      "title": "Sell hundreds of dealer plates as one cart line",
       "ticketTitle": "Shopping Cart Update",
       "epicTitle": "Shopping Cart Update",
       "sprint": "LICS 2026-Q4-S5",
@@ -8727,7 +8727,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota dealers need to add up to 500 plates in one sale without waiting an hour. The current cart cannot take an add of that size, so the plate quantity Minnesota already specified cannot ship. Minnesota POS and web; other carts keep working, and Control Center is out.",
       "rank": null
     },
     {
@@ -9580,7 +9580,7 @@ window.ROADMAP_DATA = {
       "key": "CVEH-3009",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Dealer and manufacturer registrations \u2014 co-owners",
+      "title": "Add co-owners on dealer and manufacturer registrations",
       "ticketTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "epicTitle": "Dealer and manufacturer registrations \u2014 co-owners",
       "sprint": "",
@@ -9593,14 +9593,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A dealer or manufacturer registration can list more than one owner, added or removed on Licensing POS and on the public Vehicles site. Today the sale customer is the only owner, so a partner never appears on that credential. Louisiana, Minnesota, and Mississippi; boat owners stay on the boat.",
       "rank": null
     },
     {
       "key": "CVEH-3011",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 owners come before the products",
+      "title": "Put vehicle owners on the sale before products",
       "ticketTitle": "Vehicle registration \u2014 owners come before the products",
       "epicTitle": "Vehicle registration \u2014 owners come before the products",
       "sprint": "",
@@ -9612,14 +9612,14 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Who is on the vehicle decides which products show, so the Owner card has to come first and the catalog has to refresh when an owner changes. Today owners stay hidden until a product comes back, so staff pick products for the wrong people. Louisiana, Minnesota, and Mississippi; this is not the extra click when a vehicle already exists.",
       "rank": null
     },
     {
       "key": "CVEH-3026",
       "q": "2027 Q2",
       "project": "CVEH",
-      "title": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
+      "title": "Sell from a New Hampshire number the agent already holds",
       "ticketTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
       "epicTitle": "Vehicle registration \u2014 use a New Hampshire number the agent already holds",
       "sprint": "",
@@ -9629,7 +9629,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agents type a number from their stock, including dealer stickers, and staff set the first number of a new license year. The earlier counter epic only mints the next number, so leftover inventory and year start would still be wrong. New Hampshire only; the public site does not sell antique.",
       "rank": null
     },
     {
@@ -10019,7 +10019,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4327",
       "q": "2027 Q2",
       "project": "LICS",
-      "title": "Product Profile \u2014 edit Product Code after the product is saved",
+      "title": "Fix Product Code after the product is saved",
       "ticketTitle": "Product Profile \u2014 edit Product Code after the product is saved",
       "epicTitle": "Product Profile \u2014 edit Product Code after the product is saved",
       "sprint": "",
@@ -10029,7 +10029,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can correct a Product Code that was typed wrong without rebuilding the product. The field locks after save today, so a mistyped code has to be fixed outside the screen while sales, reports, and catalogs still show the error. Shared product behavior; other products and other license years keep their own codes.",
       "rank": null
     },
     {
@@ -10350,7 +10350,7 @@ window.ROADMAP_DATA = {
       "key": "SYST-5197",
       "q": "2027 Q2",
       "project": "SYST",
-      "title": "Additional print templates and product fee-type setup",
+      "title": "Give renewals their own print template and piece",
       "ticketTitle": "Additional print templates and product fee-type setup",
       "epicTitle": "Additional print templates and product fee-type setup",
       "sprint": "",
@@ -10367,7 +10367,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can assign more than two templates, set order and copies, and give a renewal its own template and in-house or vendor piece, with fallback to the original if none is set. The two-slot print card cannot do that, so a renewal prints the original credential or fails. Follows the Delivery tab; not a new template designer and not Minnesota vehicle renewal notices.",
       "rank": null
     },
     {
@@ -30473,7 +30473,7 @@ window.ROADMAP_DATA = {
       "key": "LICS-4278",
       "q": "Not Scheduled",
       "project": "LICS",
-      "title": "Need ability for staff to add CITES tag number to harvest survey after submission",
+      "title": "Store the mailed CITES tag on an Ohio harvest after game check",
       "ticketTitle": "Need ability for staff to add CITES tag number to harvest survey after submission",
       "epicTitle": "Need ability for staff to add CITES tag number to harvest survey after submission",
       "sprint": "",
@@ -30484,7 +30484,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio staff can record the CITES tag mailed for a carcass after the trapper has already submitted game check. There is no field for that number today, so the tag that went in the mail is not on the harvest. Ohio only; not a bulk upload and not Mississippi alligator CITES.",
       "rank": null
     },
     {
