@@ -1040,7 +1040,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can search, view, edit, copy, and remove a customer's land from that customer's Control Center record. Today they leave the customer and use standalone Land Profile search, so they never see that land picture in one place. Missouri only; land definitions only, not check-in history, staff notes, or a new land editor.",
       "rank": null
     },
     {
@@ -1083,7 +1083,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 15,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers see only the land fields the agency actually collects, with land active by default and size in acres to the hundredth. Unused attributes still show as empty cards, blank rows, or a Sub-unit tab, and a slow save of Purposes can drop the change. Missouri and Oregon; Land Type stays required, and it is not a new land-profile screen.",
       "rank": null
     },
     {
@@ -1190,7 +1190,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Louisiana can launch new vehicle registration with delayed payment in Q4. Until that launch work lands, the new-reg path is not safe to turn on. Louisiana only; a delivery bucket of launch tickets, not a new registration product.",
       "rank": null
     },
     {
@@ -1209,7 +1209,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can let a transfer or renewal continue when the vehicle no longer matches its last category or class, with product and fee following that choice. Today the mismatch is a hard stop or an unexpected error. Minnesota, Louisiana, and Mississippi; off unless the client turns it on, and new registration is out.",
       "rank": null
     },
     {
@@ -1281,7 +1281,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can transfer the vehicle-centric registration and leave collector, private agriculture, and non-trail registrations with the original owners. Today every registration moves with the boat, so those uses follow the new owner. Minnesota is the test and the screens are shared; same-sale extra registrations are a separate sale change.",
       "rank": null
     },
     {
@@ -1303,7 +1303,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "On a new Minnesota watercraft registration, Licensing POS sets titled or non-titled from year, length, and boat type, and the clerk continues without starting over. Today the clerk re-selects the boat when those facts show the other watercraft type. Minnesota only, on Licensing POS, when Additional Vehicle Validations is on; transfer, renewal, and duplicate do not set the type this way.",
       "rank": null
     },
     {
@@ -1335,7 +1335,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A transfer that requires approval keeps the current owner until that registration is approved; the buyer sees the boat as a prospective owner with pending transfer. Today ownership flips at the sale even while the registration is still pending, which confuses customers and staff. Minnesota, Mississippi, and Louisiana; not a new application status, and dealer and manufacturer registrations stay out.",
       "rank": null
     },
     {
@@ -1367,7 +1367,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota dealers and manufacturers can buy included plates and extra plates as quantities, see a plate count on the registration, and get those plates fulfilled on renewal. Today the cart cannot sell those plate quantities, so shops cannot match the plate count they already hold. Minnesota only, on POS and web; Control Center shows the count and does not sell plates, and Louisiana and Mississippi are unchanged.",
       "rank": null
     },
     {
@@ -1442,7 +1442,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota finance can tie Fund Split, NACHA, and WIRES on the daily cycle without manual netting. Since go-live, stranded funds, WIRES overstatements, and misrouted voids have delayed Tuesday tie-out. Minnesota; a delivery bucket of reconciliation fixes, not a new remittance product.",
       "rank": null
     },
     {
@@ -1634,7 +1634,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can store the critical data elements it needs on a transaction auxiliary table in legacy. Those fields are not on the transaction today, so legacy systems cannot read them. Missouri only; not a new CORE sale type.",
       "rank": null
     },
     {
@@ -1839,7 +1839,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas can resolve the open hard-card resend work as a group. Those resends are scattered tickets today, so a missing card stays a support chase. Arkansas only; a delivery bucket of resend tickets, not a new hard-card product.",
       "rank": null
     },
     {
@@ -1962,7 +1962,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters and officers on consumer and law apps see the current owner until an approval-required transfer is approved. Without the app follow-through, mobile would still show the new owner too soon. Minnesota and Mississippi on those apps; Louisiana is vehicles-only, and it is not a new transfer type.",
       "rank": null
     },
     {
@@ -2053,7 +2053,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A guardian can complete vehicle transactions for a member on the public site and the consumer app; a peer can only renew and start a new registration. Today those pages follow the signed-in person, so a parent cannot finish the member's boat work. Minnesota is the driver, with Mississippi and Louisiana on vehicles; Ohio, Licensing POS, and Control Center stay out.",
       "rank": null
     },
     {
@@ -2098,7 +2098,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agents, boat owners, and staff see the boat, the sale, and the vehicle product that was just saved on the next open. Today a save can sit behind a stale cache, so the next screen still shows the old number, type, or product. Minnesota, Mississippi, and Louisiana; Missouri and Ohio do not use vehicles, and a page already open does not update itself.",
       "rank": null
     },
     {
@@ -2117,7 +2117,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center staff can print an ownership letter for any vehicles client, with that client's header, certification sentence, and signing office. Today the letter is Louisiana boat and motor layouts only, so Minnesota can turn the flag on and still have nothing to print. Minnesota, Mississippi, and Louisiana; not a registration card, title certificate, or POS print.",
       "rank": null
     },
     {
@@ -2136,7 +2136,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Clerks, customers, and staff find the same registration the same way, including dealer and manufacturer numbers, and POS shows matches past the first 10. Today those numbers can miss, POS stops at 10, and the three surfaces do not share one order. Louisiana, Minnesota, and Mississippi; not a new search filter set.",
       "rank": null
     },
     {
@@ -2192,7 +2192,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota vehicle sales have to hold the January and May go-live peaks, and the team remediates if they do not. Louisiana and Mississippi have not seen a day this size, so an unproven peak is a launch risk. Minnesota is the volume; Mississippi and Louisiana share the vehicle sales path, and auto-renew and who can buy stay out.",
       "rank": null
     },
     {
@@ -2211,7 +2211,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can sell the vehicle-centric registration and the customer-centric ones the buyer wants in one sale. Today the sale takes one registration, so staff finish and add the others on a later visit. Tested on Minnesota; Louisiana and Mississippi are not configured for those products, and a second title in the same sale stays out.",
       "rank": null
     },
     {
@@ -2231,7 +2231,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "State finance can run the named reports without partner-organization dollars or PayIt merchant fees in the deposit they book. Today a Kalkomey class or a magazine sits on the same reports as license revenue, so staff net it out by hand. Arkansas asked, and Ohio, Minnesota, and Mississippi share the reports; behind a flag that starts off, not a new fund type.",
       "rank": null
     },
     {
@@ -2600,7 +2600,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set the phone pill label on each harvest report and product-notching survey, so otter can say something different from deer. Today those words are one value per survey type in the phone build, so every survey of that type says the same thing. Minnesota, Ohio, Mississippi, Arkansas, and Cherokee; Missouri, web, POS, and IVR labels stay out.",
       "rank": null
     },
     {
@@ -2617,7 +2617,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri auto-renew has to finish a 250,000-transaction day, and the team remediates if it cannot. An unproven peak is a launch risk for the enrollments Missouri already expects. Missouri only; who can enroll and which products renew stay out.",
       "rank": null
     },
     {
@@ -2799,7 +2799,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon staff can revise grants in Phase 2. Those revisions from the Oregon request are not in CORE today. Oregon only; not a new grant or event type.",
       "rank": null
     },
     {
@@ -2920,7 +2920,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer chooses one hard card design, and that design is the card that is purchased or fulfilled. Missouri and Ohio each need more than one design, and today the selection cannot present those choices with a card image. Missouri and Ohio; not a new certification type, and an event does not get its own toggle.",
       "rank": null
     },
     {
@@ -2967,7 +2967,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized Missouri staff or systems can retrieve customer data from CORE production through an API. Missouri already needs that access on live data, and the legacy path does not give CORE the same outcome. Missouri only; not a replacement of the legacy API, and the data and access rules still need agreement with MDC IT.",
       "rank": null
     },
     {
@@ -2984,7 +2984,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center staff write a message, pick who it is for, pick how it is delivered, and pick whether it goes once or stays up, in one Communications item. Today that job is split across Broadcast Search, Banners, and Ad-Hoc Notifications, with three permission sets. PayIt-owned for all Control Center clients; triggered Notifications stay their own screen.",
       "rank": null
     },
     {
@@ -3006,7 +3006,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can see who is linked, view as the right account, clear cancelled links, find pending people, add someone after search, and let a teen guardian disconnect when configuration allows. Viewing-as still leaks, dead links stay on the page, and pending people vanish from search. Minnesota, Arkansas, Mississippi, Missouri, Oregon, and Louisiana; not adding a person to a cart and not managing links from the phone.",
       "rank": null
     },
     {
@@ -3111,7 +3111,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q2 mobile release maintenance, not a customer-facing feature. It funds testing, store submission, and fixes so a season build can ship. PayIt-owned; do not brief it as a hunter product.",
       "rank": null
     },
     {
@@ -3128,7 +3128,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q2 mobile tech debt and upgrades, not a customer-facing feature. It keeps the app current so OS and library work does not stall a later season. PayIt-owned; hunters never see this card.",
       "rank": null
     },
     {
@@ -3187,7 +3187,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Administrators can say, by vehicle type, web vs POS, and transaction type, which vehicle fields staff may edit. Today those fields are editable in the wrong workflows, and bad data reaches the title file. Louisiana, Minnesota, and Mississippi; not a new vehicle type.",
       "rank": null
     },
     {
@@ -3396,7 +3396,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE places each Louisiana title and registration file in the PSS folder for that type, logs the piece that missed, and lets staff resend from Scheduled Jobs without an engineer. Today CORE drops the file internally, a separate move can fail with no named log, and PSS never receives decals CORE already marked sent. Louisiana only; file contents stay as they are, and renewal notices stay on their current path.",
       "rank": null
     },
     {
@@ -3413,7 +3413,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Registration can apply saved rules for titled vs non-titled watercraft and whether an ATV must be treated as an ORV, so the clerk continues instead of starting over. Those decisions are hardcoded for Minnesota, so another client cannot reuse them and a clerk with the other type has to begin again. Minnesota's outcome stays and other vehicle clients can save different lines; not a type switch on transfer, renewal, or duplicate.",
       "rank": null
     },
     {
@@ -3432,7 +3432,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Each Mississippi and Minnesota fulfillment file lands in its own SFTP destination, staff can download what that run built, and they can send again before the next job. Today those files share one folder, a miss is only on the job log, and an engineer has to place the file. Mississippi and Minnesota; not Louisiana's PSS path, and not a change to what each file contains.",
       "rank": null
     },
     {
@@ -3451,7 +3451,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A deputy can be prompted for vehicle sales tax during new registration and transfer, by Minnesota vehicle type, so tax is collected in the sale instead of only as a later adjustment. Tax due at first registration is missed at the counter and becomes a back-office chase. Minnesota\u2014boats, ATVs, snowmobiles, OHM, and ORV; not street-legal DPS and not a DNR letter placed on the vehicle.",
       "rank": null
     },
     {
@@ -3470,7 +3470,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center can place a DNR-notice registration fee or county tax on the vehicle so the customer can pay it, and no registration on that vehicle finishes until it is paid. Today that obligation sits in a letter, the vehicle still transacts, and unpaid tax is not blocked at sale. Minnesota; not the deputy's in-sale tax prompt, not a lien, and not Louisiana or Mississippi.",
       "rank": null
     },
     {
@@ -3487,7 +3487,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Louisiana notary can complete a customer's new registration away from the LDWF offices that currently back up the in-person line. Those offices cap notary new registrations at three because they stall the counter, so the work never leaves the building. Louisiana only; follows delayed-payment web new registration, not a new registration product.",
       "rank": null
     },
     {
@@ -3504,7 +3504,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "After a deputy adds a vehicle registration to the cart, they land on that customer's Vehicles tab with the mini cart open, so they can register another unit or check out without hunting for the cart. Today they dead-end on a two-button page that cannot continue the same customer or the same vehicle. Minnesota first; not a change to checkout and not the tax-prompt rules.",
       "rank": null
     },
     {
@@ -3788,7 +3788,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota WIRES and Ohio OAKS files go out from Core as steps of the EFT schedule, and Finance can see what was sent, when, and keep a copy. Today each file is a standalone daily timer with no link to the EFT cycle, so files go blank, copies are missing, and recovering a miss means changing an app setting. Ohio and Minnesota; same files and calendars the states already receive\u2014not new accounting codes.",
       "rank": null
     },
     {
@@ -3943,7 +3943,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can run the landowner expiration list, monthly IWVC import counts, a complete Revocations Report, auto-renew results, and download the Amplex file the job already created. Those outputs were promised in contract minutes and still are not in CORE, so staff stay on side files. Missouri only; not a bear-only report and not SSN on revocations until that decision is made.",
       "rank": null
     },
     {
@@ -4022,7 +4022,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Event staff keep one template for defaults and allowed choices, and each class stores the signup model, wording, and optional fields it actually runs on. Today almost everything is still read from the template, so a wording change hits every class and a different signup model needs a second template that then drifts. Missouri, Arkansas, Ohio, and Oregon; not a separate setting per program and not a new event catalog.",
       "rank": null
     },
     {
@@ -4056,7 +4056,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a delivery bucket of Missouri event tickets\u2014required time-slot pick, volunteer create from Control Center, and confirmation and roster print\u2014not one feature. Until those close, customers cannot pick a session on a multi-session day and gate staff keep a side process. Brief the linked COMO work; not hunt, landowner, or draw, and not hard-card certification print.",
       "rank": null
     },
     {
@@ -4078,7 +4078,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can choose which Active certifications print on a Missouri hard card, and fulfillment sends only those certs. Today every Active cert goes on the card, so a customer with several gets all of them when staff meant one, and Missouri reprints or uses a side process. Missouri only; does not change how certifications are earned or expired.",
       "rank": null
     },
     {
@@ -4169,7 +4169,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE records whether a customer arrived from the mobile app, a phone browser, or a laptop or desktop browser at login, so support and analytics can tell those paths apart. Today a ticket cannot say which surface failed, so teams guess. Missouri and Ohio; logging for reports and diagnostics, not a new customer screen.",
       "rank": null
     },
     {
@@ -4197,7 +4197,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can map HIP survey answers, set the cadence and drop location, and watch the job in Control Center so the federal harvest file goes out without an engineer. HIP is still manual or semi-automated, so a missed file is a compliance miss with no admin view. Minnesota, Arkansas, Michigan, Mississippi, Missouri, New Hampshire, and Ohio; not a new survey product.",
       "rank": null
     },
     {
@@ -4315,7 +4315,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can open an earned certification in the consumer app and add it to Apple or Google Wallet for offline proof in the field. Today that proof is paper or a web login, which fails at an inspection with no signal. PayIt-owned for the consumer app; not a new way to earn a certification.",
       "rank": null
     },
     {
@@ -4332,7 +4332,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A hunter can complete Game Check in the consumer app with a license number and date of birth, including offline, without signing in. Login-before-report loses harvests in the field, especially with no signal. PayIt-owned for the consumer app; not a change to who owes a report.",
       "rank": null
     },
     {
@@ -4349,7 +4349,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer can add an active license to Apple or Google Wallet and show the QR and dates without opening the app. Today they must be logged in, which fails in the field with no signal. Michigan; not a certification wallet pass.",
       "rank": null
     },
     {
@@ -4366,7 +4366,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q3 mobile release maintenance, not a customer-facing feature. It funds testing, store submission, and fixes so a season build can ship. PayIt-owned; do not brief it as a hunter product.",
       "rank": null
     },
     {
@@ -4383,7 +4383,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q3 mobile tech debt and upgrades, not a customer-facing feature. It keeps the app current so OS and library work does not stall a later season. PayIt-owned; hunters never see this card.",
       "rank": null
     },
     {
@@ -4405,7 +4405,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency staff can set mobile tutorials, splash screens, icons, titles, vocabulary, and which modules show, from Control Center instead of waiting on an engineer. Those settings are scattered today, so branding and guidance drift between phone and web. Minnesota first, with a path for Michigan who is not on CORE Control Center; not a new hunter screen.",
       "rank": null
     },
     {
@@ -4506,7 +4506,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a delivery bucket of Missouri money tickets\u2014voids that ignore already-voided lines, statements for every vendor on a sweep date, and a daily ACH and bank-status notice\u2014not one feature. Clerks still cannot finish the day the way they do in legacy: header voids take the wrong people, empty vendors get statements, and 750+ banks have no same-day fail notice. Brief the linked COMO work; not landowner or draw product setup.",
       "rank": null
     },
     {
@@ -4540,7 +4540,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can see auto-renew on the privilege, the customer gets an enrollment email and the annual upcoming-renewal mail, and someone already enrolled can add another product on the same path. Those four gaps are still open, so the counter gives bad answers and coverage is missed. Missouri auto-renew completeness; it does not move 2027 Q2 Financials.",
       "rank": null
     },
     {
@@ -4581,7 +4581,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri POS sales reports list each sold product, mobile and desktop use the same layout, Control Center reports hide the customer PII Missouri asked to drop, and the public catalog honors featured order. Rolled-up rows and leaked names mean vendors cannot reconcile and merchandising cannot put a product first. Missouri request pack for sales reports and catalog display.",
       "rank": null
     },
     {
@@ -4838,7 +4838,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and volunteers can find events on the phone by type, date, and area, see whether a class is full, and register there instead of only on web. Event management is a web path today, so field volunteers do not have the roster in their pocket. Mississippi is named; this is VEMS on mobile, not a new web event product.",
       "rank": null
     },
     {
@@ -4861,7 +4861,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The phone can sell and harvest against the geography that product uses \u2014 hunt area for a Minnesota bear license, deer permit area for harvest \u2014 by dropdown or map. One boundary list cannot do both today, so the hunter reports the wrong unit. Minnesota and Ohio; this is geo on sale and harvest, not a new map product.",
       "rank": null
     },
     {
@@ -4878,7 +4878,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mobile keeps a 2027 Q4 slice of capacity for release maintenance so a launch defect does not wait for a new feature epic. This is scheduled engineering time, not a customer-facing product. PayIt owns the list.",
       "rank": null
     },
     {
@@ -4895,7 +4895,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mobile keeps a 2027 Q4 slice of capacity for upgrades and leftover debt so the apps stay shippable. This is scheduled engineering time, not a customer-facing product. PayIt owns the list.",
       "rank": null
     },
     {
@@ -4913,7 +4913,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A hunter can drop, name, share, and navigate to a PIN on the native map for a camp, stand, or meeting point. The map cannot mark a custom spot today, so planning still leaves the app. Minnesota and Arkansas; this is user PINs, not agency geo boundaries.",
       "rank": null
     },
     {
@@ -5068,7 +5068,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas biologists keep the Commercial Application Submitted email they already get, and a lake application can route to the recipients for that lake name. Every lake application hits everyone today, so staff open mail that is not their district. Arkansas internal commercial email; the customer email and Mississippi stay out.",
       "rank": null
     },
     {
@@ -5085,7 +5085,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An Arkansas commercial applicant can leave a long application survey and come back to the same application instead of finishing 80 or 140 questions in one sitting. Required-every-time surveys die if the browser closes, so people abandon. Arkansas commercial applications; which channels and how long a pause lasts still have to be decided before stories.",
       "rank": null
     },
     {
@@ -5256,7 +5256,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri customer profile sharing, edit locks, and the closed-record indicator follow Control Center configuration instead of leftover CORE defaults. Those behaviors are still wrong for go-live, so a shared or closed record does not match what MDC staff expect. Missouri request pack from the linked COMO tickets; not a new profile product.",
       "rank": null
     },
     {
@@ -5588,7 +5588,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 18,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An agent can use one login across locations and vendors, see which vendor is active, and search users in one Control Center tool. High-volume clerks still juggle multiple logins and the wrong vendor on the sale. Missouri and Minnesota POS and Control Center; this is identity and search, not a new POS catalog.",
       "rank": null
     },
     {
@@ -5630,7 +5630,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 13,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can answer client-feedback reporting from the MEDA ticket instead of leaving that response unnamed on the board. The epic body is empty, so this is the reporting-response leftover, not a new survey product. Missouri only.",
       "rank": null
     },
     {
@@ -5656,7 +5656,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri CMS authors can put more than one image on an FAQ, and POS tiles read Issue a Permit and Replace a Permit. One-image FAQs and PayIt tile labels are still what clerks and the public see. Missouri request pack; this is not a new CMS.",
       "rank": null
     },
     {
@@ -5678,7 +5678,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can delete unused marketing-tag lookups and map what remains to MDC product type. A prior Done ticket never finished the delete, so leftover PayIt tags still sit on the client. Missouri request pack; not a new tagging engine.",
       "rank": null
     },
     {
@@ -5712,7 +5712,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can resend a notification from history, see sent correspondence on the customer profile, and stop duplicate report emails. Resend never shipped with the earlier notification work, so go-live communication still has no replay. Missouri request pack; this is not a new mail engine.",
       "rank": null
     },
     {
@@ -5742,7 +5742,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri masks SSN while it is typed, checks for a duplicate when the number is entered, and warns without blocking the sale. The number is still visible on entry and the duplicate check fires too late or hard-stops the cart. Missouri request pack; duplicate SSNs are not allowed in the system of record.",
       "rank": null
     },
     {
@@ -5768,7 +5768,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri Call Center can choose print or fulfill, including a $0 fulfillment fee, and that prompt stays off the public web. CORE still requires at least a penny and shows the prompt on web, so call-center mail cannot run. Missouri request pack; this is not a payments rebuild.",
       "rank": null
     },
     {
@@ -5790,7 +5790,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can request a hard card from the customer record card tab and fulfillment creates the artifact. Configuration is already there and the artifact still does not generate, so replacements stay off CORE. Missouri reissue from the customer record; which certifications print is a different epic.",
       "rank": null
     },
     {
@@ -5878,7 +5878,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri print templates finish instead of returning a 500 or timing out, so a clerk can hand the customer paper. That failure still reproduces, which stops the sale at the printer. Missouri generation path; not new template art.",
       "rank": null
     },
     {
@@ -5904,7 +5904,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center opens the Missouri customer records that 500 today so go-live review and support can use those accounts. Named CIDs still error, which blocks anyone who has to look at them. Missouri profile load; this is not a new search product.",
       "rank": null
     },
     {
@@ -5926,7 +5926,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri business-customer create shows and hides fields from Control Center configuration, so a required residency field is visible and a driver license stays off when config is No. Create ignores that config today, so business accounts cannot be opened. Missouri business profile only; individual profile config stays out.",
       "rank": null
     },
     {
@@ -5952,7 +5952,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Missouri vendor or Control Center user can finish password reset from the email link, including after an expired token is resent. Those URLs 404 or never reach the reset page, so a locked vendor cannot get back in. Missouri Control Center reset URL; this is not a new identity product.",
       "rank": null
     },
     {
@@ -5974,7 +5974,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can delete Draw Applications and Range from Catalog Group lookups the way staff already expected Range to work. Draw Applications still cannot be removed, so leftover groups stay on the catalog at go-live. Missouri catalog-group delete; not marketing-tag lookups.",
       "rank": null
     },
     {
@@ -5996,7 +5996,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can create a Peer linked user when the profile is complete, and a failed create shows a reason. CORE returns unable to complete request with no reason today, so adult-to-adult links are blocked. Missouri peer create; guardian and member linked-account work stays on the earlier epic.",
       "rank": null
     },
     {
@@ -6018,7 +6018,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "After two Missouri accounts that bought the same item are merged, POS still shows that history so the vendor can support the customer at the counter. The sale disappears from POS today even though reports still have it, and merge itself ran minutes long. Missouri POS history after merge; void rules stay as they are, and this is not the A Prime merge rewrite.",
       "rank": null
     },
     {
@@ -7109,7 +7109,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can search, view, edit, copy, and remove a customer's land from that customer's Control Center record. Today they leave the customer and use standalone Land Profile search, so they never see that land picture in one place. Missouri only; land definitions only, not check-in history, staff notes, or a new land editor.",
       "rank": null
     },
     {
@@ -7152,7 +7152,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 15,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers see only the land fields the agency actually collects, with land active by default and size in acres to the hundredth. Unused attributes still show as empty cards, blank rows, or a Sub-unit tab, and a slow save of Purposes can drop the change. Missouri and Oregon; Land Type stays required, and it is not a new land-profile screen.",
       "rank": null
     },
     {
@@ -7259,7 +7259,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Louisiana can launch new vehicle registration with delayed payment in Q4. Until that launch work lands, the new-reg path is not safe to turn on. Louisiana only; a delivery bucket of launch tickets, not a new registration product.",
       "rank": null
     },
     {
@@ -7278,7 +7278,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can let a transfer or renewal continue when the vehicle no longer matches its last category or class, with product and fee following that choice. Today the mismatch is a hard stop or an unexpected error. Minnesota, Louisiana, and Mississippi; off unless the client turns it on, and new registration is out.",
       "rank": null
     },
     {
@@ -7350,7 +7350,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can transfer the vehicle-centric registration and leave collector, private agriculture, and non-trail registrations with the original owners. Today every registration moves with the boat, so those uses follow the new owner. Minnesota is the test and the screens are shared; same-sale extra registrations are a separate sale change.",
       "rank": null
     },
     {
@@ -7372,7 +7372,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "On a new Minnesota watercraft registration, Licensing POS sets titled or non-titled from year, length, and boat type, and the clerk continues without starting over. Today the clerk re-selects the boat when those facts show the other watercraft type. Minnesota only, on Licensing POS, when Additional Vehicle Validations is on; transfer, renewal, and duplicate do not set the type this way.",
       "rank": null
     },
     {
@@ -7404,7 +7404,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A transfer that requires approval keeps the current owner until that registration is approved; the buyer sees the boat as a prospective owner with pending transfer. Today ownership flips at the sale even while the registration is still pending, which confuses customers and staff. Minnesota, Mississippi, and Louisiana; not a new application status, and dealer and manufacturer registrations stay out.",
       "rank": null
     },
     {
@@ -7436,7 +7436,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota dealers and manufacturers can buy included plates and extra plates as quantities, see a plate count on the registration, and get those plates fulfilled on renewal. Today the cart cannot sell those plate quantities, so shops cannot match the plate count they already hold. Minnesota only, on POS and web; Control Center shows the count and does not sell plates, and Louisiana and Mississippi are unchanged.",
       "rank": null
     },
     {
@@ -7511,7 +7511,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota finance can tie Fund Split, NACHA, and WIRES on the daily cycle without manual netting. Since go-live, stranded funds, WIRES overstatements, and misrouted voids have delayed Tuesday tie-out. Minnesota; a delivery bucket of reconciliation fixes, not a new remittance product.",
       "rank": null
     },
     {
@@ -7703,7 +7703,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can store the critical data elements it needs on a transaction auxiliary table in legacy. Those fields are not on the transaction today, so legacy systems cannot read them. Missouri only; not a new CORE sale type.",
       "rank": null
     },
     {
@@ -7908,7 +7908,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas can resolve the open hard-card resend work as a group. Those resends are scattered tickets today, so a missing card stays a support chase. Arkansas only; a delivery bucket of resend tickets, not a new hard-card product.",
       "rank": null
     },
     {
@@ -8031,7 +8031,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters and officers on consumer and law apps see the current owner until an approval-required transfer is approved. Without the app follow-through, mobile would still show the new owner too soon. Minnesota and Mississippi on those apps; Louisiana is vehicles-only, and it is not a new transfer type.",
       "rank": null
     },
     {
@@ -8122,7 +8122,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A guardian can complete vehicle transactions for a member on the public site and the consumer app; a peer can only renew and start a new registration. Today those pages follow the signed-in person, so a parent cannot finish the member's boat work. Minnesota is the driver, with Mississippi and Louisiana on vehicles; Ohio, Licensing POS, and Control Center stay out.",
       "rank": null
     },
     {
@@ -8167,7 +8167,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agents, boat owners, and staff see the boat, the sale, and the vehicle product that was just saved on the next open. Today a save can sit behind a stale cache, so the next screen still shows the old number, type, or product. Minnesota, Mississippi, and Louisiana; Missouri and Ohio do not use vehicles, and a page already open does not update itself.",
       "rank": null
     },
     {
@@ -8186,7 +8186,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center staff can print an ownership letter for any vehicles client, with that client's header, certification sentence, and signing office. Today the letter is Louisiana boat and motor layouts only, so Minnesota can turn the flag on and still have nothing to print. Minnesota, Mississippi, and Louisiana; not a registration card, title certificate, or POS print.",
       "rank": null
     },
     {
@@ -8205,7 +8205,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Clerks, customers, and staff find the same registration the same way, including dealer and manufacturer numbers, and POS shows matches past the first 10. Today those numbers can miss, POS stops at 10, and the three surfaces do not share one order. Louisiana, Minnesota, and Mississippi; not a new search filter set.",
       "rank": null
     },
     {
@@ -8261,7 +8261,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota vehicle sales have to hold the January and May go-live peaks, and the team remediates if they do not. Louisiana and Mississippi have not seen a day this size, so an unproven peak is a launch risk. Minnesota is the volume; Mississippi and Louisiana share the vehicle sales path, and auto-renew and who can buy stay out.",
       "rank": null
     },
     {
@@ -8280,7 +8280,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can sell the vehicle-centric registration and the customer-centric ones the buyer wants in one sale. Today the sale takes one registration, so staff finish and add the others on a later visit. Tested on Minnesota; Louisiana and Mississippi are not configured for those products, and a second title in the same sale stays out.",
       "rank": null
     },
     {
@@ -8300,7 +8300,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "State finance can run the named reports without partner-organization dollars or PayIt merchant fees in the deposit they book. Today a Kalkomey class or a magazine sits on the same reports as license revenue, so staff net it out by hand. Arkansas asked, and Ohio, Minnesota, and Mississippi share the reports; behind a flag that starts off, not a new fund type.",
       "rank": null
     },
     {
@@ -8669,7 +8669,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set the phone pill label on each harvest report and product-notching survey, so otter can say something different from deer. Today those words are one value per survey type in the phone build, so every survey of that type says the same thing. Minnesota, Ohio, Mississippi, Arkansas, and Cherokee; Missouri, web, POS, and IVR labels stay out.",
       "rank": null
     },
     {
@@ -8686,7 +8686,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri auto-renew has to finish a 250,000-transaction day, and the team remediates if it cannot. An unproven peak is a launch risk for the enrollments Missouri already expects. Missouri only; who can enroll and which products renew stay out.",
       "rank": null
     },
     {
@@ -8868,7 +8868,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon staff can revise grants in Phase 2. Those revisions from the Oregon request are not in CORE today. Oregon only; not a new grant or event type.",
       "rank": null
     },
     {
@@ -8989,7 +8989,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer chooses one hard card design, and that design is the card that is purchased or fulfilled. Missouri and Ohio each need more than one design, and today the selection cannot present those choices with a card image. Missouri and Ohio; not a new certification type, and an event does not get its own toggle.",
       "rank": null
     },
     {
@@ -9036,7 +9036,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized Missouri staff or systems can retrieve customer data from CORE production through an API. Missouri already needs that access on live data, and the legacy path does not give CORE the same outcome. Missouri only; not a replacement of the legacy API, and the data and access rules still need agreement with MDC IT.",
       "rank": null
     },
     {
@@ -9053,7 +9053,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center staff write a message, pick who it is for, pick how it is delivered, and pick whether it goes once or stays up, in one Communications item. Today that job is split across Broadcast Search, Banners, and Ad-Hoc Notifications, with three permission sets. PayIt-owned for all Control Center clients; triggered Notifications stay their own screen.",
       "rank": null
     },
     {
@@ -9075,7 +9075,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can see who is linked, view as the right account, clear cancelled links, find pending people, add someone after search, and let a teen guardian disconnect when configuration allows. Viewing-as still leaks, dead links stay on the page, and pending people vanish from search. Minnesota, Arkansas, Mississippi, Missouri, Oregon, and Louisiana; not adding a person to a cart and not managing links from the phone.",
       "rank": null
     },
     {
@@ -9180,7 +9180,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q2 mobile release maintenance, not a customer-facing feature. It funds testing, store submission, and fixes so a season build can ship. PayIt-owned; do not brief it as a hunter product.",
       "rank": null
     },
     {
@@ -9197,7 +9197,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q2 mobile tech debt and upgrades, not a customer-facing feature. It keeps the app current so OS and library work does not stall a later season. PayIt-owned; hunters never see this card.",
       "rank": null
     },
     {
@@ -9256,7 +9256,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Administrators can say, by vehicle type, web vs POS, and transaction type, which vehicle fields staff may edit. Today those fields are editable in the wrong workflows, and bad data reaches the title file. Louisiana, Minnesota, and Mississippi; not a new vehicle type.",
       "rank": null
     },
     {
@@ -9465,7 +9465,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE places each Louisiana title and registration file in the PSS folder for that type, logs the piece that missed, and lets staff resend from Scheduled Jobs without an engineer. Today CORE drops the file internally, a separate move can fail with no named log, and PSS never receives decals CORE already marked sent. Louisiana only; file contents stay as they are, and renewal notices stay on their current path.",
       "rank": null
     },
     {
@@ -9482,7 +9482,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Registration can apply saved rules for titled vs non-titled watercraft and whether an ATV must be treated as an ORV, so the clerk continues instead of starting over. Those decisions are hardcoded for Minnesota, so another client cannot reuse them and a clerk with the other type has to begin again. Minnesota's outcome stays and other vehicle clients can save different lines; not a type switch on transfer, renewal, or duplicate.",
       "rank": null
     },
     {
@@ -9501,7 +9501,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Each Mississippi and Minnesota fulfillment file lands in its own SFTP destination, staff can download what that run built, and they can send again before the next job. Today those files share one folder, a miss is only on the job log, and an engineer has to place the file. Mississippi and Minnesota; not Louisiana's PSS path, and not a change to what each file contains.",
       "rank": null
     },
     {
@@ -9520,7 +9520,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A deputy can be prompted for vehicle sales tax during new registration and transfer, by Minnesota vehicle type, so tax is collected in the sale instead of only as a later adjustment. Tax due at first registration is missed at the counter and becomes a back-office chase. Minnesota\u2014boats, ATVs, snowmobiles, OHM, and ORV; not street-legal DPS and not a DNR letter placed on the vehicle.",
       "rank": null
     },
     {
@@ -9539,7 +9539,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center can place a DNR-notice registration fee or county tax on the vehicle so the customer can pay it, and no registration on that vehicle finishes until it is paid. Today that obligation sits in a letter, the vehicle still transacts, and unpaid tax is not blocked at sale. Minnesota; not the deputy's in-sale tax prompt, not a lien, and not Louisiana or Mississippi.",
       "rank": null
     },
     {
@@ -9556,7 +9556,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Louisiana notary can complete a customer's new registration away from the LDWF offices that currently back up the in-person line. Those offices cap notary new registrations at three because they stall the counter, so the work never leaves the building. Louisiana only; follows delayed-payment web new registration, not a new registration product.",
       "rank": null
     },
     {
@@ -9573,7 +9573,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "After a deputy adds a vehicle registration to the cart, they land on that customer's Vehicles tab with the mini cart open, so they can register another unit or check out without hunting for the cart. Today they dead-end on a two-button page that cannot continue the same customer or the same vehicle. Minnesota first; not a change to checkout and not the tax-prompt rules.",
       "rank": null
     },
     {
@@ -9857,7 +9857,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota WIRES and Ohio OAKS files go out from Core as steps of the EFT schedule, and Finance can see what was sent, when, and keep a copy. Today each file is a standalone daily timer with no link to the EFT cycle, so files go blank, copies are missing, and recovering a miss means changing an app setting. Ohio and Minnesota; same files and calendars the states already receive\u2014not new accounting codes.",
       "rank": null
     },
     {
@@ -10012,7 +10012,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can run the landowner expiration list, monthly IWVC import counts, a complete Revocations Report, auto-renew results, and download the Amplex file the job already created. Those outputs were promised in contract minutes and still are not in CORE, so staff stay on side files. Missouri only; not a bear-only report and not SSN on revocations until that decision is made.",
       "rank": null
     },
     {
@@ -10091,7 +10091,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Event staff keep one template for defaults and allowed choices, and each class stores the signup model, wording, and optional fields it actually runs on. Today almost everything is still read from the template, so a wording change hits every class and a different signup model needs a second template that then drifts. Missouri, Arkansas, Ohio, and Oregon; not a separate setting per program and not a new event catalog.",
       "rank": null
     },
     {
@@ -10125,7 +10125,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a delivery bucket of Missouri event tickets\u2014required time-slot pick, volunteer create from Control Center, and confirmation and roster print\u2014not one feature. Until those close, customers cannot pick a session on a multi-session day and gate staff keep a side process. Brief the linked COMO work; not hunt, landowner, or draw, and not hard-card certification print.",
       "rank": null
     },
     {
@@ -10147,7 +10147,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can choose which Active certifications print on a Missouri hard card, and fulfillment sends only those certs. Today every Active cert goes on the card, so a customer with several gets all of them when staff meant one, and Missouri reprints or uses a side process. Missouri only; does not change how certifications are earned or expired.",
       "rank": null
     },
     {
@@ -10238,7 +10238,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE records whether a customer arrived from the mobile app, a phone browser, or a laptop or desktop browser at login, so support and analytics can tell those paths apart. Today a ticket cannot say which surface failed, so teams guess. Missouri and Ohio; logging for reports and diagnostics, not a new customer screen.",
       "rank": null
     },
     {
@@ -10266,7 +10266,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can map HIP survey answers, set the cadence and drop location, and watch the job in Control Center so the federal harvest file goes out without an engineer. HIP is still manual or semi-automated, so a missed file is a compliance miss with no admin view. Minnesota, Arkansas, Michigan, Mississippi, Missouri, New Hampshire, and Ohio; not a new survey product.",
       "rank": null
     },
     {
@@ -10384,7 +10384,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can open an earned certification in the consumer app and add it to Apple or Google Wallet for offline proof in the field. Today that proof is paper or a web login, which fails at an inspection with no signal. PayIt-owned for the consumer app; not a new way to earn a certification.",
       "rank": null
     },
     {
@@ -10401,7 +10401,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A hunter can complete Game Check in the consumer app with a license number and date of birth, including offline, without signing in. Login-before-report loses harvests in the field, especially with no signal. PayIt-owned for the consumer app; not a change to who owes a report.",
       "rank": null
     },
     {
@@ -10418,7 +10418,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer can add an active license to Apple or Google Wallet and show the QR and dates without opening the app. Today they must be logged in, which fails in the field with no signal. Michigan; not a certification wallet pass.",
       "rank": null
     },
     {
@@ -10435,7 +10435,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q3 mobile release maintenance, not a customer-facing feature. It funds testing, store submission, and fixes so a season build can ship. PayIt-owned; do not brief it as a hunter product.",
       "rank": null
     },
     {
@@ -10452,7 +10452,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is scheduled capacity for 2027 Q3 mobile tech debt and upgrades, not a customer-facing feature. It keeps the app current so OS and library work does not stall a later season. PayIt-owned; hunters never see this card.",
       "rank": null
     },
     {
@@ -10474,7 +10474,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency staff can set mobile tutorials, splash screens, icons, titles, vocabulary, and which modules show, from Control Center instead of waiting on an engineer. Those settings are scattered today, so branding and guidance drift between phone and web. Minnesota first, with a path for Michigan who is not on CORE Control Center; not a new hunter screen.",
       "rank": null
     },
     {
@@ -10575,7 +10575,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a delivery bucket of Missouri money tickets\u2014voids that ignore already-voided lines, statements for every vendor on a sweep date, and a daily ACH and bank-status notice\u2014not one feature. Clerks still cannot finish the day the way they do in legacy: header voids take the wrong people, empty vendors get statements, and 750+ banks have no same-day fail notice. Brief the linked COMO work; not landowner or draw product setup.",
       "rank": null
     },
     {
@@ -10609,7 +10609,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can see auto-renew on the privilege, the customer gets an enrollment email and the annual upcoming-renewal mail, and someone already enrolled can add another product on the same path. Those four gaps are still open, so the counter gives bad answers and coverage is missed. Missouri auto-renew completeness; it does not move 2027 Q2 Financials.",
       "rank": null
     },
     {
@@ -10650,7 +10650,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri POS sales reports list each sold product, mobile and desktop use the same layout, Control Center reports hide the customer PII Missouri asked to drop, and the public catalog honors featured order. Rolled-up rows and leaked names mean vendors cannot reconcile and merchandising cannot put a product first. Missouri request pack for sales reports and catalog display.",
       "rank": null
     },
     {
@@ -10907,7 +10907,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and volunteers can find events on the phone by type, date, and area, see whether a class is full, and register there instead of only on web. Event management is a web path today, so field volunteers do not have the roster in their pocket. Mississippi is named; this is VEMS on mobile, not a new web event product.",
       "rank": null
     },
     {
@@ -10930,7 +10930,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The phone can sell and harvest against the geography that product uses \u2014 hunt area for a Minnesota bear license, deer permit area for harvest \u2014 by dropdown or map. One boundary list cannot do both today, so the hunter reports the wrong unit. Minnesota and Ohio; this is geo on sale and harvest, not a new map product.",
       "rank": null
     },
     {
@@ -10947,7 +10947,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mobile keeps a 2027 Q4 slice of capacity for release maintenance so a launch defect does not wait for a new feature epic. This is scheduled engineering time, not a customer-facing product. PayIt owns the list.",
       "rank": null
     },
     {
@@ -10964,7 +10964,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mobile keeps a 2027 Q4 slice of capacity for upgrades and leftover debt so the apps stay shippable. This is scheduled engineering time, not a customer-facing product. PayIt owns the list.",
       "rank": null
     },
     {
@@ -10982,7 +10982,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A hunter can drop, name, share, and navigate to a PIN on the native map for a camp, stand, or meeting point. The map cannot mark a custom spot today, so planning still leaves the app. Minnesota and Arkansas; this is user PINs, not agency geo boundaries.",
       "rank": null
     },
     {
@@ -11137,7 +11137,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas biologists keep the Commercial Application Submitted email they already get, and a lake application can route to the recipients for that lake name. Every lake application hits everyone today, so staff open mail that is not their district. Arkansas internal commercial email; the customer email and Mississippi stay out.",
       "rank": null
     },
     {
@@ -11154,7 +11154,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An Arkansas commercial applicant can leave a long application survey and come back to the same application instead of finishing 80 or 140 questions in one sitting. Required-every-time surveys die if the browser closes, so people abandon. Arkansas commercial applications; which channels and how long a pause lasts still have to be decided before stories.",
       "rank": null
     },
     {
@@ -11325,7 +11325,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri customer profile sharing, edit locks, and the closed-record indicator follow Control Center configuration instead of leftover CORE defaults. Those behaviors are still wrong for go-live, so a shared or closed record does not match what MDC staff expect. Missouri request pack from the linked COMO tickets; not a new profile product.",
       "rank": null
     },
     {
@@ -11657,7 +11657,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 18,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An agent can use one login across locations and vendors, see which vendor is active, and search users in one Control Center tool. High-volume clerks still juggle multiple logins and the wrong vendor on the sale. Missouri and Minnesota POS and Control Center; this is identity and search, not a new POS catalog.",
       "rank": null
     },
     {
@@ -11699,7 +11699,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 13,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can answer client-feedback reporting from the MEDA ticket instead of leaving that response unnamed on the board. The epic body is empty, so this is the reporting-response leftover, not a new survey product. Missouri only.",
       "rank": null
     },
     {
@@ -11725,7 +11725,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri CMS authors can put more than one image on an FAQ, and POS tiles read Issue a Permit and Replace a Permit. One-image FAQs and PayIt tile labels are still what clerks and the public see. Missouri request pack; this is not a new CMS.",
       "rank": null
     },
     {
@@ -11747,7 +11747,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can delete unused marketing-tag lookups and map what remains to MDC product type. A prior Done ticket never finished the delete, so leftover PayIt tags still sit on the client. Missouri request pack; not a new tagging engine.",
       "rank": null
     },
     {
@@ -11781,7 +11781,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can resend a notification from history, see sent correspondence on the customer profile, and stop duplicate report emails. Resend never shipped with the earlier notification work, so go-live communication still has no replay. Missouri request pack; this is not a new mail engine.",
       "rank": null
     },
     {
@@ -11811,7 +11811,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri masks SSN while it is typed, checks for a duplicate when the number is entered, and warns without blocking the sale. The number is still visible on entry and the duplicate check fires too late or hard-stops the cart. Missouri request pack; duplicate SSNs are not allowed in the system of record.",
       "rank": null
     },
     {
@@ -11837,7 +11837,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri Call Center can choose print or fulfill, including a $0 fulfillment fee, and that prompt stays off the public web. CORE still requires at least a penny and shows the prompt on web, so call-center mail cannot run. Missouri request pack; this is not a payments rebuild.",
       "rank": null
     },
     {
@@ -11859,7 +11859,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can request a hard card from the customer record card tab and fulfillment creates the artifact. Configuration is already there and the artifact still does not generate, so replacements stay off CORE. Missouri reissue from the customer record; which certifications print is a different epic.",
       "rank": null
     },
     {
@@ -11947,7 +11947,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri print templates finish instead of returning a 500 or timing out, so a clerk can hand the customer paper. That failure still reproduces, which stops the sale at the printer. Missouri generation path; not new template art.",
       "rank": null
     },
     {
@@ -11973,7 +11973,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center opens the Missouri customer records that 500 today so go-live review and support can use those accounts. Named CIDs still error, which blocks anyone who has to look at them. Missouri profile load; this is not a new search product.",
       "rank": null
     },
     {
@@ -11995,7 +11995,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri business-customer create shows and hides fields from Control Center configuration, so a required residency field is visible and a driver license stays off when config is No. Create ignores that config today, so business accounts cannot be opened. Missouri business profile only; individual profile config stays out.",
       "rank": null
     },
     {
@@ -12021,7 +12021,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Missouri vendor or Control Center user can finish password reset from the email link, including after an expired token is resent. Those URLs 404 or never reach the reset page, so a locked vendor cannot get back in. Missouri Control Center reset URL; this is not a new identity product.",
       "rank": null
     },
     {
@@ -12043,7 +12043,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can delete Draw Applications and Range from Catalog Group lookups the way staff already expected Range to work. Draw Applications still cannot be removed, so leftover groups stay on the catalog at go-live. Missouri catalog-group delete; not marketing-tag lookups.",
       "rank": null
     },
     {
@@ -12065,7 +12065,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can create a Peer linked user when the profile is complete, and a failed create shows a reason. CORE returns unable to complete request with no reason today, so adult-to-adult links are blocked. Missouri peer create; guardian and member linked-account work stays on the earlier epic.",
       "rank": null
     },
     {
@@ -12087,7 +12087,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "After two Missouri accounts that bought the same item are merged, POS still shows that history so the vendor can support the customer at the counter. The sale disappears from POS today even though reports still have it, and merge itself ran minutes long. Missouri POS history after merge; void rules stay as they are, and this is not the A Prime merge rewrite.",
       "rank": null
     },
     {
@@ -26087,7 +26087,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can finish a purchase or report on a current phone and browser without the screen failing. Today an old browser or awkward orientation still breaks the flow mid-transaction. Mississippi and Michigan; this is staying usable, not a new product.",
       "rank": null
     },
     {
@@ -26104,7 +26104,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Officers can use the LED app with screen readers, keyboard, contrast, and scalable text. Today assistive tech hits dead controls and the agency carries ADA risk. PayIt-owned for every LED client; this is access, not a new enforcement tool.",
       "rank": null
     },
     {
@@ -26134,7 +26134,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota officers can unlock LED with Face ID or Touch ID after the first password login. Today they type credentials in the field when a few seconds matter. Minnesota; this is optional login, not a new records product.",
       "rank": null
     },
     {
@@ -26156,7 +26156,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The LED app follows the phone\u2019s dark mode, text size, and zoom so officers can actually read it. Today those system settings are ignored and vision-impaired staff get a cramped screen. Minnesota; this is device settings, not a new LED workflow.",
       "rank": null
     },
     {
@@ -26182,7 +26182,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can block or obscure screenshots of PII in the LED app. Today a field photo of a customer record can leave the device. Minnesota; this is data handling, not a new search tool.",
       "rank": null
     },
     {
@@ -26208,7 +26208,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can wipe LED and its data from a lost, retired, or revoked phone. Today sensitive records stay on a device the agency no longer controls. Minnesota; this is device control, not a new officer feature.",
       "rank": null
     },
     {
@@ -26229,7 +26229,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Officers can open full game-check and e-tag survey answers from the customer profile, including offline and license-exempt records. Today they see a timestamp and confirmation number and cannot tell if the animal matches. Arkansas, Mississippi, Ohio, Minnesota, and Michigan; this is field lookup, not a new survey product.",
       "rank": null
     },
     {
@@ -26246,7 +26246,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "LED gets shared UI building blocks so new field screens stay clear for officers. Today each added tool risks a cluttered, inconsistent app in the truck. PayIt-owned foundation work; this is not a hunter-facing product.",
       "rank": null
     },
     {
@@ -26263,7 +26263,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi hunters can file more than one harvest report on a single WMA visit. Today they can only edit the first report, so a second turkey never posts correctly. Mississippi; this is reporting completeness, not a new check-in product.",
       "rank": null
     },
     {
@@ -26280,7 +26280,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Landowners can create and update land profiles from the phone the way they already can on the web. Today they wait for a desktop, so parcels and permissions go stale. PayIt-owned mobile parity; this is not a new land program.",
       "rank": null
     },
     {
@@ -26297,7 +26297,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Officers can see who checked into a WMA, when, and where, from LED. Today they meet people in the field with no check-in list. PayIt-owned; this is field visibility, not a consumer check-in change.",
       "rank": null
     },
     {
@@ -26314,7 +26314,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters in the app can tell they are offline and still use synced licenses, check-ins, and reports. Today they get generic errors and think the app is broken. Michigan; this is messaging, not a new offline product.",
       "rank": null
     },
     {
@@ -26341,7 +26341,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can walk into a shooting range from the phone, check out, and answer the survey, including offline. Today unmanned or remote ranges still need a desk or paper. Mississippi and Ohio; this is walk-in check-in, not a new reservation type.",
       "rank": null
     },
     {
@@ -26376,7 +26376,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The customer app meets WCAG 2.2 A/AA on login, licenses, reporting, and navigation. Today audit findings and assistive-tech gaps leave legal and usability risk. Michigan and Minnesota; this is the accessibility audit, not a new hunter feature.",
       "rank": null
     },
     {
@@ -26394,7 +26394,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can run a defined process for customer accounts with no activity so unused logins do not sit open. Today there is no no-activity path, and stale accounts linger. Mississippi and Minnesota; this is account hygiene, not a new login product.",
       "rank": null
     },
     {
@@ -26411,7 +26411,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Range-only customers can buy a pass and book a slot without a hunting license on file. Today the app assumes a license profile and blocks those buyers. PayIt-owned; this is reservation-only access, not a licensing change.",
       "rank": null
     },
     {
@@ -26428,7 +26428,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is leftover mobile engineering capacity, not a customer feature. It holds tech-debt work so it does not vanish between quarters. PayIt owns the list; clients should not brief it as a product.",
       "rank": null
     },
     {
@@ -26445,7 +26445,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is deferred Q2 2025 mobile regression, not new scope. Test debt sits here so it is not forgotten. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -26462,7 +26462,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a holding bucket for mobile bugs that still need a sprint. It is capacity, not a product. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -26504,7 +26504,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Officers get LED screens updated to the new components so added field tools stay usable. Today old screens and new pieces fight each other in the truck. Minnesota; this is screen updates, not a new enforcement product.",
       "rank": null
     },
     {
@@ -26521,7 +26521,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Commercial-species surveys on the phone can use multi-select and radio questions the way web already can. Today those types fail or are missing in the app, so reports are incomplete. PayIt-owned mobile parity; this is not a new survey program.",
       "rank": null
     },
     {
@@ -26538,7 +26538,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can answer grid questions in the mobile app. Today those survey layouts only work on web, so field reporting is incomplete. PayIt-owned; this is question-type parity, not a new harvest product.",
       "rank": null
     },
     {
@@ -26555,7 +26555,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Known ADA defects in the LED app get fixed so officers can use assistive tech. Today those gaps sit unscheduled. PayIt-owned; this is accessibility repair, not a new LED feature.",
       "rank": null
     },
     {
@@ -26591,7 +26591,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The home screen stays usable when the hunter turns up font size or rotates a small phone. Today large text breaks the home layout and blocks taps. Michigan, Mississippi, and Minnesota; this is home-screen layout repair, not a full ADA program.",
       "rank": null
     },
     {
@@ -26627,7 +26627,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "License update screens stay readable and tappable when font size or orientation changes. Today those flows break on small devices and large system text. Michigan, Mississippi, and Minnesota; this is license-screen layout, not a new license product.",
       "rank": null
     },
     {
@@ -26663,7 +26663,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Detail pages stay usable with large fonts and rotation. Today content overflows or covers buttons on those screens. Michigan, Mississippi, and Minnesota; this is detail-page layout, not a new lookup.",
       "rank": null
     },
     {
@@ -26699,7 +26699,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Modals and forms still work when the hunter uses large text on a small phone. Today dialogs clip, hide fields, or trap the user. Michigan, Mississippi, and Minnesota; this is modal layout, not a new checkout.",
       "rank": null
     },
     {
@@ -26735,7 +26735,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Buttons, pills, and date controls stay tappable when text scales. Today those controls overflow or become unusable. Michigan, Mississippi, and Minnesota; this is control layout, not a new calendar product.",
       "rank": null
     },
     {
@@ -26756,7 +26756,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Guardians, linked buyers, and people with more than one account can switch and pay without guessing which profile they are in. Today each relationship type behaves differently and support gets the call. Arkansas, Michigan, Mississippi, Ohio, and Cherokee; this is account switching, not a new purchase type.",
       "rank": null
     },
     {
@@ -26811,7 +26811,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Michigan officers can see when an MPA sits on a business entity, not a person, and search by that entity. Today the LED record looks individual-only and the stop is incomplete. Michigan; this is entity display, not a new permit type.",
       "rank": null
     },
     {
@@ -26833,7 +26833,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Campaign links can open the right in-app screen, or login, or the store if the app is missing. Today email and SMS dump people on the home screen and conversion dies. Ohio; this is campaign routing, not a new license product.",
       "rank": null
     },
     {
@@ -26855,7 +26855,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can turn resource tiles on in Control Center and have them show in the app. Today mobile resource config does not follow the same table as web. Minnesota; this is tile config, not a new content product.",
       "rank": null
     },
     {
@@ -26885,7 +26885,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota officers can export scan history to CSV from the phone when records exist. Today they cannot take that history off the device for reports after a stop. Minnesota; this is export, not a new scan type.",
       "rank": null
     },
     {
@@ -26923,7 +26923,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Officers can reopen customer records they just pulled for 48 hours, and other authorized staff can see the same list, then it purges. Today there is no short-term follow-up list without keeping data forever. Minnesota; this is a 48-hour working list, not a new customer database.",
       "rank": null
     },
     {
@@ -26941,7 +26941,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can run the app, notifications, and printed instructions in a language the agency turned on. Today the app is English-only for people who need another language. Missouri and Minnesota; this is language support, not a new sales channel.",
       "rank": null
     },
     {
@@ -26985,7 +26985,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can book, view, and complete shooting-range reservations from the phone, including requirements before they show up. Today that work is not in the app, so ranges stay on a separate process. Mississippi, Ohio, and Oregon; this is mobile reservations, not a new range product.",
       "rank": null
     },
     {
@@ -27004,7 +27004,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can correct allowed vehicle fields on web and POS after create, under Control Center permissions. Today a typo means a full title or registration redo, or a Control Center ticket. Louisiana, Mississippi, and Minnesota; this is record correction, not a new title type.",
       "rank": null
     },
     {
@@ -27023,7 +27023,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can produce vehicle data extracts for Homeland Security and similar agency requests. Today those downloads are not a product path and become a ticket scramble. Louisiana, Minnesota, and Mississippi; this is an official extract, not a public data product.",
       "rank": null
     },
     {
@@ -27047,7 +27047,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can add custom vehicle attributes with their own collection style and validation instead of living on defaults. Today new fields that are not defaults have nowhere to go. Minnesota, Louisiana, and Mississippi; this is attribute config, not a new vehicle type.",
       "rank": null
     },
     {
@@ -27079,7 +27079,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The vehicle cart shows cost breakdowns and parent-child products, and enforces state linking rules. Today staff cannot see why a line is there or remove the wrong child without breaking the sale. Louisiana, Minnesota, and Mississippi; this is cart behavior, not a new fee.",
       "rank": null
     },
     {
@@ -27098,7 +27098,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can read vehicle change history as a timeline: old value, new value, who, when. Today the log is hard to interpret and audits stall. Minnesota, Louisiana, and Mississippi; this is history display, not a new edit tool.",
       "rank": null
     },
     {
@@ -27115,7 +27115,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can add and remove vehicle owners, mark past owners, and filter owner history without fighting the screen. Today ownership mistakes are slow to fix and status changes are opaque. Minnesota; this is owner maintenance, not a new title product.",
       "rank": null
     },
     {
@@ -27132,7 +27132,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Vehicle POS customer settings can be configured apart from Licensing POS. Today the two share profile config and vehicle counters inherit license rules they do not want. PayIt-owned; this is POS config split, not a new customer type.",
       "rank": null
     },
     {
@@ -27149,7 +27149,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Vehicle status and comments show clearly, with public vs internal and web vs POS visibility. Today status is easy to miss and comments leak or hide. PayIt-owned; this is status display, not a new workflow.",
       "rank": null
     },
     {
@@ -27173,7 +27173,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff in Louisiana, Mississippi, and Minnesota can run additional vehicle reports they still cannot get from CORE. Today those questions become a spreadsheet or a ticket. This is reporting, not a new registration product.",
       "rank": null
     },
     {
@@ -27190,7 +27190,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Adding or removing a title in the cart can require its registration, while a registration can stand alone, per state rules. Today staff can check out an illegal combo. PayIt-owned; this is cart linking, not a new product catalog.",
       "rank": null
     },
     {
@@ -27207,7 +27207,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Voiding a registration can void the linked title so the file does not keep a title without a registration. Today voids leave illegal leftovers. PayIt-owned; this is void linking, not a new refund type.",
       "rank": null
     },
     {
@@ -27224,7 +27224,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Make and model are chosen from a searchable list by vehicle type, with a path for homemade or unknown. Today free text produces junk that titles and reports cannot use. PayIt-owned; this is data quality, not a new vehicle class.",
       "rank": null
     },
     {
@@ -27241,7 +27241,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admins can set up vehicle categories without wading through a packed config screen. Today category creation is slow and easy to get wrong. PayIt-owned; this is admin setup, not a new category type.",
       "rank": null
     },
     {
@@ -27263,7 +27263,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Approval and rejection emails, and the application task list, include the details customers actually need. Today a rejection arrives without a reason and the support queue fills. Mississippi; this is notice content, not a new approval engine.",
       "rank": null
     },
     {
@@ -27285,7 +27285,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can change vehicle type mid registration or title and keep shared fields such as year, make, and model. Today the type locks after the first pick, so a Minnesota clerk who guessed length wrong abandons the sale and re-enters everything. Minnesota; this is type correction in-flow, not a new vehicle class.",
       "rank": null
     },
     {
@@ -27302,7 +27302,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized staff can correct vehicle data that hits the title, the registration, or both, and issue the matching replacement documents. Today a wrong name or lien on the paper becomes a support ticket and a manual reprint. PayIt-owned; this is a correction path, not a new title product.",
       "rank": null
     },
     {
@@ -27324,7 +27324,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can choose Transfer or Transfer and Renew when a vehicle is eligible for both, with simpler fee setup behind those options. Today only Transfer and Renew appears, so a dealer-to-dealer handoff cannot keep the remaining term. Minnesota; this is option choice, not a new transfer type.",
       "rank": null
     },
     {
@@ -27341,7 +27341,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Vehicle-only agents can reprint vehicle documents and see vehicle purchase history. Today licensing rules hide both, so they bounce customers to a full-privilege agent. PayIt-owned; this is access for vehicle work, not a licensing permission.",
       "rank": null
     },
     {
@@ -27363,7 +27363,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Receipts show watercraft, second owner, lienholder, vehicle category, and the real tender, and multi-vehicle sales stay readable. Today a cash sale can print Credit Card and fees split across pages, so agents and customers cannot reconcile. Minnesota; this is receipt accuracy, not a new tender.",
       "rank": null
     },
     {
@@ -27380,7 +27380,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Deputies can put two eligible registration types on the same Minnesota vehicle and owner in one sale. Today they run a second transaction, which doubles line time and can split ownership. Minnesota; this is one cart for two regs, not a new vehicle class.",
       "rank": null
     },
     {
@@ -27397,7 +27397,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can override mailing address for this sale only after payment, without changing the customer record. Today titles and decals always follow the transaction owner, so special pickup or a temporary address fails. PayIt-owned; this is delivery for one sale, not an address change on file.",
       "rank": null
     },
     {
@@ -27414,7 +27414,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized staff can edit registration dates, title dates, and lien fields after submission. Today those fields lock, so a date or lien mistake becomes a support correction. Louisiana; this is authorized record correction, not open edit for every clerk.",
       "rank": null
     },
     {
@@ -27431,7 +27431,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota deputies print the registration card locally and send prior-year duplicate decals to fulfillment for the right color stock. Today the system does not flag a prior year, so offices print the wrong color or try to fulfill the card too. Minnesota; this is duplicate fulfillment rules, not a new duplicate product.",
       "rank": null
     },
     {
@@ -27453,7 +27453,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Dashboard always opens search, and a Customer Details header takes staff back to the loaded customer. Today Dashboard means search or customer depending on context, so people get lost between vehicles. Minnesota first; this is navigation consistency, not a new dashboard.",
       "rank": null
     },
     {
@@ -27472,7 +27472,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can duplicate a card, a decal, or both for the correct registration year, with print-versus-fulfill set per document. Today one duplicate product ties card and decal together, so a prior-year Minnesota, Louisiana, or Mississippi reprint cannot split local print from fulfillment. Those three states; this is year-aware duplicates, not a new registration.",
       "rank": null
     },
     {
@@ -27491,7 +27491,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Jurisdictions can require a configured reason when someone requests a duplicate registration or title, and turn that off per POS or interface. Today some states need the reason and CORE cannot collect it. Louisiana, Minnesota, and Mississippi; this is a duplicate reason, not a new duplicate sale.",
       "rank": null
     },
     {
@@ -27508,7 +27508,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is the parking lot for Vehicles bugs from Intake and OUTs until a PM moves the ones that must ship into a quarter. It is capacity tracking, not a feature. PayIt owns the list; clients should not brief it as a product.",
       "rank": null
     },
     {
@@ -27525,7 +27525,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can be prompted for a quantity when a vehicle product needs a count. Today quantity is missing or assumed as one, so agents guess or under-sell. PayIt-owned config; this is a quantity prompt, not a new product.",
       "rank": null
     },
     {
@@ -27549,7 +27549,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "POS and web users can start Update / Correct Title from the vehicle and check out with only the fields Control Center allows for that type. Today a title correction means a new title sale or work outside CORE. Minnesota, Louisiana, and Mississippi; this is a correction flow, not a second original title.",
       "rank": null
     },
     {
@@ -27571,7 +27571,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center cannot approve a newer application on a vessel while an older one is still Pending or More Info Needed, and staff can Close an abandoned application without a refund or deny. Today a later filing can be approved first and the record breaks. Mississippi; this is application order and closure, not a new application type.",
       "rank": null
     },
     {
@@ -27590,7 +27590,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Title and registration submitted together for the same vehicle become one application, with each still independently approvable. Today they split, so Minnesota reviewers miss that registration auto-approved while title is waiting. Minnesota, Louisiana, and Mississippi; this is grouping same-sale work, not combining separate visits.",
       "rank": null
     },
     {
@@ -27607,7 +27607,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A boat keeps one registration number through renewals, transfers, and owner changes, assigned to the vessel instead of the product. Today the number rides the product, so staff fight to keep it the same and still get it wrong. Mississippi asked first; this is number persistence, not a new numbering scheme for every state.",
       "rank": null
     },
     {
@@ -27625,7 +27625,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "On a linked-vehicle transfer, staff choose which linked assets to bring and which to leave. Today the transfer ignores links, so a boat moves and the motor does not. Louisiana and Mississippi; this is transfer choice, not a new link type.",
       "rank": null
     },
     {
@@ -27642,7 +27642,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can configure registration and title question order and branching without an engineering change. Today the flow is one locked sequence, so a state rule waits in the backlog. PayIt-owned foundation; this is configurable steps, not a new registration product.",
       "rank": null
     },
     {
@@ -27659,7 +27659,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "When transferring a vehicle with linked assets, staff are prompted to transfer those too. Today a boat transfer can leave the motor behind with no warning. PayIt-owned; this is the prompt, not a forced bundled transfer.",
       "rank": null
     },
     {
@@ -27676,7 +27676,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Entering a known registration number in the HIN field is stopped or looked up before the sale continues. Today CORE accepts it as a HIN when the format is ambiguous, and the vessel is misidentified. PayIt-owned; this is a HIN versus registration catch, not a change to HIN format rules.",
       "rank": null
     },
     {
@@ -27693,7 +27693,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is the collection point for business-customer defects across Vehicles. It is a cleanup bucket, not a business-account product. PayIt owns the list until items are scheduled; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -27710,7 +27710,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "All application comments on a vehicle\u2014approvals, denials, more-info, and tasks\u2014show on the application Comments tab and on the vehicle record. Today comments live in different places, so a clerk cannot see the full thread. PayIt-owned; this is one comment history, not a new commenting tool.",
       "rank": null
     },
     {
@@ -27727,7 +27727,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Vehicles API coverage can run through Devassure so regressions are caught before UA. Today vehicle API checks are manual and late. PayIt engineering; this is test automation, not a client-facing vehicle feature.",
       "rank": null
     },
     {
@@ -27746,7 +27746,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can undo a POS title or lien surrender within a Control Center-configured window, and only permitted roles can surrender. Today a one-click surrender is hard to reverse. Louisiana, Mississippi, and Minnesota; this is an undo and permission, not a new surrender product.",
       "rank": null
     },
     {
@@ -27763,7 +27763,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff cannot add a second sales-tax line for the same HIN or VIN in one transaction when that is not allowed. Today Collect Vehicle Sales Tax lets the same vehicle hit the cart twice. PayIt-owned defect; this is a tax-line guard, not a new tax product.",
       "rank": null
     },
     {
@@ -27780,7 +27780,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi can set a rolling expiration so boats registered across several years all expire in the same year, and staff can search an inventory attribute on the vehicle. Today agency boats do not share that expiration or inventory field. Mississippi; this is agency-boat rules, not a new boat class for every client.",
       "rank": null
     },
     {
@@ -27797,7 +27797,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is Minnesota Vehicles UA support capacity for 2026 Q1\u2014test, defect, and go-live help, not a feature. Minnesota; do not brief it as a product.",
       "rank": null
     },
     {
@@ -27814,7 +27814,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is Louisiana Vehicles wellness capacity after go-live\u2014stabilize what is already sold, not new scope. Louisiana; clients should not treat it as a feature.",
       "rank": null
     },
     {
@@ -27831,7 +27831,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can generate registration and title numbers from Control Center. Today those numbers only appear on a sale path, so back-office staff cannot issue a number without POS. PayIt-owned; this is number generation in Control Center, not a new title sale.",
       "rank": null
     },
     {
@@ -27859,7 +27859,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "When staff mark a vessel Sold, Control Center prompts them to drop owners, and a Sold vessel with no current owner can still start Transfer. Today Sold and owner removal are separate, and a no-owner Sold boat cannot transfer on the existing paths. Mississippi, Louisiana, and Minnesota; this is Sold plus transfer, not a new Transfer screen.",
       "rank": null
     },
     {
@@ -27886,7 +27886,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Louisiana boat status can move automatically on configured lifecycle events, including hiding Sold from the prior owner's web account. Today staff change status by hand, which breaks the commercial API and drives call volume. Louisiana first; this is automatic status, not the Sold owner-removal work.",
       "rank": null
     },
     {
@@ -27903,7 +27903,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi staff can sell license duplicates, registration duplicates, and boat registration from Control Center with a cart, without opening POS. Today those sales live only in POS. Mississippi; this is Control Center sales on the existing admin-sales backbone, not a replacement of POS journeys.",
       "rank": null
     },
     {
@@ -27920,7 +27920,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can add, view, and remove attachments on the vehicle in Control Center and see that files exist without a second search. Today attachments are missing from the vehicle, which is why Mississippi had split boat searches. Mississippi; this is vehicle attachments, not a second Vehicles search.",
       "rank": null
     },
     {
@@ -27942,7 +27942,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A boat registration can create and link motor records in the same visit from the motor facts already collected. Today staff finish the boat, then re-type a second motor registration to title or search the motor. Mississippi first, behind a flag; this is create-and-link at sale, not a change to later link and unlink.",
       "rank": null
     },
     {
@@ -27977,7 +27977,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can scan documents straight into an application from a connected scanner in POS and Control Center. Today they save a file locally then upload, which kills counter speed. Mississippi and Minnesota; this is scanner ingest, not a new document type.",
       "rank": null
     },
     {
@@ -27996,7 +27996,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The public can buy vehicle data through CORE instead of an off-system request. Today Louisiana, Minnesota, and Mississippi handle those purchases outside the product. Those three states; this is a public data sale, not a registration.",
       "rank": null
     },
     {
@@ -28015,7 +28015,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a delivery bucket of vehicle-details fixes: label Duplicate Registration versus Duplicate Title, show tab indicators when there is content, and allow adding a title on an expired registration. Louisiana, Minnesota, and Mississippi; brief those tickets, not the bucket name as one feature.",
       "rank": null
     },
     {
@@ -28032,7 +28032,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "After a POS sale, staff can return to print or send-to-fulfillment for that transaction. Today the fulfillment screen is gone once the sale completes, so a reprint or missed fulfill waits on support. PayIt-owned; this is post-sale fulfillment, not a new product.",
       "rank": null
     },
     {
@@ -28051,7 +28051,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Registration and title need can be decided from vehicle attributes such as length, propulsion, and use instead of a Yes/No/More Info type flag. Today More Info Needed asks questions CORE already knows, and clerks repeat them. Louisiana, Mississippi, and Minnesota; this is rule-based need, not a new title requirement.",
       "rank": null
     },
     {
@@ -28068,7 +28068,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Reviewers get one approval workspace with filtering, comments, tracking, notifications, and status moves, including comments from More Info carrying forward. Today approval work is scattered and status changes are clumsy. PayIt-owned; this is approval operations, not a new application type.",
       "rank": null
     },
     {
@@ -28112,7 +28112,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 13,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can configure discount codes in Control Center and customers redeem them at checkout. Today Arkansas, Missouri, and Mississippi cannot run a promotion in CORE without a workaround. Those three states; this is a promotional discount, not a price-list change.",
       "rank": null
     },
     {
@@ -28139,7 +28139,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can find a transaction by payer name, last four of the card, and date when a chargeback has no customer ID. Today search needs customer identifiers the processor does not send. Missouri and Minnesota; this is payer lookup, not a new refund type.",
       "rank": null
     },
     {
@@ -28156,7 +28156,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon refund staff can see ReferenceID in Control Center as the transaction number they already use in NIC. Today that ID lives only in the reporting database or on an internal receipt, so voids and refunds are matched by guess. Oregon; this is a visible cross-system key, not a new refund process.",
       "rank": null
     },
     {
@@ -28174,7 +28174,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can view and change every product status\u2014active, invalidate, void, and the rest\u2014from one tab on the customer. Today Active Privileges does some actions and voids live elsewhere, so they switch views and miss context. Missouri and Minnesota; this is one product-status place, not a new privilege.",
       "rank": null
     },
     {
@@ -28204,7 +28204,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can delay the refund after a void so staff can undo the void before money moves, on a batch schedule. Today a void refunds immediately, so a mis-click is a real refund. Missouri; this is delayed refund after void, not a new void reason.",
       "rank": null
     },
     {
@@ -28221,7 +28221,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center can search transaction fees by product code and copy fee schedules from one agent type to another without wiping custom fees. Today Mississippi re-keys fees per agent type. Mississippi; this is fee-admin speed, not a new fee.",
       "rank": null
     },
     {
@@ -28238,7 +28238,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Transaction fees can follow policies\u2014when they apply, waive, tax, or discount\u2014the way product policies already do. Today fees are static by agent type or product, so exceptions are duplicate schedules. PayIt-owned; this is fee rules, not a new tender.",
       "rank": null
     },
     {
@@ -28255,7 +28255,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Void, unvoid, and invalidate require a configured reason code and optional note. Today Minnesota cannot show auditors why the reversal happened. Minnesota; this is an audit trail on reversals, not a new void type.",
       "rank": null
     },
     {
@@ -28273,7 +28273,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Louisiana and Mississippi can run draws, auto-renewals, commercial licensing, and checkout on Tyler's multi-tenant processor, including wallet, card, voids, and card-expiry notices. Today those modules still assume Core's processor, so saved-card reminders and tenant-separated payments cannot ship. This is payment plumbing for those two states; it is not a hunter-facing product.",
       "rank": null
     },
     {
@@ -28291,7 +28291,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Checkout, renewals, and licensing can launch Tyler's PCI wallet in an iframe with one session token and a shared submit, cancel, and error contract. Today each module would wire its own wallet path, so the Tyler go-live would fork. Louisiana and Mississippi; this is the iframe handshake, not a second checkout.",
       "rank": null
     },
     {
@@ -28309,7 +28309,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Core can authenticate every Tyler call with a hashkey so only trusted services send or receive payment, wallet, POS, and auto-renew traffic. Today those APIs lack a shared authorization header, which leaves requests untraced and easier to spoof. Louisiana and Mississippi; this is service authentication, not a customer payment method.",
       "rank": null
     },
     {
@@ -28327,7 +28327,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can add and reuse Tyler wallet payment methods, including CVV, without retyping the card each sale. Today Core cannot host Tyler's wallet iframe or cache methods in a PCI-safe way, so returning buyers start over. Louisiana and Mississippi; this is wallet plumbing, not a new tender type.",
       "rank": null
     },
     {
@@ -28345,7 +28345,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Counter staff can swipe a card on Tyler POS hardware and get a real-time sale or a clear decline. Today in-person Tyler payments have no swipe path or track-data handling, so the desk falls back to workarounds. Louisiana and Mississippi front desks; this is card-present checkout, not a new POS application.",
       "rank": null
     },
     {
@@ -28363,7 +28363,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can refund a Tyler sale back to the original wallet card or to the original non-wallet card. Today reversals do not have both paths, so customer service cannot close a return cleanly. Louisiana and Mississippi; this is refund routing, not a new void reason.",
       "rank": null
     },
     {
@@ -28381,7 +28381,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Draw wins, commercial licenses, and eligible renewals can charge a saved Tyler method on schedule, with notice before an expiring card fails the charge. Today those programs still need a person to collect payment, so deadlines are missed and revenue drops. Louisiana and Mississippi; this is recurring collection, not a new product catalog.",
       "rank": null
     },
     {
@@ -28398,7 +28398,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Administrators cannot change the tender types Core needs to process payments. Today those system tenders can be edited, which can break checkout and refunds. PayIt-owned platform protection; this is not a new payment method.",
       "rank": null
     },
     {
@@ -28415,7 +28415,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Refunds can pay gift certificates back first, then cards, because how it was paid is tracked separately from what was bought. Today Core pre-allocates tenders onto line items at sale, so mixed gift-certificate and card refunds come out wrong. PayIt platform work; this is refund order, not a new gift-certificate product.",
       "rank": null
     },
     {
@@ -28452,7 +28452,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Finance can open ACH failures, filter them, pay a failed sweep by hand, and see who was notified. Today failed ACH is scattered, so staff reconstruct statements and notices by hand. Missouri, Minnesota, Ohio, and Mississippi; this is failure operations, not a new sweep product.",
       "rank": null
     },
     {
@@ -28469,7 +28469,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Checkout can open add-payment-method with cardholder name, default card, and one-time-use, then keep using Core's wallet. Today the modal is awkward and there is no API to launch it, so customers stall at pay. PayIt-owned checkout flow; this is not a new processor.",
       "rank": null
     },
     {
@@ -28486,7 +28486,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi counter sales get a small pack of POS payment updates that did not land elsewhere. Those leftover items have no other home, so the desk keeps the old behavior until they are scheduled. Mississippi; this is a POS delivery bucket, not a new POS product.",
       "rank": null
     },
     {
@@ -28503,7 +28503,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is the Financials bucket for triaged bugs that still need a sprint. It is defect capacity, not a feature. PayIt owns the list; clients should not brief it as a release.",
       "rank": null
     },
     {
@@ -28520,7 +28520,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Louisiana staff can record an NSF check, apply the fee, and block the customer for two years with an audit trail. Today they look up the sale by check number and name, void by hand, and hope the two-year ban sticks. Louisiana POS checks; this is NSF enforcement, not a new tender.",
       "rank": null
     },
     {
@@ -28537,7 +28537,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota agents can register an ATV for two classes in one sale and collect both commissions, for example $14 instead of $7. Today the max-commission cap forces two transactions or underpays the agent once dual registration is in one cart. Minnesota vehicles; this is fee config for dual registration, not a new vehicle type.",
       "rank": null
     },
     {
@@ -28560,7 +28560,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can add and edit a saved card without losing data, failing contrast, or having Minnesota become Michigan. Today the wallet pane is tiny, a click outside wipes the form, and add versus edit behave differently. Minnesota and Michigan; this is wallet usability, not a new payment processor.",
       "rank": null
     },
     {
@@ -28582,7 +28582,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can run the Agent Void Report for more than one day and see every void in that window. Today it only returns a single day, a leftover from VEMS, so multi-day void review is a spreadsheet. Minnesota; this is a report range, not a new void type.",
       "rank": null
     },
     {
@@ -28599,7 +28599,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Partial gift-certificate sales at POS and call center save tender splits that add up to the sale. Today those TrxTenderDistribution rows do not sum to the total, so finance cannot trust mixed gift and card sales. PayIt; this is tender math, not a new gift-certificate product.",
       "rank": null
     },
     {
@@ -28616,7 +28616,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff and customers can tell whether an auto-renew change came from the customer or the agency, and whether products were added, removed, or the billing profile changed. Today those notices do not carry who-did-it or what-changed, so support cannot explain the email. Missouri; this is notification content, not a new auto-renew program.",
       "rank": null
     },
     {
@@ -28660,7 +28660,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 9,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center users in Mississippi, Arkansas, and Minnesota can work a transaction without hunting across screens. Today the transaction pages are hard to use and missing functions staff already need. This is transaction-screen usability, not a new payment type.",
       "rank": null
     },
     {
@@ -28704,7 +28704,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 9,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized staff can drop a fee to no-charge or edit the price, with change history, undo before complete, and void after. Today Control Center checkout cannot adjust fees under two separate permissions, so exceptions go off-system. Minnesota, Missouri, and Mississippi; this is a permissioned fee exception, not open discounting.",
       "rank": null
     },
     {
@@ -28721,7 +28721,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Chargebacks show on the CORE Credit Card Return Remittance Report so staff can invalidate the products. Today they do not appear, so the agency keeps a license that was already charged back. PayIt-owned report gap that Mississippi hit; this is remittance visibility, not a new dispute workflow.",
       "rank": null
     },
     {
@@ -28738,7 +28738,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Fees calculate the same in checkout, receipts, and remittance because the rules live in one engine. Today fee logic is split across the app, UI, and stored procedures, so customers get one amount and a receipt for another. PayIt platform; this is fee consistency, not a new fee product.",
       "rank": null
     },
     {
@@ -28755,7 +28755,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ops can run and see an ACH sweep on demand, including what was included or excluded and why. Today the sweep is hard to test, NSF failures roll forward, and late voids leave settled funds unclear. PayIt capacity for ACH operations; this is not a new bank product.",
       "rank": null
     },
     {
@@ -28772,7 +28772,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is the uncounted task pack to take Mississippi live on the Tyler payment processor on January 26, 2026. It is go-live capacity, not a new processor feature. Mississippi; brief the Tyler epics, not this bucket name.",
       "rank": null
     },
     {
@@ -28789,7 +28789,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is Financials capacity for Q1 sprint 0 and sprint 1 UA and production support that cannot be counted as planned features. It is keep-the-lights-on, not a client brief. PayIt owns the bucket.",
       "rank": null
     },
     {
@@ -28806,7 +28806,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can allow full-transaction voids, line-item voids, or both, and ProSight still gets the right tender to refund. Today they must pick one void style, which does not match real customer-service cases. Missouri; this is void configuration, not a new refund processor.",
       "rank": null
     },
     {
@@ -28828,7 +28828,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "When a Tyler payment times out or declines, Core, Tyler, and CSM still know money moved so Mississippi can void or refund before the hunter notices an orphan. Today Core can take the card, skip the license, and leave a charge in TPE with no matching sale. Mississippi Tyler go-live; this is orphan-transaction handling, not a new checkout.",
       "rank": null
     },
     {
@@ -28845,7 +28845,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set EFT sweeps as repeating calendar rules, with holidays shifting the date, instead of typing every sales, journal, statement, and sweep date. Today each entry is manual and easy to get wrong. PayIt finance operations; this is schedule automation, not a new sweep type.",
       "rank": null
     },
     {
@@ -28876,7 +28876,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi and Louisiana can defer or partially pay vehicle products, track the balance due, and only refund what was paid. Today those carts must be paid in full or handled off-system, so accounts receivable is a spreadsheet. This is balance-due checkout, not a new vehicle product.",
       "rank": null
     },
     {
@@ -28906,7 +28906,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can offer PayPal, Venmo, Apple Pay, Google Pay, or e-check on web and mobile alongside cards. Today those buyers have only card, which loses mobile-first and underbanked customers. Minnesota; this is additional payment methods, not a new storefront.",
       "rank": null
     },
     {
@@ -28923,7 +28923,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "When PayIt loses a Minnesota Outdoors chargeback, Core voids the sale and invalidates the license; when PayIt wins, agency payables come back without a spreadsheet. Today lost disputes leave licenses live and won reversals stop at Fin Ops reports. Minnesota; this is the chargeback loop, not a new dispute product.",
       "rank": null
     },
     {
@@ -28940,7 +28940,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "FNCL records which of its flags are lasting client settings and which are temporary, with owner and review dates, without changing live behavior. Today those flags have no such record, so configuration and leftover delivery flags look the same. PayIt operations; this is flag inventory, not a behavior change.",
       "rank": null
     },
     {
@@ -28964,7 +28964,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio, Minnesota, and Michigan can price a product by residency, age, disability, student, or military status and export the fee schedule to Excel. Today those discounts need extra products or offline tables, so eligibility pricing is slow to change. This is fee-schedule eligibility, not a new catalog.",
       "rank": null
     },
     {
@@ -28991,7 +28991,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio and Minnesota staff can see original fee amounts by product and agent type on the fund-code usage report. Today there is no consolidated original-fee view, so pricing audits are a hunt. This is an audit report, not a new fee.",
       "rank": null
     },
     {
@@ -29008,7 +29008,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "PayIt can detect failed or duplicate card payments hourly, alert internally, and auto-refund confirmed duplicates after a delay. Today those mismatches wait for manual reconciliation, and money can sit duplicated. Internal PayIt control; clients do not see this checker.",
       "rank": null
     },
     {
@@ -29032,7 +29032,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff in Mississippi, Arkansas, and Minnesota can see a full refund and void history \u2014 who, when, reason, status, and method \u2014 not just a reason code. Today CORE does not keep that trail, so compliance and customer-service follow-up are incomplete. This is refund audit, not reason-code setup.",
       "rank": null
     },
     {
@@ -29054,7 +29054,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi customers can enroll in auto-renew at state offices and parks, not at retail partners, and manage it after the sale without storing cards unsafely at POS. Today auto-renew is missing from those counters, so renewal rates stay on web-only. Mississippi; this is POS enrollment by agent type, not auto-renew for every retailer.",
       "rank": null
     },
     {
@@ -29071,7 +29071,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Tech Ops can validate EFT periods, see job errors, pause or resume a failed sweep, and download NACHA files with an audit trail. Today EFT sales, journals, ACH, and returns fail with limited logging, so recovery is tribal knowledge. PayIt operations; this is job resilience, not a new EFT product.",
       "rank": null
     },
     {
@@ -29088,7 +29088,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can accept, deposit, and report a partial payment and keep the remaining balance due, with product-level rules for minimums and later installments. Today a short mailed payment or a campground deposit cannot be accounted without breaking fulfillment. PayIt; this is partial-payment accounting, not a new reservation type.",
       "rank": null
     },
     {
@@ -29110,7 +29110,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can set commissions and product fees in a few places instead of thousands of fee lines. Today a moderate catalog becomes a multi-week update when rates change. Missouri; this is fee-maintenance capacity, not a new price list.",
       "rank": null
     },
     {
@@ -29154,7 +29154,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "PayIt can configure client billing fees off the drawer, ACH them, and generate a statement of what the agency owes. Today PayIt fees ride POS agent sweeps and need manual invoices. Mississippi, Louisiana, and Missouri; this is PayIt billing, not a customer-facing fee at checkout.",
       "rank": null
     },
     {
@@ -29184,7 +29184,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi gift-certificate search shows Guest for guest buyers, and a voided certificate can refund remaining balance to the right person. Today guest purchases look unlabeled and voided certificates do not have a refund path the state can defend. Mississippi; this is search and void handling, not a new gift-certificate product.",
       "rank": null
     },
     {
@@ -29201,7 +29201,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agents can register and assign POS card readers in Control Center without a ticket to PayIt. Today there is no self-service equipment list, so hardware rollout waits on support. PayIt-owned POS hardware admin; this is device registration, not a new terminal product.",
       "rank": null
     },
     {
@@ -29245,7 +29245,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri, Minnesota, and Arkansas staff can see one transaction and its void options on a single clear screen. Today transaction pages scatter the facts and void paths, so exceptions take extra clicks. This is transaction-screen cleanup, not a new void engine.",
       "rank": null
     },
     {
@@ -29262,7 +29262,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can put youth, senior, disabled, military, and student prices on one product instead of cloning SKUs. Today each tier is a separate product, which sprawls the catalog and confuses reporting. PayIt; this is price tiers on a product, not a new license type.",
       "rank": null
     },
     {
@@ -29279,7 +29279,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set a total fee and percentage splits to funds, and Core calculates the dollars. Today every fund line is a fixed amount, which is slow when the split is a percent of a fixed total. PayIt; this is fee-schedule math, not a new fund.",
       "rank": null
     },
     {
@@ -29296,7 +29296,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Payment and refund calls can send Level 2/3 line items so processors and finance can reconcile at the line. Today those APIs are header-level only, so voids and partials lose the breakdown. PayIt; this is payment-payload detail, not a new checkout.",
       "rank": null
     },
     {
@@ -29329,7 +29329,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi, Missouri, Minnesota, and Louisiana can run POS sales, EFT fund distribution, credit-card remittance, and PayIt invoice reports, including accrual when the product is not yet delivered. Today those reconciling reports are incomplete, so finance works around CORE. This is a reporting delivery pack, not a new accounting system.",
       "rank": null
     },
     {
@@ -29346,7 +29346,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi hunters cannot add an expired draw award to the cart from Chance/Points; they see that the hunt date has passed. Today they get a technical error weeks later, then call support. Mississippi draws; this is expired-award messaging, not a new draw.",
       "rank": null
     },
     {
@@ -29383,7 +29383,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can configure customer-profile cards in Control Center so account creation, login, and product purchase collect the attributes the agency actually needs. Today those fields are hard to assemble and easy to miss when a product requires extra customer data. Mississippi, Minnesota, Missouri, and Ohio; this is configuration, not a new customer type.",
       "rank": null
     },
     {
@@ -29406,7 +29406,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized staff can create undercover customer profiles that look normal at POS and on the web, with activity that stays out of financial reports. Today law enforcement and trainers either use real records or leave a mark that blows cover. Missouri and Minnesota; this is not a public customer feature.",
       "rank": null
     },
     {
@@ -29429,7 +29429,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set sales-date windows, quantity limits, and flagged product options in a clearer product-profile flow, and the catalog matches those rules. Today Valid Sales Date Range hides behind Prompt for Start Date, quantity only steps by 10, and the summary is easy to misread. Mississippi and Missouri; this is catalog clarity, not a new product type.",
       "rank": null
     },
     {
@@ -29446,7 +29446,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri POS clerks can replace a license in one action instead of checking a box and then clicking Replace. Today that extra click slows the counter in a busy store. Missouri; this is counter speed, not a new replacement product.",
       "rank": null
     },
     {
@@ -29490,7 +29490,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and staff can sign required licensing documents in CORE instead of printing, signing, and scanning. Today those signatures live on paper or outside the sale, so the file and the transaction do not match. Minnesota, Mississippi, and Ohio; this is capture at the sale, not a new permit type.",
       "rank": null
     },
     {
@@ -29526,7 +29526,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers can add more than one cross-sell product from the same modal without restarting the sale. Today the modal allows only one add, so related products get skipped. Minnesota, Ohio, and Missouri; this is cart efficiency, not a new catalog.",
       "rank": null
     },
     {
@@ -29543,7 +29543,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is deferred Q2 2025 licensing regression, not new scope. Test debt sits here so it is not forgotten. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -29560,7 +29560,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a holding bucket for Licensing bugs that still need a sprint. It is capacity, not a product. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -29577,7 +29577,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can read a policy tile and know what it does\u2014active by default, click-through to the real config, no fake product counts or cluttered age ranges. Today unclear or inaccurate policy copy makes configuration mistakes. PayIt; this is policy wording, not a new policy engine.",
       "rank": null
     },
     {
@@ -29594,7 +29594,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can upload required documents from the mobile app instead of abandoning the flow until they get to a browser. Today document upload is a web-only step, so phone users stall or call support. PayIt-owned mobile parity; this is not a new document type.",
       "rank": null
     },
     {
@@ -29616,7 +29616,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can run a depredation-voucher report instead of assembling it by hand. Today there is no CORE report for those vouchers, so DNR cannot see what was issued without a ticket. Minnesota; this is reporting, not a new voucher product.",
       "rank": null
     },
     {
@@ -29633,7 +29633,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can see active and upcoming draws on the Draw Information tab, not only leftovers. Today hunters looking for the next draw see leftover-only information and assume nothing is open. PayIt; this is draw visibility, not a new draw type.",
       "rank": null
     },
     {
@@ -29650,7 +29650,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas agents can see which licenses and permits a customer already holds before they try to sell. Today the only way to find out is to attempt the sale. Arkansas; this is agent lookup, not a new privilege.",
       "rank": null
     },
     {
@@ -29672,7 +29672,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota DNR can assign, track, and enforce annual data-privacy training in CORE, including freeze of accounts that miss the deadline. Today that training is tracked off-system, so due dates slip and nobody can prove who completed it. Minnesota; this is compliance tracking, not a new customer product.",
       "rank": null
     },
     {
@@ -29695,7 +29695,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Licensing owns Twilio IVR survey setup\u2014the twice-yearly harvest questions\u2014instead of depending on another team, including Ohio\u2019s Spring Turkey survey. Today IVR configuration sits with people leaving that work, so Ohio and Arkansas seasons wait on a handoff. Ohio and Arkansas; this is ownership transfer, not a new IVR product.",
       "rank": null
     },
     {
@@ -29726,7 +29726,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers buying a physical license or merchandise can pick a carrier and method, see price and days, and get cheapest domestic or International when the address is abroad. Today fulfillment after the sale has no real shipping choice, so staff mail it off-system. Mississippi and Minnesota; this is delivery at checkout, not a new product.",
       "rank": null
     },
     {
@@ -29743,7 +29743,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio staff can record citations and flags on the same Enforcement tab as revocations, with the right fields per type. Today the record is revocation-only, so citations live in notes or another system. Ohio; this is enforcement types, not a change to existing revocation workflows.",
       "rank": null
     },
     {
@@ -29760,7 +29760,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas POS inventory stays accurate through cart edits, voids, season copy, and print templates after the third-party print move. Today oversell, undo-void, and year-copy conflicts put serialized stock at risk. Arkansas; this is inventory integrity, not a new inventory product.",
       "rank": null
     },
     {
@@ -29802,7 +29802,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff with permission can copy a land profile between accounts, and linked customers or guardians can open the land they should see. Today landowner data is retyped, and linked users cannot reach the profile. Missouri; this is land access, not a new land program.",
       "rank": null
     },
     {
@@ -29820,7 +29820,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can copy surveys year to year, block duplicate tags, cap responses, and put links in informational questions so harvest and HIP setup is less error-prone. Today annual survey setup is rework, and misconfigured tags break reporting. Missouri and Arkansas; this is survey setup, not a new survey product.",
       "rank": null
     },
     {
@@ -29839,7 +29839,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admins can award a draw after the fact, change unsuccessful or declined to successful, and choose whether that award counts against quota. Today late or mistaken outcomes cannot be fixed in CORE without breaking inventory. Mississippi, Minnesota, and Missouri; this is admin correction, not a new draw.",
       "rank": null
     },
     {
@@ -29856,7 +29856,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can tell completed commercial-application payments from failed ones, and harvest-date answers stay inside the license\u2019s valid dates. This is leftover Q2 2024 licensing scope, not a new module. PayIt owns the list; clients should not brief the bucket name as a feature.",
       "rank": null
     },
     {
@@ -29878,7 +29878,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio applicants can save a commercial or specialty application and finish it later without losing what they typed. Today a long application with documents is all-or-nothing, so people abandon it or call staff to recover. Ohio; this is save-and-resume, not a new permit type.",
       "rank": null
     },
     {
@@ -29895,7 +29895,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE assigns a short alphanumeric Group ID the same way it assigns survey codes, so group lotteries and partner applications do not depend on someone typing a unique ID. Today manual IDs duplicate or run long. PayIt; this is identifier generation, not a new group type.",
       "rank": null
     },
     {
@@ -29912,7 +29912,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas can configure one weekly product\u2014WRICE, CIP Fishing\u2014instead of cloning dozens of near-identical SKUs. Today each week is its own product, which breaks reporting and fulfillment. Arkansas; this is recurring product setup, not a new license.",
       "rank": null
     },
     {
@@ -29947,7 +29947,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi and Minnesota customers get a configurable confirmation of harvest or no-harvest reports, can edit their own submissions, and staff can flag delinquent reporters. Today confirmation numbers are not agency-shaped, customers cannot fix a report, and noncompliance is tracked off-system. Mississippi and Minnesota; this is harvest compliance, not a new harvest survey.",
       "rank": null
     },
     {
@@ -29964,7 +29964,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "State and call-center agents can enroll a customer in auto-renewal when hardware and PCI rules allow\u2014retail agents cannot\u2014and Purchase History shows the privilege, print, and vendor link. Today enrollment and privilege history do not match who is allowed to take a card. PayIt; this is agent rules and history, not a new payment method.",
       "rank": null
     },
     {
@@ -29986,7 +29986,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota sturgeon harvest reports are only open April 24\u2013May 14 and July 1\u2013October 7, every year, without staff resetting dates. Today the window is a manual schedule change, so hunters can report outside the legal season. Minnesota; this is seasonal lock, not a new endorsement.",
       "rank": null
     },
     {
@@ -30005,7 +30005,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can set up draws with unsuccessful-rollover defaulting to No, draw codes on search, matching code lengths, and quota files that share a name when sub-locations differ. Today those gaps cause unintended rollover and Ohio location files that will not load. Ohio, Missouri, and Arkansas; this is draw setup, not a new lottery.",
       "rank": null
     },
     {
@@ -30022,7 +30022,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can reverse a post-draw transfer, keep points right, see awards on the application, and enforce cow-tag (10-year) and bull-tag (permanent) ineligibility. Today a transfer after finalization leaves points and fairness wrong. PayIt; this is award rules, not a new draw.",
       "rank": null
     },
     {
@@ -30039,7 +30039,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can enter hunt details and hunt choices in the same Add Hunt step. Today they create the hunt, then go elsewhere to add choices, which is how mismatches get into the draw. Missouri; this is hunt setup, not a new hunt type.",
       "rank": null
     },
     {
@@ -30084,7 +30084,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 47,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can configure commercial and specialty permits\u2014rehab, bait, aquaculture, scientific collection, and the rest\u2014with documents, inspections, and rules in CORE. Today those applications are paper or one-off, so staff cannot see status. Missouri, Mississippi, Minnesota, and Ohio; talk to Missouri and Ohio before treating this as committed, and it is not a new license year.",
       "rank": null
     },
     {
@@ -30101,7 +30101,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota HIP certification issues only after the customer answers Yes to migratory-bird hunting and finishes the rest of the survey; a No does not count as complete. Today removing or replacing Small Game, or answering No on the first question, can still mark HIP complete. Minnesota; this is HIP completion logic, not a new HIP product.",
       "rank": null
     },
     {
@@ -30118,7 +30118,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas customers can auto-renew Hunters Feeding the Hungry because the donation is tied to a license year. Today it has no year, so it cannot enroll and people skip the gift. Arkansas; this is recurring donation, not a new donation SKU.",
       "rank": null
     },
     {
@@ -30135,7 +30135,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A 1-day or short-term license stays visible in the Wallet while it is still for sale, and pulling a second instance from the cart does not cancel the first auto-renew. Today the expired-but-still-sellable product vanishes, and a cart remove kills the original enrollment. PayIt; this is trip-license auto-renew, not a new trip license.",
       "rank": null
     },
     {
@@ -30152,7 +30152,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can run a lifetime-product issuance job with eligibility, pause, cancel, and finalize so a large eligible set gets the product without one-off sales. Today lifetime fulfillment is manual and hard to reverse before it goes live. PayIt; this is a batch job, not a new lifetime license.",
       "rank": null
     },
     {
@@ -30186,7 +30186,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio hunters can register for OHLAP daily access permits on web and mobile, first-come per property, with GIS and landowner visibility into who is on the land that day. Today that program lives in a standalone system. Ohio; POS is out, and this is not a hunting license.",
       "rank": null
     },
     {
@@ -30212,7 +30212,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio landowners\u2014people, organizations, or trusts\u2014can see who is registered on each enrolled property by date, and hunters can search and reserve open slots on web and mobile. Today landowners have no CORE view of hunter activity on their land. Ohio; POS is out, and this is not a GAP purchase.",
       "rank": null
     },
     {
@@ -30234,7 +30234,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio DOW staff can import OHLAP property records from ESRI and Survey123 into Control Center so names, daily caps, species, and GIS live in CORE. Today that data stays in the state repository and hunters cannot rely on it in OWLS. Ohio; Control Center only, not POS or public entry.",
       "rank": null
     },
     {
@@ -30277,7 +30277,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can redraw a declined or unused lottery award from the remaining pool, per product, with notifications and an audit log. Today a declined permit sits unused. Ohio; this is award reallocation, not a new lottery.",
       "rank": null
     },
     {
@@ -30295,7 +30295,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can attach checkout surveys or URLs to a land profile for everyone leaving, not only the activity they checked in with. Today checkout is tied to the check-in activity, so a generic post-visit survey cannot run. Arkansas and Mississippi; this is checkout configuration, not a new land program.",
       "rank": null
     },
     {
@@ -30317,7 +30317,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can schedule hunter-experience surveys and reminders off the hunt window and surplus or award dates so hunters get the prompt when the hunt actually happens. Today those surveys are easy to miss because the schedule is not tied to that hunter\u2019s hunt. Ohio; this is survey timing, not a new survey type.",
       "rank": null
     },
     {
@@ -30334,7 +30334,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a bug pack for Ohio enforcement flags, not a new enforcement product. Flags that do not save or display correctly leave officers and clerks looking at the wrong customer status. Ohio; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -30351,7 +30351,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can re-check, via Idemia, customers who bought a still-active residency-required product in the 2025 window and get a spreadsheet of people who were never residents. Today those sales sit unreviewed. PayIt; this is an investigation job, not a new residency rule.",
       "rank": null
     },
     {
@@ -30368,7 +30368,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi survey events can show a later-page question from the prior page\u2019s answer, such as WMA by county after County. Today hiding that question on load never unhides it after the customer leaves the previous page. Mississippi; this is cross-page events, not a new survey.",
       "rank": null
     },
     {
@@ -30390,7 +30390,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can pick For page and question and Target page and question so a later page uses the earlier answer; same-page events stay as they are. Today a cross-page event does not fire when the customer opens the next page, so harvest and guest surveys skip required questions. Ohio; this is page-aware events, not a new survey designer.",
       "rank": null
     },
     {
@@ -30407,7 +30407,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mobile license purchases process as one sequential transaction so a customer is not left with tags, no license, and no charge. Today overlapping purchases can issue deer tags without the license or the payment. PayIt; this is a transaction-order fix, not a new product.",
       "rank": null
     },
     {
@@ -30426,7 +30426,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a defect pack for Control Center admin sales in Minnesota, Missouri, and Ohio, not a new sales channel. Today staff-started sales fail or complete wrong, and the clerk has to retry or write a ticket. Minnesota, Missouri, and Ohio; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -30449,7 +30449,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff who configure an agency can create, rename, turn off, and delete selling agent types without a development ticket; Internet Sales, Call Center, and Auto-Renew keep their jobs even if renamed. Today unused types cannot be removed and the list is not agency-owned. Missouri and Minnesota; POS profile and multi-vendor stay on SYST-1041.",
       "rank": null
     },
     {
@@ -30466,7 +30466,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a fulfillment intake bucket for reports, alerts, and visibility that CORE cannot complete today. Items land here until they become real tickets. PayIt owns the list; this is not a feature.",
       "rank": null
     },
     {
@@ -30501,7 +30501,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can collect prompts and preset amounts the same way whether a product is sold alone or dropped in by a package or auto-include. Today gift certificates, donations, subscriptions, and HIP surveys skip or fire at the wrong time when they come in as extras, so carts miss required surveys and certificates go out incomplete. PayIt platform work; this is not a new product type.",
       "rank": null
     },
     {
@@ -30518,7 +30518,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can see eligible and ineligible products with a clear reason, and agencies can feature seasonal items and let shoppers filter by preference. Today the catalog hides ineligible products and cannot run promotions without extra configuration, so clerks and shoppers guess what they can buy. PayIt platform work across INT, POS, and Control Center; this is not a new SKU.",
       "rank": null
     },
     {
@@ -30540,7 +30540,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Shoppers can keep an in-cart product without seeing it labeled unavailable, and they get the real reason they cannot add it again. Today Missouri carts show unavailable for items already in the cart or fire policy errors before checkout, so people abandon valid purchases. Missouri; this is cart messaging, not a new sales rule.",
       "rank": null
     },
     {
@@ -30557,7 +30557,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Authorized staff can see arrest history, citations, and watch-list flags on the customer profile and get notified when a flagged person transacts. Today Ohio enforcement data lives outside CORE, so officers and clerks cannot check a customer before they issue. Ohio; speak with them before building\u2014this is not a copy of every legacy LE screen.",
       "rank": null
     },
     {
@@ -30579,7 +30579,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio admins can hide donations, gift certificates, and failed draw applications from the mobile Active Licenses and Draw tiles. Today those items clutter the phone after purchase, so hunters cannot find the licenses they actually need to show. Ohio; this is display policy, not a new mobile product.",
       "rank": null
     },
     {
@@ -30601,7 +30601,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can rank featured catalog products by residency when two items share a display slot, so resident licenses sit above non-resident ones. Today the catalog breaks ties by price, which puts the expensive non-resident product on top for unauthenticated shoppers. Minnesota INT and POS; this is featured-slot order, not a new catalog.",
       "rank": null
     },
     {
@@ -30623,7 +30623,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Conservation officers can pull a customer they just checked and have that record available to any authorized officer in Control Center and the LE app for 48 hours. Today there is no short-lived field list, so follow-up means hunting the same customer again or keeping notes off-system. Minnesota; this is temporary case continuity, not a lasting watch list.",
       "rank": null
     },
     {
@@ -30645,7 +30645,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can buy a lifetime hunting or fishing license for themselves or as a gift, with fees by the licensee's age, and pull the required annual license at no cost except the online convenience fee. Today Minnesota lifetime sales and the yearly no-cost annual are not a complete CORE path, so staff work around age, gifting, and validity by hand. Minnesota; this is the lifetime product, not a new sport.",
       "rank": null
     },
     {
@@ -30662,7 +30662,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "RESRV can mark each of its feature flags as a lasting client setting or a temporary delivery flag, with expiration and cleanup only on the temporary ones. Today flags have no record of that kind, so lasting waitlist or volunteer settings look like leftover release flags. PayIt RESRV hygiene; this does not turn flags on or off.",
       "rank": null
     },
     {
@@ -30679,7 +30679,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center staff can search and open every requirement on a customer\u2014reservable, event, and volunteer\u2014from one tab instead of hunting each VSD or registration. Today Ohio requirements live on the record that created them, so a clerk cannot see what is still outstanding for that person. Ohio; this is a customer tab, not a new requirement type.",
       "rank": null
     },
     {
@@ -30696,7 +30696,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can create a range reservation in Control Center from the location schedule or the customer search, pick a lane and time, and trigger the same notifications as a public booking. Today Ohio cannot book a walk-in or phone customer onto a complex from CC without a workaround. Ohio; this is staff-created reservations, not a public booking change.",
       "rank": null
     },
     {
@@ -30713,7 +30713,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Range managers can run Attendance and Shooting reports\u2014check-in and check-out, rounds fired, lead reclaim\u2014in PDF or Excel from stand-alone Reservations Admin. Today that module has no reports, so Ohio range use and safety metrics live in spreadsheets. Ohio stand-alone admin; this is reporting, not a CORE finance extract.",
       "rank": null
     },
     {
@@ -30730,7 +30730,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can turn on a CMS-managed promotional landing page with Find a Range, Passes, and My Reservations, off by default until they want it. Today states without a landing page drop users onto a bare search with no intro to the range program. Ohio; this is the public home, not a new reservation type.",
       "rank": null
     },
     {
@@ -30747,7 +30747,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can redeem passes at unattended kiosks, run timed-entry slots including ADA, and retrieve marina rental agreements on demand. Today none of those exist, so remote gates and high-traffic parks run on paper or verbal checks. PayIt platform; this is three operations capabilities, not a park-specific build.",
       "rank": null
     },
     {
@@ -30764,7 +30764,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers who cannot book online can get a reservation through a vendor call center or a staff member after identity is confirmed, with the same notices and audit as web. Today those channels are not in CORE, so phone and desk bookings sit outside the system of record. PayIt platform; this is alternate booking channels, not a new site type.",
       "rank": null
     },
     {
@@ -30781,7 +30781,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and staff can upload contracts, waivers, and insurance, capture e-signatures, and let the customer view a signed marina agreement from their account. Today those documents live in email or cabinets, so staff cannot prove what was signed when an incident or audit hits. PayIt platform; this is document retention, not a new reservation product.",
       "rank": null
     },
     {
@@ -30798,7 +30798,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can book only when their license, youth rules, and suspension status allow it, with a harvest survey at checkout and no transfers. Today hunting reservation eligibility is not enforced in CORE, so ineligible people can hold a slot and harvest reporting is optional. PayIt platform; this is hunting compliance, not a general camping change.",
       "rank": null
     },
     {
@@ -30815,7 +30815,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can bundle equipment rentals into a reservation, skip tax for verified exempt organizations, and take payment at the park, call center, or online\u2014with the reservation invalid until paid. Today rentals, tax-exempt orgs, and unpaid holds are manual, so finance and the gate disagree. PayIt platform; this is reservation commerce, not a new tender type.",
       "rank": null
     },
     {
@@ -30832,7 +30832,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can see shuttle details and pick a shuttle window when the site is not drive-up, so capacity is booked with the reservation. Today shuttle flow is off-system, so staging lots overflow and visitors miss the last run. PayIt platform; this is access to remote sites, not a new vehicle product.",
       "rank": null
     },
     {
@@ -30849,7 +30849,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and agents can resolve common reservation problems from a searchable FAQ and guided tools, and admins can change timed-entry slot counts in real time. Today every glitch hits the 24/7 line and slot inventory cannot move with weather or staffing. PayIt platform; this is self-service plus inventory control, not a new park.",
       "rank": null
     },
     {
@@ -30866,7 +30866,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Hunters can check in and out from their account\u2014including offline, then sync\u2014and staff and law enforcement can see who is on the property in real time. Today hunting sites have no CORE check-in, so occupancy and safety checks are paper or radio. PayIt platform; this is hunting site presence, not camping check-in.",
       "rank": null
     },
     {
@@ -30883,7 +30883,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Camping bookings require a customer account, admin-defined fields, and a primary occupant, and cancellations apply policy penalties automatically with a staff override. Today required fields and penalty math are manual, so policy is uneven and refunds wait on a ticket. PayIt platform; this is camping policy, not a fee-schedule change.",
       "rank": null
     },
     {
@@ -30900,7 +30900,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can move a reservation to another site at the same park or a different location, with availability, refunds or extra charges, and a full audit. Today transfers are cancel-and-rebook, which drops the customer and loses history. PayIt platform; this is staff transfer, not customer self-move.",
       "rank": null
     },
     {
@@ -30917,7 +30917,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admins can set fees by site, season, and date, add non-taxable pet fees, and apply the weekday senior camping discount when the qualifying occupant is on site. Today rates and discounts are hardcoded or spreadsheet, so holiday and senior rules miss at checkout. PayIt platform; hunting stays free of these fee schedules.",
       "rank": null
     },
     {
@@ -30934,7 +30934,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The system can block a hunting reservation that does not match season, species, and manner of take, and allow only the registered vessel owner to book a marina site with no transfers. Today those rules are staff memory, so ineligible hunters and non-owners still get a confirmation. PayIt platform; this is eligibility enforcement, not a new hunt or marina product.",
       "rank": null
     },
     {
@@ -30951,7 +30951,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers must accept terms before a booking is complete, and ADA-only sites show only to people with a valid placard they agree to present on site. Today terms can be skipped and ADA sites book like any other, which creates liability and access complaints. PayIt platform; this is compliance at booking, not a new site type.",
       "rank": null
     },
     {
@@ -30968,7 +30968,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The same reservation rules and prices apply whether staff, a park desk, a regional office, the call center, the web, or a kiosk creates the booking, and the channel is on the record. Today some channels cannot book in CORE, so remote and after-hours sales fall out of inventory. PayIt platform; this is channel coverage, not a new park.",
       "rank": null
     },
     {
@@ -30985,7 +30985,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Timed-entry booking skips the entry fee when the customer has an active park pass and collects editable vehicle details for the gate. Today the pass is checked at arrival and vehicle data is missing, so staff charge twice or cannot enforce. PayIt platform; this is timed-entry checkout, not a new pass product.",
       "rank": null
     },
     {
@@ -31002,7 +31002,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can sell a daily pass in one click, start a reservation or checkout from the map, and run POS and booking updates from a phone in the field. Today high-volume desks and roving staff leave the map and the desk system to finish a sale. PayIt platform; this is staff speed, not a customer-facing change.",
       "rank": null
     },
     {
@@ -31019,7 +31019,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers can find sites on a GIS map, search with or without dates, get nearby alternatives when the first choice is gone, and jump to last-minute openings. Today search is a list with no recommendations, so a sold-out loop ends the session. PayIt platform; this is finding a site, not a new inventory type.",
       "rank": null
     },
     {
@@ -31036,7 +31036,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can subscribe to email or text when a park, loop, or site matching their filters opens, and they can change or cancel the alert. Today they refresh the calendar by hand, so cancelled inventory sits until someone happens to look. PayIt platform; this is wait-for-inventory, not a guaranteed booking.",
       "rank": null
     },
     {
@@ -31053,7 +31053,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is leftover Reservations regression work that did not finish in Q2, not new scope. It is here so committed items do not vanish between quarters. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -31070,7 +31070,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio hunters can log in, book a range time, attach a pass, and get a confirmation on the web. Today the public booking path is incomplete, so range inventory is not sold the way Ohio sold the program. Ohio; this is the customer booking flow, not stand-alone admin.",
       "rank": null
     },
     {
@@ -31087,7 +31087,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Stand-alone Reservations Admin can generate and schedule Attendance and Shooting reports with role-based access at login. Today reports and permissions are missing in stand-alone, so range managers cannot plan staffing or restrict who sees usage. PayIt stand-alone; this is admin access and reports, not CORE Control Center.",
       "rank": null
     },
     {
@@ -31104,7 +31104,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Stand-alone admins can send location-specific reservation broadcasts for closures and schedule changes, including past and in-progress sessions. Today there is no broadcast in stand-alone, so shooters arrive to a closed range. PayIt stand-alone; this is operational notices, not CORE marketing email.",
       "rank": null
     },
     {
@@ -31121,7 +31121,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can see and manage past, current, and future range reservations from a My Reservations tab, including cancel. Today Ohio has no customer reservation list on the web, so people call the range to ask what they booked. Ohio; this is the customer history page, not staff admin.",
       "rank": null
     },
     {
@@ -31138,7 +31138,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can buy a day or annual pass in stand-alone Reservations without making a reservation, print a valid pass, and see expired ones. Today passes only exist as a side effect of a booking, so walk-up access still needs a staff workaround. PayIt stand-alone; this is pass sales, not a new reservation type.",
       "rank": null
     },
     {
@@ -31155,7 +31155,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Stand-alone Reservations can run its own cart and checkout for passes and other paid items without depending on a CORE instance. Today checkout is CORE-only, so a stand-alone tenant cannot take money. PayIt stand-alone; this is independent commerce, not a CORE payment change.",
       "rank": null
     },
     {
@@ -31172,7 +31172,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff who work at more than one facility can switch locations in session and check patrons in and out for the location they are on. Today they log out and back in to change sites, which stalls the desk. PayIt stand-alone; this is location context, not a new facility record.",
       "rank": null
     },
     {
@@ -31189,7 +31189,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "On-site staff can check patrons in and out, record rounds, sell add-ons, edit the session, and take payment in stand-alone Admin for the current location. Today session management is missing, so range desks run paper next to the reservation list. PayIt stand-alone; this is the desk session, not public booking.",
       "rank": null
     },
     {
@@ -31206,7 +31206,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Stand-alone clients can edit their promotional landing page\u2014images, copy, and links to Find a Range, Passes, and My Reservations\u2014from an admin CMS tab. Today that page is CORE-central, so a stand-alone state cannot brand the first screen. PayIt stand-alone; this is the public intro page, not a new booking flow.",
       "rank": null
     },
     {
@@ -31223,7 +31223,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admins can create, assign, and enforce safety videos, attestations, and waivers before a stand-alone reservation or check-in, with reminders and staff override. Today there is no requirements framework, so compliance is honor system at the gate. PayIt stand-alone; this is prerequisites, not a new activity type.",
       "rank": null
     },
     {
@@ -31240,7 +31240,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a Reservations bug bucket waiting to be ranked into a sprint, not a product. Defects sit here so they are not lost between releases. PayIt owns the list; clients should not brief it as a feature.",
       "rank": null
     },
     {
@@ -31257,7 +31257,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers see a toast when a range requirement is out of date and can complete it on a Requirements action page modeled on the event flow. Today Ohio reservations do not surface outstanding requirements, so people show up unable to shoot. Ohio; this is the customer complete-now path, not a new requirement library.",
       "rank": null
     },
     {
@@ -31280,7 +31280,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Range staff can put a customer on a waitlist when lanes are full and pull them when a slot opens. Today Ohio and Arkansas have no CORE waitlist, so overflow is a clipboard or a turn-away. Ohio and Arkansas; this is optional waitlist, not a new range.",
       "rank": null
     },
     {
@@ -31306,7 +31306,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can issue automatic and case-dependent refunds on VEMS and related reservations without a finance ticket for every cancellation. Today refunds are manual, so customers wait and the books stay open. Minnesota; this is refund policy, not a new payment method.",
       "rank": null
     },
     {
@@ -31328,7 +31328,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri event admins can finish volunteers, attendees, time, location, and contacts in one event-create workflow instead of bouncing across tabs. Today AGFC and MDC start volunteer and attendee setup on the create page and have to finish it on another tab, which breaks the session. Missouri; this is event builder layout, not a new event type.",
       "rank": null
     },
     {
@@ -31350,7 +31350,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Missouri CC user can create an event without having to approve their own work; a different role completes approval. Today create, review, and approve are the same person clicking Save twice, so there is no real four-eyes check. Missouri; this is approval separation, not a new event.",
       "rank": null
     },
     {
@@ -31380,7 +31380,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota CC users can require an e-signature on volunteer and event attendee registration, post-registration, renewal, or level requirements. Today signature is collected at checkout or elsewhere, so a requirement can complete without the legal acknowledgment. Minnesota; this is requirement actions, not a new checkout.",
       "rank": null
     },
     {
@@ -31406,7 +31406,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota staff can waive or void a VEMS event registration fee without pulling the customer off the engagement. Today voiding the fee withdraws the person, so a scholarship or error correction also drops the registration. Minnesota; this is fee handling, not a new event product.",
       "rank": null
     },
     {
@@ -31432,7 +31432,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can award volunteers from VEMS instead of tracking that recognition outside CORE. Awards are not on the volunteer record today, so a season of service never shows. Minnesota; this is volunteer awards, not payroll.",
       "rank": null
     },
     {
@@ -31454,7 +31454,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi can print a scantron template for tournament participants so scores enter the same way coaches already use. That print does not exist on CORE, so tournament day still needs a side form. Mississippi; this is the scantron, not the scoreboard.",
       "rank": null
     },
     {
@@ -31480,7 +31480,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi can run a tournament as more than one event under the same tournament so a season is not a pile of unrelated classes. CORE events do not group that way today. Mississippi; this is tournament structure, not scoring rules.",
       "rank": null
     },
     {
@@ -31510,7 +31510,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The public can open a tournament scoreboard without a staff login. Scores live inside VEMS today, so fans and coaches cannot see standings. Mississippi; this is the public board, not event registration.",
       "rank": null
     },
     {
@@ -31540,7 +31540,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency staff can create and manage events in Control Center through the workflows Minnesota already runs. That agency path is still a gap, so events stay on a side process. Minnesota; volunteer-created events are a different ticket.",
       "rank": null
     },
     {
@@ -31557,7 +31557,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon UAT revisions that have to land before P2 go-live can be scheduled instead of sitting as unnamed leftovers. The ticket is still a checklist, not a product brief. Oregon; this is UAT catch-up, not a new event type.",
       "rank": null
     },
     {
@@ -31574,7 +31574,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An order can show the fulfillment artifact it produced so staff are not matching those by hand. Artifact and order are separate today. PayIt; this is the tie-in, not a new print vendor.",
       "rank": null
     },
     {
@@ -31608,7 +31608,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Volunteers can create and manage events on the public site with the workflows Minnesota already uses. That volunteer path is still a gap, so instructors wait on agency staff. Minnesota; agency-created events are a different ticket.",
       "rank": null
     },
     {
@@ -31638,7 +31638,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A student can search, find, and register for an event on the public site. That attendee path is still a gap, so hunters cannot self-serve a class. Minnesota; this is joining, not volunteer create.",
       "rank": null
     },
     {
@@ -31680,7 +31680,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi can track more than one scoring system on a tournament instead of forcing every event onto one score model. Scoring is too narrow today for the programs they run. Mississippi; this is scoring, not the public scoreboard.",
       "rank": null
     },
     {
@@ -31702,7 +31702,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can waive an event fee when the agency allows it, so a scholarship or staff seat does not require a fake payment. Fee waive is not on the sale today. Minnesota; this is the waive, not a new fund.",
       "rank": null
     },
     {
@@ -31728,7 +31728,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admins can change awards, status, and scores on an event without a developer. Those controls are missing, so corrections wait. Minnesota; this is admin controls, not public registration.",
       "rank": null
     },
     {
@@ -31750,7 +31750,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can geofence an event so check-in and harvest stay inside the place the class is actually run. Location is a pin today, not a boundary. Ohio; this is geofence, not a new map product.",
       "rank": null
     },
     {
@@ -31772,7 +31772,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota can stop two events from using the same location at the same time. Double-booking is still possible, so a classroom or range gets two classes. Minnesota; this is the same-time restriction, not location import.",
       "rank": null
     },
     {
@@ -31794,7 +31794,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can import locations instead of keying every site. Location setup is still manual. Ohio; this is import, not geofence.",
       "rank": null
     },
     {
@@ -31830,7 +31830,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Promotional notifications for a later reservations phase can go out the way Oregon, Missouri, and Mississippi already asked. Those notices are not on CORE today. Oregon, Missouri, and Mississippi; this is promo mail, not transactional event confirmations.",
       "rank": null
     },
     {
@@ -31856,7 +31856,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency staff can create and manage event locations in Control Center. Location admin is still a gap for Minnesota. Minnesota; volunteer-managed locations are a different ticket.",
       "rank": null
     },
     {
@@ -31878,7 +31878,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can group reports by module so a reservations run is not mixed with licensing. Reports do not group that way today. Missouri; this is grouping, not a new report type.",
       "rank": null
     },
     {
@@ -31904,7 +31904,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri gets a notice when an event is complete with missing scores, unfinalized volunteer hours, or pending closure. Those gaps are silent today, so a class closes dirty. Missouri; this is VEMS notices, not marketing mail.",
       "rank": null
     },
     {
@@ -31930,7 +31930,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri volunteer hours can carry job codes and attestation so grant reporting matches what the agency already collects. Hours today are too thin for that report. Missouri; this is hours detail, not a new grant product.",
       "rank": null
     },
     {
@@ -31964,7 +31964,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Volunteers can create and manage locations on the public site. That path is still a gap, so instructors wait on agency staff for a site. Minnesota; agency location admin is a different ticket.",
       "rank": null
     },
     {
@@ -31990,7 +31990,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi's school tournament program can run on CORE VEMS instead of the legacy MSSP stack. That program is still outside CORE, so tournament season cannot move. Mississippi; this is the tournament move, not a new scoring model by itself.",
       "rank": null
     },
     {
@@ -32012,7 +32012,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Schools can open a portal for tournament information and team tracking instead of emailing staff. That portal does not exist on CORE. Mississippi; this is the school portal, not the public scoreboard.",
       "rank": null
     },
     {
@@ -32038,7 +32038,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can set event occurrences with more flexibility than today's template allows. Occurrence setup is too rigid, so staff clone events to fake a schedule. Missouri; this is occurrence config, not copy-event.",
       "rank": null
     },
     {
@@ -32055,7 +32055,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The volunteer landing page stops a volunteer from creating an application on the web when Missouri does not want that path. That button is still there. Missouri; this is the landing page, not volunteer hours.",
       "rank": null
     },
     {
@@ -32097,7 +32097,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon can use volunteer groups in this later phase instead of treating every volunteer as a lone record. Groups are not on CORE for them yet. Oregon; this is groups, not awards.",
       "rank": null
     },
     {
@@ -32114,7 +32114,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can see supply-order status and a tracking number from the fulfillment API on the supply order itself. Those orders go through artifacts that never showed shipping, so a missing box has no trail. PayIt; this is status on the order, not a new warehouse.",
       "rank": null
     },
     {
@@ -32140,7 +32140,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota event leftovers that did not fit an earlier delivery can be scheduled instead of vanishing. The ticket body is a bucket name, not a product brief. Minnesota; this is event catch-up, not a new module.",
       "rank": null
     },
     {
@@ -32157,7 +32157,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is leftover VEMS unplanned accounting capacity from an earlier quarter, not a customer-facing feature. It stays on the backlog so that work is not forgotten. PayIt owns the list.",
       "rank": null
     },
     {
@@ -32188,7 +32188,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota and Missouri volunteer-management leftovers can be scheduled instead of sitting unnamed. The ticket is a bucket, not one feature. Minnesota and Missouri; brief the linked tickets, not the bucket name.",
       "rank": null
     },
     {
@@ -32205,7 +32205,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is deferred VEMS regression capacity, not a customer-facing feature. It funds a pass so a season build does not skip tests. PayIt owns the list.",
       "rank": null
     },
     {
@@ -32222,7 +32222,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Tickets that came from CV with no parent can be placed on a CORE epic instead of floating. Orphan work is easy to drop at planning. PayIt; this is housekeeping, not a product.",
       "rank": null
     },
     {
@@ -32244,7 +32244,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can keep a staff roster on an event, not just volunteers, attendees, and a single staff contact name. Paid or agency staff at the gate have nowhere to live today. Missouri; this is the staff roster, not volunteer hours.",
       "rank": null
     },
     {
@@ -32266,7 +32266,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A volunteer shift can count hours against more than one grant when the work is funded that way. Positions are tied to a single grant today, so nature-center hours get reported wrong. Missouri; this is multi-grant hours, not a new grant setup screen.",
       "rank": null
     },
     {
@@ -32288,7 +32288,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can set up a private event and a page that is not on the public catalog. Private classes still look public or cannot be created. Missouri; this is private setup, not copy-event.",
       "rank": null
     },
     {
@@ -32310,7 +32310,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can copy an event instead of rebuilding the template, occurrences, and roster setup. Copy does not exist, so season setup is retyped. Missouri; this is copy, not occurrence flexibility.",
       "rank": null
     },
     {
@@ -32332,7 +32332,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Occurrence search can show facility name and capacity in one column so staff see whether a site still has room. Capacity is missing on that screen, so they open the facility to check. Missouri; this is search display, not a new facility product.",
       "rank": null
     },
     {
@@ -32349,7 +32349,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Volunteer awards can hold internal and external comments so staff notes stay off what the volunteer sees. Awards have no comment split today. Missouri; this is award comments, not a new award type.",
       "rank": null
     },
     {
@@ -32371,7 +32371,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can bypass Control Center event review when a class should not wait for approval. Every event still hits that queue. Missouri; this is the bypass, not a new approval product.",
       "rank": null
     },
     {
@@ -32393,7 +32393,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri's FEW event-creation flow can match how staff actually stand up those classes. The current flow still fights them. Missouri; this is FEW create, not the volunteer landing page.",
       "rank": null
     },
     {
@@ -32415,7 +32415,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The VEMS homepage can drop Volunteer at an Event when Missouri does not want that button. It is still on the page and sends people down the wrong path. Missouri; this is homepage, not the landing-page application block.",
       "rank": null
     },
     {
@@ -32437,7 +32437,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer can be notified when a volunteer award is earned instead of finding out at the counter. That trigger does not exist. Missouri; this is the award notice, not award comments.",
       "rank": null
     },
     {
@@ -32459,7 +32459,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can run a volunteer landing page that matches how they recruit, without the leftover buttons they already asked to hide. The page is still the CORE default. Missouri; related button tickets stay separate.",
       "rank": null
     },
     {
@@ -32476,7 +32476,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Remaining Oregon-branch work can land on CORE so Oregon is not left on an independent VEMS branch after the must-haves. Phase 1 did not cover everything. PayIt rebase; this is leftover Oregon code, not a new Oregon feature.",
       "rank": null
     },
     {
@@ -32493,7 +32493,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Oregon VEMS can deploy from develop with the hard-coded ODFW behavior turned into flags. Oregon still carries branch-only code, which doubles the maintenance. Oregon; this is the max rebase, not a new event type.",
       "rank": null
     },
     {
@@ -32515,7 +32515,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency staff can set mobile tutorial, splash, icons, titles, vocabulary, and theme from Control Center. Those settings are scattered today, so web and phone drift. Minnesota is named; this is mobile admin, not a hunter feature.",
       "rank": null
     },
     {
@@ -32532,7 +32532,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Locations can share one architecture so licensing, events, and vehicles are not each inventing a site. Location records duplicate and disagree today. PayIt; this is the shared location model, not a client import.",
       "rank": null
     },
     {
@@ -32549,7 +32549,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The first medium accessibility audit items can be fixed so CORE is not leaving known barriers on the board. Those findings still sit as a pack. PayIt; this is audit part 1, not a new UI product.",
       "rank": null
     },
     {
@@ -32566,7 +32566,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Admin screens can follow a clearer configuration and workflow so staff are not hunting settings across modules. Control Center usability is still a pack of leftovers. PayIt; this is admin optimization, not a customer catalog.",
       "rank": null
     },
     {
@@ -32612,7 +32612,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Corporate agents can be searched and configured the way Missouri, Mississippi, Minnesota, and Ohio staff actually look them up. Agent search is still too thin for those corporate accounts. Those four states; this is agent search, not a new POS catalog.",
       "rank": null
     },
     {
@@ -32629,7 +32629,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can offer an optional branded Welcome Page that points people to Licensing, Vehicles, or Events, while search traffic still lands on the Service Home Page. Today Minnesota DNR wants that digital welcome mat and has no supported way to do it without breaking SEO routing. Minnesota; this is optional landing configuration, not a replacement of the Service Home Page.",
       "rank": null
     },
     {
@@ -32661,7 +32661,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can force ALL CAPS on print templates, or as the user types in POS, Control Center, internet, and mobile, so official documents match. Today mixed-case names and IDs fail legal-form readability and look inconsistent on paper. Missouri, Minnesota, and Arkansas; this is a client format setting, not a new template.",
       "rank": null
     },
     {
@@ -32678,7 +32678,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can hold deferred SYST regression items so they are not lost when a quarter closes. Today those leftover test fixes have no home and return as unplanned work. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -32695,7 +32695,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri staff can hide product and vendor fields that other states added so screens only show what MDC uses. Today lifetime-product toggles and vendor training dates clutter Missouri and invite the wrong click. Missouri; this is field visibility, not a new Products module.",
       "rank": null
     },
     {
@@ -32712,7 +32712,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers can create and update profiles without the current defects blocking the save. Today profile create and update bugs send people to support and stall account setup. PayIt; this is profile defect work, not a new profile type.",
       "rank": null
     },
     {
@@ -32729,7 +32729,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas can expire certifications on a date or duration, auto-flip status, block ineligible buys, and send reminders. Today AGFC tracks certs by hand with no status, notice, or purchase enforcement. Arkansas; this is certification policy automation, not a new credential.",
       "rank": null
     },
     {
@@ -32746,7 +32746,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Checkout copy can be CMS-managed per channel so a POS vendor is told to take money at the register and an internet customer is told what happens next. Today shared messages, including Agent EFT, give the wrong instruction depending on where the user is. Missouri; this is channel-specific CMS, not a new payment type.",
       "rank": null
     },
     {
@@ -32768,7 +32768,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can type a keyword and find licenses, permits, and events in web and POS the same way they already search Events. Today the rest of the catalog is category-only, which is slow on phones and opening weekend. Minnesota; this is catalog search, not a new product list.",
       "rank": null
     },
     {
@@ -32785,7 +32785,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can close the last highest-severity WCAG 2.2 A/AA findings from the five-page desktop sample so assistive-tech users can finish basic tasks. Today those Highest defects still sit after the mini-audit. PayIt accessibility capacity; this is not a new page, and mobile apps are out of scope here.",
       "rank": null
     },
     {
@@ -32802,7 +32802,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can start the High-severity WCAG 2.2 A/AA fixes from the five-page desktop sample. Today High findings from that mini-audit have no owned slice. PayIt accessibility capacity; this is not a new page.",
       "rank": null
     },
     {
@@ -32819,7 +32819,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can work remaining Low-priority accessibility issues across internet, POS, and Control Center after the mini-audit. Today Low items on those surfaces have no bucket, while mobile React Native stays with the mobile team. PayIt; this is accessibility capacity, not a new feature.",
       "rank": null
     },
     {
@@ -32836,7 +32836,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can work remaining Medium WCAG findings across internet, POS, and Control Center. Today Medium items on those pages have no owned pass. PayIt; this is accessibility capacity, not a new feature.",
       "rank": null
     },
     {
@@ -32863,7 +32863,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "New customer creates can auto-merge or flag duplicates in real time, with a trail for audit, instead of minting a second person. Today CORE lets a near-match through with no guidance, which breaks licenses and certifications. Minnesota and Missouri; this is duplicate handling, not a new customer type.",
       "rank": null
     },
     {
@@ -32880,7 +32880,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can continue the High-severity accessibility pass on remaining internet, POS, and Control Center pages (part 2). Today High WCAG A/AA defects on those surfaces still sit after the mini-audit. PayIt; this is accessibility capacity, not a new screen.",
       "rank": null
     },
     {
@@ -32897,7 +32897,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can continue the High-severity accessibility pass on remaining internet, POS, and Control Center pages (part 3). Today the High list is still larger than one quarter can finish. PayIt; this is accessibility capacity, not a new screen.",
       "rank": null
     },
     {
@@ -32914,7 +32914,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Driver's license fields accept only letters and numbers everywhere they are entered, stored, searched, masked, and sent to DMV or SOS, so matches hit. Today dashes and spaces in DL values break search and integrity, including after hashing. PayIt; this is DL data cleanup, not a new ID product.",
       "rank": null
     },
     {
@@ -32931,7 +32931,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers get notification messages that only show a URL when it is needed, and account access in the Outdoors nav stays consistent with CORE. Today some notices always print a link they do not need, and leftover go-live gaps leave the account control unfinished. PayIt; this is post-launch polish, not a new login product.",
       "rank": null
     },
     {
@@ -32951,7 +32951,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Reports that show customers can include business name, customer type, and EIN, and staff can filter individual vs business. Today those reports were built for people, so business sales are missing or mislabeled. Louisiana, Mississippi, Missouri, and Minnesota; this is report coverage, not a new business module.",
       "rank": null
     },
     {
@@ -32968,7 +32968,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can save and show international phone numbers with country codes on customers and contacts. Today CORE only accepts US formats, so non-US applicants and partners cannot be stored. Missouri; this is phone validation, not a new contact channel.",
       "rank": null
     },
     {
@@ -32985,7 +32985,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can mark a custom lookup value inactive so it leaves dropdowns but still supports history, sit-outs, and reports. Today they either keep dead values in every menu or delete them and break old rules. Missouri; this is lookup versioning, not a new lookup.",
       "rank": null
     },
     {
@@ -33002,7 +33002,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "POS vendors can open one configurable agent menu instead of hunting Agent Tools and Other Actions for the same work. Today the split slows new vendors and extra training. Missouri; this is POS menu grouping, not a new agent tool.",
       "rank": null
     },
     {
@@ -33019,7 +33019,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "POS agents can optionally save the checkout email onto the customer record. Today that address is used for the receipt and thrown away, so the next sale is retyped. Minnesota; this is an optional save, not an automatic overwrite.",
       "rank": null
     },
     {
@@ -33036,7 +33036,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can close the third slice of highest-priority WCAG 2.2 A/AA bugs so assistive-tech users are not blocked on core tasks. Today Highest defects still remain after earlier passes. PayIt; this is accessibility capacity, not a new page.",
       "rank": null
     },
     {
@@ -33053,7 +33053,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can continue the High-severity accessibility pass on remaining internet, POS, and Control Center pages (part 4). Today High WCAG items on those surfaces still sit. PayIt; this is accessibility capacity, not a new screen.",
       "rank": null
     },
     {
@@ -33092,7 +33092,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can point Control Center at their own map links and hunters get layered Leaflet maps without breaking live maps already in production. Today clients cannot attach existing map data cleanly, and a stack change risks Arkansas, Mississippi, Minnesota, and others. Arkansas, Minnesota, Michigan, Ohio, Missouri, and Mississippi; this is map connection and display, not a new GIS system.",
       "rank": null
     },
     {
@@ -33109,7 +33109,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can import historical license years as read-only history even when those products no longer exist. Today a go-live has to rebuild dead products just to keep customer history. PayIt; this is migration history, not live fulfillment.",
       "rank": null
     },
     {
@@ -33132,7 +33132,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can configure what a receipt says, how it is branded, and whether it goes by email, print, SMS, or inbox, by channel. Today receipts are mostly static and cannot meet legal or POS-vs-web differences. Ohio and Missouri; this is receipt configuration, not a new tender.",
       "rank": null
     },
     {
@@ -33149,7 +33149,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff must search before they create a customer, then see purchases and certifications in compact rows they can reprint from, with name sort in Control Center. Today the Create button sits too early and tiles waste screen in high-volume licensing. Missouri; this is Control Center workflow cleanup, not a new customer record.",
       "rank": null
     },
     {
@@ -33166,7 +33166,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "First and last names of one character can be saved and used when linking a login to a customer. Today CORE rejects those names, so legal short names and some source-system values fail the match. All clients; this is name validation, not a new identity product.",
       "rank": null
     },
     {
@@ -33183,7 +33183,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can close the fourth slice of highest-priority WCAG 2.2 A/AA bugs. Today Highest defects still block assistive-tech users after earlier slices. PayIt; this is accessibility capacity, not a new page.",
       "rank": null
     },
     {
@@ -33200,7 +33200,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "CORE can finish remaining High-severity accessibility work on internet, POS, and Control Center in a second part-4 bucket. Today High WCAG items still exceed one owned list. PayIt; this is accessibility capacity, not a new screen.",
       "rank": null
     },
     {
@@ -33217,7 +33217,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Each module (customers, vendors, permits) can have its own attachment-type list so uploads are tagged for that workflow. Today one static dropdown produces junk types and unusable document reports. Missouri; this is document-type configuration, not a new file store.",
       "rank": null
     },
     {
@@ -33234,7 +33234,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Web customers only see profile menu links that belong to the module they are in, plus the global ones. Today the account menu dumps every licensing, vehicle, and events link and people click the wrong place. PayIt; this is menu context, not a new profile.",
       "rank": null
     },
     {
@@ -33251,7 +33251,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "In-app help can resolve through Resource Hub so each client and module gets the right article. Today help is a single Confluence page ID with no client routing. PayIt; this is help delivery, not a new training product.",
       "rank": null
     },
     {
@@ -33268,7 +33268,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agency users can work Control Center with consistent navigation, forms, and role-based flows across customers, agents, financials, and product setup. Today each module grew on its own, so staff relearn the same task in every domain and training stays long. PayIt; this is Control Center usability, not a new agency product.",
       "rank": null
     },
     {
@@ -33285,7 +33285,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "New configured customer fields are picked up by merge and audit logging without a developer ticket, and UI builds apply accessibility rules as they ship. Today every new field can be dropped from merge or the audit trail, and ADA is bolted on later. PayIt; this is platform hygiene, not a new merge screen.",
       "rank": null
     },
     {
@@ -33302,7 +33302,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can hold Q2 SYST regression items that slipped so they are not lost. Today those leftover test fixes have no owned quarter. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33319,7 +33319,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can take unplanned Highest accessibility defects as they come in. Today those blockers have no intake home and compete with feature work. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33336,7 +33336,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can take unplanned High accessibility defects as they come in. Today High WCAG items found after a release have no owned bucket. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33353,7 +33353,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Users and admins can change login email and contact email as separate fields without breaking sign-in or leaving a stale notice address. Today mixing them causes lockouts and mail to the wrong inbox. All clients; this is email identity cleanup, not a new notification.",
       "rank": null
     },
     {
@@ -33370,7 +33370,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Business users who know the relationship can take part in linking related user records, not only elevated admins. Today the people closest to the data cannot link, so unlinked records pile up. All clients; this is linking access, not open admin rights.",
       "rank": null
     },
     {
@@ -33387,7 +33387,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can take unplanned Medium accessibility defects as they come in. Today Medium WCAG items have no intake home. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33404,7 +33404,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can take unplanned Low and Lowest accessibility defects as they come in. Today those items have no owned bucket and linger. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33466,7 +33466,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio and PayIt can run a report of pricing, policies, quotas, and module settings instead of walking every screen. Today config audits, onboarding, and environment checks are manual and miss contract details. Ohio; this is a configuration snapshot, not a new product builder.",
       "rank": null
     },
     {
@@ -33484,7 +33484,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can bulk-upload certification records and let CORE calculate expiration dates from the rules. Today leftover cert work is still manual even after search and match shipped. Minnesota and Arkansas; this is certification operations, not a new cert type.",
       "rank": null
     },
     {
@@ -33501,7 +33501,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can pay down CORE performance, caching, error handling, and admin-tool debt so support cost stops climbing. Today leftover backend and UI debt slows every release. PayIt owns this; this is maintainability capacity, not a customer-facing feature.",
       "rank": null
     },
     {
@@ -33518,7 +33518,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Platform can park incoming SYST bugs from intake until they are scheduled. Today those defects have no triage home. PayIt owns this list; this is not a client feature.",
       "rank": null
     },
     {
@@ -33535,7 +33535,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Cache can refresh on a job across every Azure instance, and product, draw, event, vehicle, or reservation changes can bust it immediately, so the next hunter is not the one who pays for a cold load. Today cache expires every few hours and the first customer after expiry waits. PayIt; this is platform performance, not a new cache screen.",
       "rank": null
     },
     {
@@ -33552,7 +33552,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "High-volume push can go to one AWS SNS topic instead of one SQL-backed call per device, so a 50,000-device send does not pin the database. Today Michigan has to scale 16 to 64 vCores or the SQL VM sits at 100% CPU. Michigan; this is notification delivery, not a new message type.",
       "rank": null
     },
     {
@@ -33574,7 +33574,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Control Center can define which profile fields a guest internet shopper must provide. Today those fields are hardcoded, so Oregon cannot match guest collection to policy without a code change. Oregon; this is guest field setup, not a new guest account type.",
       "rank": null
     },
     {
@@ -33596,7 +33596,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Report results can show the parameters that were used so staff do not re-run a report to remember the filter. The grid hides that today, so two people compare different runs. Missouri; this is results display, not a new report.",
       "rank": null
     },
     {
@@ -33619,7 +33619,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "The certification API can return what Missouri and other clients need so a downstream system is not guessing at cert status. The current API is too thin for those consumers. Missouri and shared; this is the API, not hard-card print selection.",
       "rank": null
     },
     {
@@ -33636,7 +33636,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A client can choose whether SSN and driver license plus state must be unique. Those uniqueness rules are not a setting today, so one state cannot allow what another must block. PayIt configuration; this is not storing a second SSN on purpose.",
       "rank": null
     },
     {
@@ -33661,7 +33661,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can see reprint counters for a credential so a client knows how often a card went out again. Reprints are not counted that way today. Louisiana, Minnesota, Mississippi, and Missouri; this is the counter, not a new print template.",
       "rank": null
     },
     {
@@ -33678,7 +33678,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Fulfillment workflow leftovers can be scheduled so a file, queue, or status gap does not sit unnamed. This is a pack of fulfillment fixes, not a new warehouse. PayIt owns the list.",
       "rank": null
     },
     {
@@ -33751,7 +33751,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 40,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A client can use an alternate fulfillment path when the default drop does not match how that vendor takes files. One path is all CORE offers today. Shared; this is the alternate process, not Amplex file contents.",
       "rank": null
     },
     {
@@ -33781,7 +33781,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can send and receive what Department of Revenue needs instead of a side file. That integration is not on CORE. Missouri; this is DOR, not a new tax product.",
       "rank": null
     },
     {
@@ -33807,7 +33807,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Ohio can produce the federal certification report CORE still does not run. Staff build that file by hand. Ohio; this is the federal cert report, not HIP.",
       "rank": null
     },
     {
@@ -33829,7 +33829,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota draw applicants get the notifications that draw already owes them. Those notices are still a gap, so a hunter misses a result. Minnesota; this is draw notices, not leftover draw API.",
       "rank": null
     },
     {
@@ -33851,7 +33851,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can show a broadcast as an overlay popup so a hunter cannot miss it behind the page. Broadcasts sit in the inbox or banner today. Missouri; this is the overlay, not a new message product.",
       "rank": null
     },
     {
@@ -33883,7 +33883,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can complete documents and acknowledgements the agency requires before a sale or privilege continues. Those attestations are still uneven across clients. Mississippi, Minnesota, and Ohio; this is acknowledgements, not a new survey type.",
       "rank": null
     },
     {
@@ -33926,7 +33926,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 13,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "FOIA, sales-by-time, survey, customer-by, and draw-application reports can include the columns and filters those agencies already asked for. The current reports omit them, so staff export and stitch. Mississippi and Minnesota; this is report updates, not a new reporting platform.",
       "rank": null
     },
     {
@@ -33948,7 +33948,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can send documents through the PSI-Fusion OCR path instead of keying what the scanner already read. That integration is not on CORE. Missouri; this is OCR, not a new document store.",
       "rank": null
     },
     {
@@ -33978,7 +33978,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota mail-merge can see the fields a letter actually needs. Merge data is incomplete today, so a fulfillment letter goes out blank. Minnesota; this is merge fields, not a new template designer.",
       "rank": null
     },
     {
@@ -34000,7 +34000,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can embed a link behind an image in the notification editor so a banner or mail image is clickable. Images are decoration only today. Missouri; this is the editor, not a new mail vendor.",
       "rank": null
     },
     {
@@ -34023,7 +34023,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Partners can create and update a customer through the Customer API instead of a one-way read. Downstream systems still cannot write the record they already display. Arkansas and Mississippi; this is create/update, not a new identity product.",
       "rank": null
     },
     {
@@ -34050,7 +34050,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas and Missouri can send a hunter into a Qualtrics survey from CORE instead of a side link that loses the customer. That integration is not there. Arkansas and Missouri; this is Qualtrics, not CORE survey authoring.",
       "rank": null
     },
     {
@@ -34067,7 +34067,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas unmatched revocations can be assigned automatically instead of a clerk hunting the right customer. Unmatched rows sit until someone works them. Arkansas; this is assignment, not a new revocation product.",
       "rank": null
     },
     {
@@ -34112,7 +34112,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 7,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A client can configure automated document printing and fulfillment so a packet goes out without a person clicking print. That path is still manual. Mississippi, Missouri, Minnesota, and Ohio; this is print config, not Call Center $0 fulfill.",
       "rank": null
     },
     {
@@ -34129,7 +34129,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can use SendGrid the way notification history needs, so a sent message actually shows on the customer. History is incomplete without that API work. Missouri; this is SendGrid for history, not a new mail product.",
       "rank": null
     },
     {
@@ -34173,7 +34173,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 45,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota, Ohio, and Mississippi can run product-sales, auto-renew, and fiscal-year reports with the columns they already close the books on. Those reports are still short. Those three states; this is report content, not a new tax engine.",
       "rank": null
     },
     {
@@ -34190,7 +34190,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An order can show fulfillment status in the order system so staff are not switching to a second tool. Fulfillment is invisible on the order today. PayIt; this is visibility, not the tracking-number API.",
       "rank": null
     },
     {
@@ -34207,7 +34207,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Minnesota's DVS connection can stay up, supported, and improved so vehicle identity checks do not die in production. That integration still needs a home on the board. Minnesota; this is DVS, not sales tax prompts.",
       "rank": null
     },
     {
@@ -34254,7 +34254,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 39,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Clients can call the fulfillment API for Amplex-style files instead of a one-off drop. Those files are still a special path. Shared; this is the API calls, not file contents.",
       "rank": null
     },
     {
@@ -34276,7 +34276,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Downstream systems can read Minnesota draw results and leftover through an API. Those results live only in CORE screens today. Minnesota; this is the results API, not draw notifications.",
       "rank": null
     },
     {
@@ -34299,7 +34299,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Report access and delivery can be restructured so the right people get the file and nobody else. Access and delivery are still the old model. Mississippi and Arkansas; this is phase 1 of the reporting restructure, not saved filters.",
       "rank": null
     },
     {
@@ -34321,7 +34321,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri can connect phone and email to customer engagements so a call or mail is on the same record as the class. Those channels are separate today. Missouri; this is engagement contact, not a new call-center product.",
       "rank": null
     },
     {
@@ -34343,7 +34343,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi warehouse staff can work a fulfillment queue and pick list for online store orders. Those orders have no pick path on CORE. Mississippi; this is the queue, not Amplex.",
       "rank": null
     },
     {
@@ -34385,7 +34385,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi notification triggers can fire the way the agency already specified. The current triggers miss or duplicate those events. Mississippi; this is trigger updates, not a new broadcast type.",
       "rank": null
     },
     {
@@ -34412,7 +34412,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri and Arkansas agents can chat 24/7 and escalate when the floor cannot finish the call. After-hours support is still a phone tree. Missouri and Arkansas; this is agent chat, not customer broadcast.",
       "rank": null
     },
     {
@@ -34440,7 +34440,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 2,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A military customer can be verified through the VA integration so discounted or eligible products are not honored on a typed claim. Status is self-reported today. Missouri, Mississippi, and Minnesota; this is verification, not a new discount product.",
       "rank": null
     },
     {
@@ -34463,7 +34463,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can save and schedule report filters so they are not re-clicking the same dates and vendors every morning. Reports start blank today. Minnesota and Mississippi; this is saved filters, not a new report type.",
       "rank": null
     },
     {
@@ -34485,7 +34485,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A reprint on POS or Control Center asks for a reason code and stores it on the transaction for later reports. Reprints have no justification today. Minnesota; this is the reason, not the reprint counter.",
       "rank": null
     },
     {
@@ -34502,7 +34502,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can see which recipient group a notification uses and filter the list by that group. It is unclear today whether a notice goes to agents, customers, or admins. PayIt; this is notification reference, not a new send channel.",
       "rank": null
     },
     {
@@ -34519,7 +34519,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Mississippi can broadcast to every customer on login, not only people who bought a named product. Alerts that should hit the whole base never reach guests or other privileges. Mississippi; this is all-customer broadcast, not product-tied mail.",
       "rank": null
     },
     {
@@ -34541,7 +34541,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A bounced email or text marks that contact undeliverable so staff can fix it. Failures are silent today, and the next notice goes to the same dead address. Mississippi; this is bounce handling, not a new SMS vendor.",
       "rank": null
     },
     {
@@ -34558,7 +34558,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is deferred regression capacity, not a customer-facing feature. It funds a pass so a season build does not skip tests. PayIt owns the list.",
       "rank": null
     },
     {
@@ -34593,7 +34593,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Location metrics reports can take the extra filters Minnesota and Ohio already need. The current report is too coarse, so staff export and slice. Minnesota and Ohio; this is filters, not a new location product.",
       "rank": null
     },
     {
@@ -34616,7 +34616,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Notification variables can follow CMS vocabulary and include fields like program or event group that already exist on the record. Hard-coded variables ignore the words Missouri and Arkansas already set. Missouri and Arkansas; this is variables, not a new mail engine.",
       "rank": null
     },
     {
@@ -34633,7 +34633,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A customer can drag a file onto the upload control instead of only using the file picker. Multi-file vehicle and survey uploads are still the old picker. Mississippi; this is drag-and-drop, not a new document type.",
       "rank": null
     },
     {
@@ -34650,7 +34650,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Arkansas can download one raw-data report for the five deer surveys instead of pulling each survey and stitching. Staff do that merge several times a week. Arkansas; this is the combined deer extract, not a new survey.",
       "rank": null
     },
     {
@@ -34693,7 +34693,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Inactive accounts can move through configurable statuses and a password-age reminder so a stale login is not left open. There is no inactivity process today. Minnesota and Mississippi; this is account hygiene, not a new SSO product.",
       "rank": null
     },
     {
@@ -34715,7 +34715,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A guest can come back, find the order by confirmation, and convert to a full account. Guest checkout has no return path, so a one-time buyer is stuck. Minnesota; this is guest order management, not a new cart.",
       "rank": null
     },
     {
@@ -34732,7 +34732,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "An administrator can send mail through SendGrid or a client SMTP server. Delivery is locked to the default today, so a state that must use its own relay cannot. Minnesota; this is SMTP choice, not notification content.",
       "rank": null
     },
     {
@@ -34749,7 +34749,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is a reporting-framework capacity pack, not a customer-facing feature. It funds the shared report stack so later report tickets have somewhere to land. PayIt owns the list.",
       "rank": null
     },
     {
@@ -34772,7 +34772,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A client using its own scanner or PayIt-issued hardware can find setup, reset, and wedge-mode instructions instead of opening a ticket. Hardware onboarding is undocumented. Minnesota and Mississippi; this is POS hardware docs, not a new register.",
       "rank": null
     },
     {
@@ -34790,7 +34790,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A hunter can create, share, and navigate to a map PIN on phone and desktop, and staff can see those PINs on the customer. PINs are not a shared record today. Minnesota and Arkansas; this is PIN share across surfaces, not agency geo boundaries.",
       "rank": null
     },
     {
@@ -34851,7 +34851,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Missouri vendors can keep a dashboard broadcast visible without it blocking daily work. Broadcasts either hide or interrupt today. PayIt intake from MDC; this is vendor dashboard broadcast, not customer overlay popup.",
       "rank": null
     },
     {
@@ -34868,7 +34868,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "This is MEDA leftover capacity, not a customer-facing feature. It keeps Missouri-era tickets from vanishing between quarters. PayIt owns the list.",
       "rank": null
     },
     {
@@ -34890,7 +34890,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A Missouri sales search by product code can show every item that was on those tickets, not only the code that was typed. Looking up an included product hides the rest of the sale, so staff copy two transaction IDs to compare. Missouri; this is returning sales by product, not a new report.",
       "rank": null
     },
     {
@@ -34930,7 +34930,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 5,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers can use the site, app, notifications, and print in the language they choose, and staff can manage those languages in Control Center. Today CORE is English-only while Minnesota's contract names Spanish, Hmong, Karen, and Somali, and Missouri's names Spanish, German, Russian, Chinese, and Vietnamese. Minnesota, Missouri, and Ohio; this is not a new portal.",
       "rank": null
     },
     {
@@ -34973,7 +34973,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 6,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and customers can accept a validated address or keep the one they typed when the validator cannot match it exactly. Today a manual address can save unverified, then mail and eligibility checks fail downstream. Missouri and Ohio; this is not a new address vendor.",
       "rank": null
     },
     {
@@ -34997,7 +34997,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff see an alert as soon as they open a customer, boat, or agent, and can dismiss it without deleting the note. Today urgent comments sit quietly on a tab and get missed. Mississippi asked for this across Control Center; this is not a broadcast banner.",
       "rank": null
     },
     {
@@ -35014,7 +35014,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff who schedule a report get the finished file in email, or a download link when the run has personal information, and extra addresses get the same delivery. Today they hunt Report Results after the job finishes. Mississippi; this is not a new report type.",
       "rank": null
     },
     {
@@ -35032,7 +35032,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can have a new agent number fill in from that state's configured pattern instead of typing it, with uniqueness still enforced. Today numbers are keyed by hand and collide. Missouri and Mississippi; this is not a new agent product, and the pattern is still being collected.",
       "rank": null
     },
     {
@@ -35049,7 +35049,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Agencies can send ad-hoc texts for closures, weather, and draw deadlines, see the recipient count, and stay under a volume ceiling that also covers triggered SMS. Today ad-hoc can email, inbox, and push, but text is filtered out even though triggered SMS already works, so a bulk send would have no count and no cap. Ohio left this unfinished at go-live; this is not a new messaging vendor.",
       "rank": null
     },
     {
@@ -35071,7 +35071,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Administrators can use the same formatting editor on every notification, with a plain-text preview for push and SMS. Today inbox is formatted on ad-hoc and a bare box on triggered, unsanitized HTML reaches the portal, and mobile links already close the Ohio app. Ohio; this is not the ad-hoc text channel.",
       "rank": null
     },
     {
@@ -35112,7 +35112,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 4,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff and hunters can find a customer when they say Mike and the license says Michael, then confirm with one more exact field before the record opens, links, or gets a certificate. Today a missed nickname creates a duplicate that has to be merged, and a customer number or license alone can still open the wrong person. Licensing and Control Center clients with the flag on; this is not a login change.",
       "rank": null
     },
     {
@@ -35129,7 +35129,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "SYST can record each of its 28 flags as a lasting client setting or as temporary leftover delivery work, without flipping anything on or off. Today those flags have no lasting-versus-temporary record, so configuration and staged releases look the same. PayIt capacity work; this is not a customer feature.",
       "rank": null
     },
     {
@@ -35173,7 +35173,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 12,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Staff can open a readable Change History on the Control Center record they are working\u2014fees, transactions, funds, POS users, and the rest\u2014with who, when, and what in plain language. Today audit trails are incomplete, technical, and split across modules, so reviews stall. Mississippi, Minnesota, and Missouri; this is not a new finance product.",
       "rank": null
     },
     {
@@ -35196,7 +35196,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 1,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "A campaign link can land a hunter on the exact form, catalog section, or profile module, not just the page. Today a CRM tap still leaves the person scrolling to find the task that brought them there. Ohio and Arkansas; this is not a new marketing product.",
       "rank": null
     },
     {
@@ -35213,7 +35213,7 @@ window.ROADMAP_DATA = {
       ],
       "tickets": [],
       "ticketCount": 0,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Shoppers can see how long a quota or pool item stays reserved in the cart before it is released. Today limited harvest inventory disappears with no timer, so people lose the item and abandon checkout. PayIt-owned shopping work; this is not a new quota rule.",
       "rank": null
     },
     {
@@ -35243,7 +35243,7 @@ window.ROADMAP_DATA = {
         }
       ],
       "ticketCount": 3,
-      "why": "This epic is on the published roadmap. The title is a first draft from the Jira summary. Replace this why with what changes, why a director cares, and who it is for.",
+      "why": "Customers and staff can tell one web module from the next and filter inside a tab. Today navigation is hard to parse and tabs lack that extra filter, which also hurts accessibility. Missouri; this is not a new product.",
       "rank": null
     }
   ]
